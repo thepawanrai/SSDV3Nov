@@ -88,7 +88,7 @@ function AppLayout() {
   };
 
   return (
-    <div className="min-h-screen w-full overflow-x-clip flex flex-col bg-[#F8FAFC] text-[#1E293B] selection:bg-[#5B2A1B] selection:text-white">
+    <div className="min-h-screen w-full overflow-x-clip flex flex-col bg-[#FAF7F2] text-[#2D2421] selection:bg-[#5B2A1B] selection:text-[#FAF7F2]">
       {/* Initial Website GIF Preloader */}
       <Preloader />
 

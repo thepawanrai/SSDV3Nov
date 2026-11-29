@@ -8,24 +8,24 @@
   --color-ssd-maroon-dark: #3E1B10;
   --color-ssd-maroon-light: #793A27;
   
-  --color-ssd-saffron: #D86318;
-  --color-ssd-saffron-dark: #B34909;
-  --color-ssd-saffron-light: #F08035;
+  --color-ssd-saffron: #B34909;
+  --color-ssd-saffron-dark: #8F3704;
+  --color-ssd-saffron-light: #D97706;
   
-  --color-ssd-gold: #C49033;
-  --color-ssd-gold-light: #DFB25A;
-  --color-ssd-gold-dark: #996C1B;
+  --color-ssd-gold: #DFB25A;
+  --color-ssd-gold-light: #F3EADA;
+  --color-ssd-gold-dark: #C49033;
   
-  --color-ssd-cream: #F8FAFC;
-  --color-ssd-card: #FFFFFF;
-  --color-ssd-cream-dark: #F1F5F9;
+  --color-ssd-cream: #FAF7F2;
+  --color-ssd-card: #FFFDF9;
+  --color-ssd-cream-dark: #F3EADA;
   
   --color-ssd-forest: #265B33;
   --color-ssd-forest-dark: #194023;
-  --color-ssd-forest-light: #3D7A4D;
+  --color-ssd-forest-light: #367847;
   
-  --color-ssd-earth: #1E293B;
-  --color-ssd-sand: #E2E8F0;
+  --color-ssd-earth: #2D2421;
+  --color-ssd-sand: #E7D7C4;
 }
 
 @layer base {
@@ -37,8 +37,8 @@
   }
 
   body {
-    background-color: #F8FAFC;
-    color: #1E293B;
+    background-color: #FAF7F2;
+    color: #2D2421;
     overflow-x: clip;
     max-width: 100%;
   }
@@ -48,9 +48,9 @@
   }
 }
 
-/* Subtle heritage line ornament */
+/* Subtle warm sandstone hairline pattern */
 .border-pattern {
-  background-image: repeating-linear-gradient(45deg, #5B2A1B 0, #5B2A1B 2px, transparent 0, transparent 8px);
+  background-image: repeating-linear-gradient(45deg, #E7D7C4 0, #E7D7C4 2px, transparent 0, transparent 8px);
 }
 
 @keyframes marquee {

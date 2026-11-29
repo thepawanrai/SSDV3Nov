@@ -8,7 +8,7 @@ export const PrivacyPolicyPage: React.FC = () => {
     <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 space-y-8 font-sans">
       <Link
         to="/"
-        className="inline-flex items-center space-x-1.5 text-xs text-[#5B2A1B] hover:underline font-semibold"
+        className="inline-flex items-center space-x-1.5 text-xs text-[#793A27] hover:underline font-semibold"
       >
         <ArrowLeft className="w-4 h-4" />
         <span>मुख्य पृष्ठ पर लौटें</span>
@@ -18,12 +18,12 @@ export const PrivacyPolicyPage: React.FC = () => {
         <h1 className="font-serif text-3xl sm:text-4xl font-bold text-[#5B2A1B]">
           गोपनीयता नीति (Privacy Policy)
         </h1>
-        <p className="text-xs text-stone-500">
+        <p className="text-xs text-[#793A27]/80">
           अंतिम अद्यतन: सितंबर 2026 • सत्य सनातन धाम
         </p>
       </div>
 
-      <div className="bg-white rounded-2xl p-6 sm:p-10 border border-[#E7D7C4] shadow-xs space-y-6 text-xs sm:text-sm text-[#3E2B23] leading-relaxed">
+      <div className="bg-[#FFFDF9] rounded-2xl p-6 sm:p-10 border border-[#E7D7C4] shadow-xs space-y-6 text-xs sm:text-sm text-[#3E2B23] leading-relaxed">
         <section className="space-y-2">
           <h2 className="font-serif font-bold text-lg text-[#5B2A1B]">1. परिचय</h2>
           <p>
@@ -48,7 +48,7 @@ export const PrivacyPolicyPage: React.FC = () => {
         <section className="space-y-2">
           <h2 className="font-serif font-bold text-lg text-[#5B2A1B]">4. संपर्क सूत्र</h2>
           <p>
-            गोपनीयता नीति के संबंध में किसी भी जिज्ञासा अथवा संशोधन हेतु आप हमें <a href={`mailto:${siteConfig.contact.email}`} className="text-[#5B2A1B] underline font-medium">{siteConfig.contact.email}</a> पर संपर्क कर सकते हैं।
+            गोपनीयता नीति के संबंध में किसी भी जिज्ञासा अथवा संशोधन हेतु आप हमें <a href={`mailto:${siteConfig.contact.email}`} className="text-[#793A27] underline font-medium">{siteConfig.contact.email}</a> पर संपर्क कर सकते हैं।
           </p>
         </section>
       </div>

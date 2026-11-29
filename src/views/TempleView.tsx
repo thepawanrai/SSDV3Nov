@@ -65,7 +65,7 @@ export const TempleView: React.FC<TempleViewProps> = ({ onOpenLightbox }) => {
   const bhagwatSevas = sevasData.filter((s) => s.category === 'bhagwat');
 
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 space-y-16 font-sans">
+    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 space-y-16 font-sans text-[#2D2421]">
       {/* Temple Hero Header */}
       <div className="text-center max-w-3xl mx-auto space-y-2">
         <span className="inline-block text-xs sm:text-sm font-bold uppercase tracking-widest text-[#793A27] mb-2 sm:mb-3">
@@ -74,13 +74,13 @@ export const TempleView: React.FC<TempleViewProps> = ({ onOpenLightbox }) => {
         <h1 className="font-serif text-3xl sm:text-5xl font-bold text-[#5B2A1B] leading-normal pt-1">
           श्री श्री राधा कृष्ण बिहारी जी मंदिर
         </h1>
-        <p className="text-sm sm:text-base text-stone-600 font-serif pt-1">
+        <p className="text-sm sm:text-base text-[#6E5046] font-serif pt-1">
           25,000 वर्ग फीट का भव्य नागर शैली पाषाण संकुल • ग्राम पासुन, मौदहा (हमीरपुर)
         </p>
       </div>
 
       {/* Main Locked Temple Image Architecture Display */}
-      <div className="rounded-2xl overflow-hidden border-4 border-white shadow-2xl bg-stone-900 relative group">
+      <div className="rounded-2xl overflow-hidden border border-[#E7D7C4] shadow-xl bg-[#1C0B06] relative group">
         <img
           src="/images/temple/temple-main-hero.jpg"
           alt="श्री श्री राधा कृष्ण बिहारी जी मंदिर - वास्तविक स्थापत्य"
@@ -97,27 +97,27 @@ export const TempleView: React.FC<TempleViewProps> = ({ onOpenLightbox }) => {
             (e.target as HTMLImageElement).src = '/assets/temple-hero.jpg';
           }}
         />
-        <div className="absolute bottom-0 inset-x-0 bg-gradient-to-t from-black/90 via-black/50 to-transparent p-6 text-white flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+        <div className="absolute bottom-0 inset-x-0 bg-gradient-to-t from-[#1C0B06]/95 via-[#1C0B06]/65 to-transparent p-6 text-[#FAF7F2] flex flex-col sm:flex-row sm:items-end justify-between gap-4">
           <div>
-            <p className="font-serif text-xl sm:text-2xl font-bold text-[#FEF08A]">
+            <p className="font-serif text-xl sm:text-2xl font-bold text-[#FAF7F2]">
               परंपरागत नागर शैली एवं बंसी पहाड़पुर सैंडस्टोन स्थापत्य
             </p>
-            <p className="text-xs sm:text-sm text-stone-300 mt-1">
+            <p className="text-xs sm:text-sm text-[#E7D7C4] mt-1">
               25,000 वर्ग फीट का पावन प्रांगण • केंद्रीय नक्षत्र फव्वारा • परिक्रमा पथ
             </p>
           </div>
           <Link
             to="/donate?seva=mandir-nirman-1sqft&amount=5100"
-            className="px-5 py-2.5 bg-[#DFB25A] hover:bg-[#C49033] text-[#3E1B10] text-xs sm:text-sm font-bold rounded-md transition-colors shadow-md self-start sm:self-auto cursor-pointer inline-flex items-center space-x-1.5"
+            className="px-5 py-2.5 bg-[#FFFDF9] hover:bg-[#F3EADA] text-[#5B2A1B] text-xs sm:text-sm font-bold rounded-md transition-colors shadow-md self-start sm:self-auto cursor-pointer inline-flex items-center space-x-1.5"
           >
-            <Heart className="w-4 h-4 fill-current text-[#3E1B10]" />
+            <Heart className="w-4 h-4 fill-current text-[#793A27]" />
             <span>मंदिर निर्माण सेवा (₹5,100/sq.ft)</span>
           </Link>
         </div>
       </div>
 
       {/* Architectural Masterplan & Plot Specs */}
-      <div className="bg-white rounded-2xl p-6 sm:p-10 border border-[#E7D7C4] shadow-xs grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+      <div className="bg-[#FFFDF9] rounded-2xl p-6 sm:p-10 border border-[#E7D7C4] shadow-xs grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
         <div className="lg:col-span-7 space-y-3">
           <span className="inline-block text-xs font-bold uppercase text-[#793A27] tracking-wider mb-2">
             वास्तु एवं साइट विन्यास
@@ -131,19 +131,19 @@ export const TempleView: React.FC<TempleViewProps> = ({ onOpenLightbox }) => {
 
           <div className="grid grid-cols-2 gap-3 pt-2 text-xs">
             <div className="p-3 bg-[#FAF7F2] rounded border border-[#E7D7C4]">
-              <span className="text-stone-500 block">कुल भूखंड माप:</span>
+              <span className="text-[#793A27]/80 block">कुल भूखंड माप:</span>
               <strong className="text-[#5B2A1B] text-sm">100' x 250' (25,000 sq.ft)</strong>
             </div>
             <div className="p-3 bg-[#FAF7F2] rounded border border-[#E7D7C4]">
-              <span className="text-stone-500 block">मुख्य मंदिर संरचना:</span>
+              <span className="text-[#793A27]/80 block">मुख्य मंदिर संरचना:</span>
               <strong className="text-[#5B2A1B] text-sm">2,500 sq.ft</strong>
             </div>
             <div className="p-3 bg-[#FAF7F2] rounded border border-[#E7D7C4]">
-              <span className="text-stone-500 block">उद्यान एवं हरियाली:</span>
+              <span className="text-[#793A27]/80 block">उद्यान एवं हरियाली:</span>
               <strong className="text-[#265B33] text-sm">~15,000 sq.ft (Mango, Gulmohar, Rose)</strong>
             </div>
             <div className="p-3 bg-[#FAF7F2] rounded border border-[#E7D7C4]">
-              <span className="text-stone-500 block">फोरकोर्ट गार्डन:</span>
+              <span className="text-[#793A27]/80 block">फोरकोर्ट गार्डन:</span>
               <strong className="text-[#5B2A1B] text-sm">~5,000 sq.ft (Central Star Fountain)</strong>
             </div>
           </div>
@@ -151,7 +151,7 @@ export const TempleView: React.FC<TempleViewProps> = ({ onOpenLightbox }) => {
 
         <div className="lg:col-span-5">
           <div
-            className="rounded-xl overflow-hidden border border-[#E7D7C4] shadow-md group cursor-pointer bg-stone-100"
+            className="rounded-xl overflow-hidden border border-[#E7D7C4] shadow-md group cursor-pointer bg-[#F3EADA]"
             onClick={() =>
               onOpenLightbox(
                 '/Temple Masterplan.png',
@@ -164,7 +164,7 @@ export const TempleView: React.FC<TempleViewProps> = ({ onOpenLightbox }) => {
             <img
               src="/Temple Masterplan.png"
               alt="आधिकारिक मूल वास्तु मास्टरप्लान (Original Temple Masterplan)"
-              className="w-full h-72 sm:h-80 object-contain bg-white group-hover:scale-102 transition-transform duration-300"
+              className="w-full h-72 sm:h-80 object-contain bg-[#FFFDF9] group-hover:scale-102 transition-transform duration-300"
               onError={(e) => {
                 (e.target as HTMLImageElement).src = '/assets/temple-masterplan.jpg';
               }}
@@ -186,11 +186,11 @@ export const TempleView: React.FC<TempleViewProps> = ({ onOpenLightbox }) => {
             <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#5B2A1B] leading-normal mt-1">
               श्री श्री राधा कृष्ण बिहारी जी मंदिर - मूल चित्रण दीर्घा
             </h2>
-            <p className="text-xs text-stone-600 mt-1">
+            <p className="text-xs text-[#6E5046] mt-1">
               परिसर, मुख्य शिखर, परिक्रमा पथ, जालीदार वातायन एवं उद्यान के अधिकृत मूल छायाचित्र
             </p>
           </div>
-          <span className="text-xs text-[#5B2A1B] font-semibold bg-[#FAF0E4] px-3 py-1.5 rounded-md border border-[#E7D7C4] self-start sm:self-auto">
+          <span className="text-xs text-[#793A27] font-semibold bg-[#F4EDE1] px-3 py-1.5 rounded-md border border-[#DFB25A]/50 self-start sm:self-auto">
             📷 किसी भी चित्र पर क्लिक करके ज़ूम करें
           </span>
         </div>
@@ -199,10 +199,10 @@ export const TempleView: React.FC<TempleViewProps> = ({ onOpenLightbox }) => {
           {originalTempleImages.map((img, idx) => (
             <div
               key={idx}
-              className="bg-white rounded-xl border border-[#E7D7C4] overflow-hidden shadow-xs hover:shadow-lg transition-all group flex flex-col justify-between"
+              className="bg-[#FFFDF9] rounded-xl border border-[#E7D7C4] overflow-hidden shadow-xs hover:shadow-lg transition-all group flex flex-col justify-between"
             >
               <div
-                className="relative h-60 sm:h-64 overflow-hidden bg-stone-100 cursor-pointer"
+                className="relative h-60 sm:h-64 overflow-hidden bg-[#F3EADA] cursor-pointer"
                 onClick={() => onOpenLightbox(img.src, img.title, img.badge, img.desc)}
               >
                 <img
@@ -213,14 +213,14 @@ export const TempleView: React.FC<TempleViewProps> = ({ onOpenLightbox }) => {
                     (e.target as HTMLImageElement).src = img.fallbackSrc;
                   }}
                 />
-                <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-                  <div className="p-2.5 bg-white/95 rounded-full text-[#5B2A1B] shadow-md transform scale-90 group-hover:scale-100 transition-transform flex items-center space-x-1.5 px-3.5">
+                <div className="absolute inset-0 bg-[#1C0B06]/45 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                  <div className="p-2.5 bg-[#FFFDF9]/95 rounded-full text-[#5B2A1B] shadow-md transform scale-90 group-hover:scale-100 transition-transform flex items-center space-x-1.5 px-3.5">
                     <ZoomIn className="w-4 h-4" />
                     <span className="text-xs font-bold">ज़ूम करें</span>
                   </div>
                 </div>
                 <div className="absolute top-2.5 left-2.5">
-                  <span className="px-2 py-0.5 bg-black/70 backdrop-blur-xs text-white text-[11px] font-medium rounded">
+                  <span className="px-2 py-0.5 bg-[#1C0B06]/80 backdrop-blur-xs text-[#FAF7F2] text-[11px] font-medium rounded">
                     {img.badge}
                   </span>
                 </div>
@@ -230,7 +230,7 @@ export const TempleView: React.FC<TempleViewProps> = ({ onOpenLightbox }) => {
                 <h3 className="font-serif font-bold text-base text-[#5B2A1B]">
                   {img.title}
                 </h3>
-                <p className="text-xs text-stone-600 leading-relaxed font-sans">
+                <p className="text-xs text-[#6E5046] leading-relaxed font-sans">
                   {img.desc}
                 </p>
               </div>
@@ -248,7 +248,7 @@ export const TempleView: React.FC<TempleViewProps> = ({ onOpenLightbox }) => {
           <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#5B2A1B] leading-normal mt-1">
             मंदिर नित्य सेवा प्रकल्प
           </h2>
-          <p className="text-xs text-stone-600 mt-1">
+          <p className="text-xs text-[#6E5046] mt-1">
             श्री श्री राधा कृष्ण बिहारी जी की नित्य सेवा हेतु अधिकृत सहयोग राशि
           </p>
         </div>
@@ -257,11 +257,11 @@ export const TempleView: React.FC<TempleViewProps> = ({ onOpenLightbox }) => {
           {templeSevas.map((seva) => (
             <div
               key={seva.id}
-              className="bg-white rounded-xl border border-[#E7D7C4] p-5 shadow-xs flex flex-col justify-between space-y-4 hover:shadow-md transition-shadow"
+              className="bg-[#FFFDF9] rounded-xl border border-[#E7D7C4] p-5 shadow-xs flex flex-col justify-between space-y-4 hover:shadow-md transition-shadow"
             >
               <div className="space-y-2">
                 <div className="flex items-center justify-between">
-                  <span className="text-[11px] font-semibold text-[#793A27] bg-[#FAF0E4] px-2 py-0.5 rounded">
+                  <span className="text-[11px] font-semibold text-[#793A27] bg-[#F4EDE1] border border-[#DFB25A]/50 px-2 py-0.5 rounded">
                     {seva.categoryHindi}
                   </span>
                   <span className="font-bold text-base text-[#5B2A1B]">
@@ -279,7 +279,7 @@ export const TempleView: React.FC<TempleViewProps> = ({ onOpenLightbox }) => {
               <div className="flex items-center space-x-2 pt-2 border-t border-[#E7D7C4]">
                 <Link
                   to={`/seva/${seva.id}`}
-                  className="flex-1 py-2 text-center text-xs font-semibold text-[#5B2A1B] bg-white border border-[#CBD5E1] rounded hover:bg-[#FAF7F2] transition-colors"
+                  className="flex-1 py-2 text-center text-xs font-semibold text-[#5B2A1B] bg-[#FAF7F2] border border-[#E7D7C4] rounded hover:bg-[#F3EADA] transition-colors"
                 >
                   विवरण
                 </Link>
@@ -304,15 +304,15 @@ export const TempleView: React.FC<TempleViewProps> = ({ onOpenLightbox }) => {
           <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#5B2A1B] leading-normal mt-1">
             श्रीमद्भागवत कथा एवं उत्सव सेवाएँ
           </h2>
-          <p className="text-xs text-stone-600 mt-1">
+          <p className="text-xs text-[#6E5046] mt-1">
             पावन भागवत कथा के दौरान विभिन्न प्रहरों के भोग, आरती एवं भंडारा की अधिकृत सेवा
           </p>
         </div>
 
-        <div className="bg-white rounded-xl border border-[#E7D7C4] overflow-hidden shadow-xs">
+        <div className="bg-[#FFFDF9] rounded-xl border border-[#E7D7C4] overflow-hidden shadow-xs">
           <div className="overflow-x-auto">
             <table className="w-full text-left text-xs">
-              <thead className="bg-[#5B2A1B] text-white font-serif text-xs">
+              <thead className="bg-[#5B2A1B] text-[#FAF7F2] font-serif text-xs">
                 <tr>
                   <th className="p-3.5">सेवा का नाम (Seva)</th>
                   <th className="p-3.5">विवरण (Description)</th>
@@ -324,11 +324,11 @@ export const TempleView: React.FC<TempleViewProps> = ({ onOpenLightbox }) => {
                 {bhagwatSevas.map((seva) => (
                   <tr key={seva.id} className="hover:bg-[#FAF7F2] transition-colors">
                     <td className="p-3.5 font-bold text-[#5B2A1B] text-sm">
-                      <Link to={`/seva/${seva.id}`} className="hover:underline">
+                      <Link to={`/seva/${seva.id}`} className="hover:text-[#793A27] hover:underline">
                         {seva.hindiName}
                       </Link>
                     </td>
-                    <td className="p-3.5 text-stone-600 max-w-md">
+                    <td className="p-3.5 text-[#6E5046] max-w-md">
                       {seva.description}
                     </td>
                     <td className="p-3.5 font-bold text-sm text-[#5B2A1B]">
@@ -337,7 +337,7 @@ export const TempleView: React.FC<TempleViewProps> = ({ onOpenLightbox }) => {
                     <td className="p-3.5 text-right space-x-2">
                       <Link
                         to={`/seva/${seva.id}`}
-                        className="px-2.5 py-1 text-xs text-stone-600 hover:text-[#5B2A1B] underline"
+                        className="px-2.5 py-1 text-xs text-[#6E5046] hover:text-[#793A27] underline"
                       >
                         विवरण
                       </Link>

@@ -60,10 +60,10 @@ export const CAMPAIGN_GOALS: CampaignGoal[] = [
       { amount: 5001, label: '5 वृक्ष (₹5,001)', highlight: true },
       { amount: 11000, label: '11 वृक्ष (₹11,000)' }
     ],
-    accentGradient: 'from-[#194023] via-[#1F542E] to-[#112F19]',
-    barGradient: 'from-emerald-500 via-green-500 to-[#194023]',
+    accentGradient: 'from-emerald-700 via-emerald-800 to-emerald-900',
+    barGradient: 'from-emerald-500 via-emerald-600 to-emerald-800',
     badgeBg: 'bg-emerald-50',
-    badgeText: 'text-emerald-900'
+    badgeText: 'text-emerald-800'
   },
   {
     id: 'temple-construction',
@@ -87,10 +87,10 @@ export const CAMPAIGN_GOALS: CampaignGoal[] = [
       { amount: 11000, label: '2 वर्ग फीट (₹11,000)' },
       { amount: 51000, label: '10 वर्ग फीट (₹51,000)' }
     ],
-    accentGradient: 'from-[#5B2A1B] via-[#7A3B27] to-[#3E1B10]',
-    barGradient: 'from-amber-400 via-orange-500 to-[#5B2A1B]',
-    badgeBg: 'bg-amber-50',
-    badgeText: 'text-amber-900'
+    accentGradient: 'from-[#5B2A1B] via-[#481E13] to-[#3E1B10]',
+    barGradient: 'from-[#DFB25A] via-[#B34909] to-[#5B2A1B]',
+    badgeBg: 'bg-[#F4EDE1]',
+    badgeText: 'text-[#5B2A1B]'
   },
   {
     id: 'gau-annakshetra',
@@ -114,10 +114,10 @@ export const CAMPAIGN_GOALS: CampaignGoal[] = [
       { amount: 5100, label: '1 दिन सम्पूर्ण गो-भोजन (₹5,100)' },
       { amount: 11000, label: 'अन्न दान / प्रसादम् (₹11,000)' }
     ],
-    accentGradient: 'from-[#8C3A16] via-[#B45309] to-[#68240A]',
-    barGradient: 'from-yellow-400 via-amber-500 to-[#8C3A16]',
-    badgeBg: 'bg-[#FEF3C7]',
-    badgeText: 'text-[#92400E]'
+    accentGradient: 'from-[#793A27] via-[#5B2A1B] to-[#3E1B10]',
+    barGradient: 'from-[#DFB25A] via-[#793A27] to-[#3E1B10]',
+    badgeBg: 'bg-[#F3EADA]',
+    badgeText: 'text-[#5B2A1B]'
   }
 ];
 
@@ -190,10 +190,10 @@ export const CampaignGoalTracker: React.FC<CampaignGoalTrackerProps> = ({
 
   return (
     <div
-      className={`bg-white rounded-2xl border border-slate-200 shadow-sm overflow-hidden font-sans transition-all duration-300 ${className}`}
+      className={`bg-[#FFFDF9] rounded-2xl border border-[#E7D7C4] shadow-sm overflow-hidden font-sans transition-all duration-300 ${className}`}
     >
       {/* Top Banner / Campaign Switcher */}
-      <div className="bg-slate-50 border-b border-slate-200 px-4 py-3 sm:px-6">
+      <div className="bg-[#FAF7F2] border-b border-[#E7D7C4] px-4 py-3 sm:px-6">
         <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
           <div className="flex items-center space-x-2">
             <span className="flex h-2.5 w-2.5 relative">
@@ -201,7 +201,7 @@ export const CampaignGoalTracker: React.FC<CampaignGoalTrackerProps> = ({
               <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-600"></span>
             </span>
             <span className="text-xs font-bold uppercase tracking-wider text-[#5B2A1B] flex items-center gap-1.5">
-              <TrendingUp className="w-4 h-4 text-[#C59B27]" />
+              <TrendingUp className="w-4 h-4 text-[#793A27]" />
               लाइव सेवा संकल्प प्रगति ट्रैकर (Live Goal Counter)
             </span>
           </div>
@@ -217,8 +217,8 @@ export const CampaignGoalTracker: React.FC<CampaignGoalTrackerProps> = ({
                   onClick={() => handleCampaignTabClick(camp)}
                   className={`px-3 py-1.5 text-xs font-semibold rounded-lg transition-all cursor-pointer flex items-center space-x-1.5 ${
                     isActive
-                      ? 'bg-[#5B2A1B] text-white shadow-xs'
-                      : 'bg-white text-slate-700 hover:bg-slate-100 border border-slate-200'
+                      ? 'bg-[#5B2A1B] text-[#FAF7F2] shadow-xs'
+                      : 'bg-[#FFFDF9] text-[#3E2B23] hover:bg-[#F3EADA] border border-[#E7D7C4]'
                   }`}
                 >
                   {camp.iconType === 'tree' && <TreeDeciduous className="w-3.5 h-3.5" />}
@@ -243,30 +243,30 @@ export const CampaignGoalTracker: React.FC<CampaignGoalTrackerProps> = ({
               >
                 {activeCampaign.badge}
               </span>
-              <span className="text-xs text-stone-500 flex items-center gap-1">
-                <Clock className="w-3.5 h-3.5 text-stone-400" />
-                पावन लक्ष्य तिथि: <strong>{activeCampaign.milestoneDate}</strong>
+              <span className="text-xs text-[#793A27]/80 flex items-center gap-1">
+                <Clock className="w-3.5 h-3.5 text-[#793A27]/60" />
+                पावन लक्ष्य तिथि: <strong className="text-[#3E2B23]">{activeCampaign.milestoneDate}</strong>
               </span>
             </div>
 
             <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#5B2A1B] tracking-tight">
               {activeCampaign.title}
             </h2>
-            <p className="text-xs sm:text-sm text-stone-600 max-w-2xl leading-relaxed">
+            <p className="text-xs sm:text-sm text-[#6E5046] max-w-2xl leading-relaxed">
               {activeCampaign.subtitle}
             </p>
           </div>
 
           {/* Donors Count Card */}
           <div className="flex sm:flex-col items-center sm:items-end justify-between bg-[#FAF7F2] p-3 sm:p-3.5 rounded-xl border border-[#E7D7C4] shrink-0">
-            <div className="flex items-center space-x-2 text-stone-500 text-xs">
+            <div className="flex items-center space-x-2 text-[#793A27]/80 text-xs">
               <Users className="w-4 h-4 text-[#793A27]" />
               <span>समर्पित सेवाधारी</span>
             </div>
             <div className="font-serif text-xl sm:text-2xl font-bold text-[#5B2A1B] mt-0.5">
               {activeCampaign.donorsCount}+ भक्त
             </div>
-            <span className="text-[10px] text-emerald-700 font-semibold flex items-center gap-0.5">
+            <span className="text-[10px] text-[#265B33] font-semibold flex items-center gap-0.5">
               <ShieldCheck className="w-3 h-3" />
               पुष्टिगत दानदाता
             </span>
@@ -276,55 +276,55 @@ export const CampaignGoalTracker: React.FC<CampaignGoalTrackerProps> = ({
         {/* 4-Stat Metric Counter Grid */}
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
           {/* 1. Raised */}
-          <div className="p-3.5 sm:p-4 rounded-xl bg-gradient-to-br from-[#FCFAF6] to-[#F5ECE0] border border-[#E7D7C4] shadow-2xs space-y-1">
-            <span className="text-[11px] font-medium text-stone-500 block">
+          <div className="p-3.5 sm:p-4 rounded-xl bg-gradient-to-br from-[#FFFDF9] to-[#FAF7F2] border border-[#E7D7C4] shadow-2xs space-y-1">
+            <span className="text-[11px] font-medium text-[#793A27]/80 block">
               प्राप्त सहयोग (Raised)
             </span>
             <div className="font-serif text-xl sm:text-2xl font-bold text-[#265B33]">
               {formatINR(activeCampaign.raisedAmount)}
             </div>
-            <span className="text-[11px] font-semibold text-[#194023] block">
+            <span className="text-[11px] font-semibold text-[#265B33] block">
               {activeCampaign.raisedUnits} समर्पित
             </span>
           </div>
 
           {/* 2. Target Goal */}
           <div className="p-3.5 sm:p-4 rounded-xl bg-[#FAF7F2] border border-[#E7D7C4] shadow-2xs space-y-1">
-            <div className="flex items-center justify-between text-[11px] font-medium text-stone-500">
+            <div className="flex items-center justify-between text-[11px] font-medium text-[#793A27]/80">
               <span>संकल्प लक्ष्य (Target Goal)</span>
-              <Target className="w-3.5 h-3.5 text-[#5B2A1B]" />
+              <Target className="w-3.5 h-3.5 text-[#793A27]" />
             </div>
             <div className="font-serif text-xl sm:text-2xl font-bold text-[#5B2A1B]">
               {formatINR(activeCampaign.targetAmount)}
             </div>
-            <span className="text-[11px] text-stone-600 block">
+            <span className="text-[11px] text-[#6E5046] block">
               कुल लक्ष्य: {activeCampaign.targetUnits}
             </span>
           </div>
 
           {/* 3. Progress Percentage */}
           <div className="p-3.5 sm:p-4 rounded-xl bg-[#FAF7F2] border border-[#E7D7C4] shadow-2xs space-y-1">
-            <span className="text-[11px] font-medium text-stone-500 block">
+            <span className="text-[11px] font-medium text-[#793A27]/80 block">
               प्रगति (Completion)
             </span>
-            <div className="font-serif text-xl sm:text-2xl font-bold text-[#D97706] flex items-center gap-1.5">
+            <div className="font-serif text-xl sm:text-2xl font-bold text-[#B34909] flex items-center gap-1.5">
               <span>{percentage}%</span>
             </div>
-            <span className="text-[11px] text-amber-800 font-semibold block">
+            <span className="text-[11px] text-[#6E5046] font-semibold block">
               लक्ष्य के अत्यंत निकट
             </span>
           </div>
 
           {/* 4. Remaining to Goal */}
           <div className="p-3.5 sm:p-4 rounded-xl bg-[#FAF7F2] border border-[#E7D7C4] shadow-2xs space-y-1">
-            <div className="flex items-center justify-between text-[11px] font-medium text-stone-500">
+            <div className="flex items-center justify-between text-[11px] font-medium text-[#793A27]/80">
               <span>शेष सहयोग (Needed)</span>
-              <Flag className="w-3.5 h-3.5 text-stone-400" />
+              <Flag className="w-3.5 h-3.5 text-[#793A27]/60" />
             </div>
-            <div className="font-serif text-xl sm:text-2xl font-bold text-[#793A27]">
+            <div className="font-serif text-xl sm:text-2xl font-bold text-[#5B2A1B]">
               {formatINR(remainingAmount)}
             </div>
-            <span className="text-[11px] text-stone-600 block">
+            <span className="text-[11px] text-[#6E5046] block">
               {100 - percentage}% संकल्प शेष
             </span>
           </div>
@@ -333,12 +333,12 @@ export const CampaignGoalTracker: React.FC<CampaignGoalTrackerProps> = ({
         {/* Visual Progress Bar Section with Milestones */}
         <div className="space-y-3 pt-1">
           {/* Header Row above bar with tooltip marker */}
-          <div className="flex items-center justify-between text-xs font-semibold text-stone-600">
+          <div className="flex items-center justify-between text-xs font-semibold text-[#6E5046]">
             <span className="flex items-center gap-1.5 text-[#5B2A1B]">
-              <span className="h-2 w-2 rounded-full bg-[#D97706]"></span>
+              <span className="h-2 w-2 rounded-full bg-[#793A27]"></span>
               प्रगति स्थिति: <strong>{percentage}% पूर्ण</strong>
             </span>
-            <span className="text-stone-500 font-mono text-[11px]">
+            <span className="text-[#793A27]/80 font-mono text-[11px]">
               {formatINR(activeCampaign.raisedAmount)} / {formatINR(activeCampaign.targetAmount)}
             </span>
           </div>
@@ -346,7 +346,7 @@ export const CampaignGoalTracker: React.FC<CampaignGoalTrackerProps> = ({
           {/* The Progress Bar Container */}
           <div className="relative">
             {/* Background Track */}
-            <div className="w-full h-5 sm:h-6 bg-[#EBE4D8] rounded-full p-1 overflow-hidden shadow-inner border border-[#D5C9B7]">
+            <div className="w-full h-5 sm:h-6 bg-[#F3EADA] rounded-full p-1 overflow-hidden shadow-inner border border-[#E7D7C4]">
               {/* Animated Gradient Fill Bar */}
               <div
                 className={`h-full rounded-full bg-gradient-to-r ${activeCampaign.barGradient} transition-all duration-1000 ease-out relative overflow-hidden flex items-center justify-end pr-2`}
@@ -364,28 +364,28 @@ export const CampaignGoalTracker: React.FC<CampaignGoalTrackerProps> = ({
 
             {/* Target Flag at 100% */}
             <div className="absolute right-0 -top-7 flex items-center space-x-1 text-[11px] font-bold text-[#5B2A1B]">
-              <Flag className="w-3.5 h-3.5 text-[#C59B27] fill-current" />
+              <Flag className="w-3.5 h-3.5 text-[#793A27] fill-current" />
               <span>100% लक्ष्य</span>
             </div>
           </div>
 
           {/* Milestone Checkpoints (25%, 50%, 75%, 100%) */}
-          <div className="grid grid-cols-4 text-center text-[10px] sm:text-xs text-stone-500 pt-1 font-medium border-t border-[#F0E6D8]">
+          <div className="grid grid-cols-4 text-center text-[10px] sm:text-xs text-[#793A27]/80 pt-1 font-medium border-t border-[#E7D7C4]">
             <div className="text-left border-l-2 border-[#265B33] pl-1.5">
-              <span className="text-stone-700 font-bold block">प्रारंभ</span>
-              <span className="text-[9px] text-stone-500">संकल्प आरंभ</span>
+              <span className="text-[#3E2B23] font-bold block">प्रारंभ</span>
+              <span className="text-[9px] text-[#793A27]/80">संकल्प आरंभ</span>
             </div>
-            <div className="border-l-2 border-amber-500 pl-1.5">
-              <span className="text-stone-700 font-bold block">25%</span>
-              <span className="text-[9px] text-stone-500">प्रारंभिक आधार</span>
+            <div className="border-l-2 border-[#DFB25A] pl-1.5">
+              <span className="text-[#3E2B23] font-bold block">25%</span>
+              <span className="text-[9px] text-[#793A27]/80">प्रारंभिक आधार</span>
             </div>
-            <div className="border-l-2 border-emerald-600 pl-1.5">
-              <span className="text-stone-700 font-bold block">50%</span>
-              <span className="text-[9px] text-stone-500">अर्ध संकल्प पार</span>
+            <div className="border-l-2 border-[#793A27] pl-1.5">
+              <span className="text-[#3E2B23] font-bold block">50%</span>
+              <span className="text-[9px] text-[#793A27]/80">अर्ध संकल्प पार</span>
             </div>
             <div className="text-right border-r-2 border-[#5B2A1B] pr-1.5">
               <span className="text-[#5B2A1B] font-bold block">वर्तमान: {percentage}%</span>
-              <span className="text-[9px] text-emerald-700 font-semibold">अंतिम चरण</span>
+              <span className="text-[9px] text-[#265B33] font-semibold">अंतिम चरण</span>
             </div>
           </div>
         </div>
@@ -396,14 +396,14 @@ export const CampaignGoalTracker: React.FC<CampaignGoalTrackerProps> = ({
             <div className="flex items-center space-x-1.5 text-xs font-bold text-[#5B2A1B]">
               <span>संकल्प पूर्णता में आपका पावन सहयोग:</span>
             </div>
-            <p className="text-xs text-stone-600 leading-relaxed font-sans max-w-xl">
+            <p className="text-xs text-[#6E5046] leading-relaxed font-sans max-w-xl">
               {activeCampaign.impactMessage}
             </p>
           </div>
 
           {/* Quick-select amount buttons */}
           <div className="flex flex-wrap items-center gap-2 shrink-0">
-            <span className="text-[11px] text-stone-500 font-medium block w-full sm:w-auto">
+            <span className="text-[11px] text-[#793A27]/80 font-medium block w-full sm:w-auto">
               त्वरित राशि चुनें:
             </span>
             {activeCampaign.suggestedTiers.map((tier) => (
@@ -414,7 +414,7 @@ export const CampaignGoalTracker: React.FC<CampaignGoalTrackerProps> = ({
                 className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-all cursor-pointer flex items-center space-x-1 ${
                   tier.highlight
                     ? 'bg-[#5B2A1B] text-[#FAF7F2] shadow-xs hover:bg-[#3E1B10]'
-                    : 'bg-white text-[#5B2A1B] border border-[#CBD5E1] hover:bg-[#F5ECE0]'
+                    : 'bg-[#FFFDF9] text-[#5B2A1B] border border-[#E7D7C4] hover:bg-[#F3EADA]'
                 }`}
               >
                 <span>{tier.label}</span>
@@ -425,18 +425,18 @@ export const CampaignGoalTracker: React.FC<CampaignGoalTrackerProps> = ({
         </div>
 
         {/* Live Recent Contributors Ticker (Social Proof) */}
-        <div className="pt-2 border-t border-[#F0E6D8] flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-stone-500">
+        <div className="pt-2 border-t border-[#E7D7C4] flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-[#793A27]/80">
           <div className="flex items-center space-x-2">
             <span className="text-[11px] font-semibold text-[#5B2A1B] flex items-center gap-1">
-              <Check className="w-3.5 h-3.5 text-emerald-600 stroke-[3]" />
+              <Check className="w-3.5 h-3.5 text-[#265B33] stroke-[3]" />
               हालिया समर्पित सेवाधारी:
             </span>
-            <span className="text-[11px] text-stone-600 truncate max-w-sm sm:max-w-md">
+            <span className="text-[11px] text-[#6E5046] truncate max-w-sm sm:max-w-md">
               पीयूष सिंह (1 वृक्ष) • डॉ. अरविन्द पटेल (3 वृक्ष) • राजेश शर्मा (5 वृक्ष) • सुनीता वर्मा (2 वृक्ष)
             </span>
           </div>
-          <span className="text-[10px] text-stone-500 sm:text-right">
-            पारदर्शी अधिकृत बैंक खाता: <strong>State Bank of India</strong> (खाता सं: 45657691676)
+          <span className="text-[10px] text-[#793A27]/80 sm:text-right">
+            पारदर्शी अधिकृत बैंक खाता: <strong className="text-[#3E2B23]">State Bank of India</strong> (खाता सं: 45657691676)
           </span>
         </div>
       </div>

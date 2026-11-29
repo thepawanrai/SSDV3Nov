@@ -17,7 +17,7 @@ export const GurukulView: React.FC<GurukulViewProps> = ({ onOpenDonate }) => {
   );
 
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 space-y-16 font-sans">
+    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 space-y-16 font-sans text-[#2D2421]">
       {/* Page Header */}
       <div className="text-center max-w-3xl mx-auto space-y-2">
         <span className="inline-block text-xs sm:text-sm font-bold uppercase tracking-widest text-[#793A27] mb-2 sm:mb-3">
@@ -26,13 +26,13 @@ export const GurukulView: React.FC<GurukulViewProps> = ({ onOpenDonate }) => {
         <h1 className="font-serif text-3xl sm:text-5xl font-bold text-[#5B2A1B] leading-normal pt-1">
           गुरुकुल एवं संस्कृति संवर्धन
         </h1>
-        <p className="text-sm sm:text-base text-stone-600 font-serif">
+        <p className="text-sm sm:text-base text-[#6E5046] font-serif">
           भारतीय संस्कृति, वैदिक ज्ञान एवं चरित्र निर्माण की पावन पीठ
         </p>
       </div>
 
       {/* Main Philosophy Card */}
-      <div className="bg-white rounded-2xl p-6 sm:p-10 border border-[#E7D7C4] shadow-xs grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+      <div className="bg-[#FFFDF9] rounded-2xl p-6 sm:p-10 border border-[#E7D7C4] shadow-xs grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
         <div className="lg:col-span-7 space-y-4 text-sm sm:text-base text-[#3E2B23] leading-relaxed">
           <h2 className="font-serif text-2xl font-bold text-[#5B2A1B]">
             गुरुकुल दृष्टि एवं पावन संकल्प
@@ -55,22 +55,22 @@ export const GurukulView: React.FC<GurukulViewProps> = ({ onOpenDonate }) => {
           </div>
         </div>
 
-        <div className="lg:col-span-5 bg-[#FAF0E4] p-6 rounded-xl border border-[#E7D7C4] space-y-3">
+        <div className="lg:col-span-5 bg-[#FAF7F2] p-6 rounded-xl border border-[#E7D7C4] space-y-3">
           <h3 className="font-serif font-bold text-lg text-[#5B2A1B]">
             गुरुकुल के मुख्य शैक्षणिक आयाम
           </h3>
           <ul className="space-y-2.5 text-xs text-[#3E2B23]">
             <li className="flex items-start space-x-2">
               <CheckCircle2 className="w-4 h-4 text-[#265B33] flex-shrink-0 mt-0.5" />
-              <span><strong>संस्कार युक्त शिक्षा:</strong> बड़ों का आदर, गुरु-शिष्य परंपरा एवं सदाचार।</span>
+              <span><strong className="text-[#5B2A1B]">संस्कार युक्त शिक्षा:</strong> बड़ों का आदर, गुरु-शिष्य परंपरा एवं सदाचार।</span>
             </li>
             <li className="flex items-start space-x-2">
               <CheckCircle2 className="w-4 h-4 text-[#265B33] flex-shrink-0 mt-0.5" />
-              <span><strong>वैदिक व सांस्कृतिक ज्ञान:</strong> गीता, रामायण, उपनिषद एवं दैनिक संध्या वंदन।</span>
+              <span><strong className="text-[#5B2A1B]">वैदिक व सांस्कृतिक ज्ञान:</strong> गीता, रामायण, उपनिषद एवं दैनिक संध्या वंदन।</span>
             </li>
             <li className="flex items-start space-x-2">
               <CheckCircle2 className="w-4 h-4 text-[#265B33] flex-shrink-0 mt-0.5" />
-              <span><strong>शारीरिक व मानसिक स्वास्थ्य:</strong> नित्य योगासन, सूर्य नमस्कार एवं पारंपरिक क्रीड़ा।</span>
+              <span><strong className="text-[#5B2A1B]">शारीरिक व मानसिक स्वास्थ्य:</strong> नित्य योगासन, सूर्य नमस्कार एवं पारंपरिक क्रीड़ा।</span>
             </li>
           </ul>
         </div>
@@ -85,7 +85,7 @@ export const GurukulView: React.FC<GurukulViewProps> = ({ onOpenDonate }) => {
           <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#5B2A1B] leading-normal mt-1">
             गुरुकुल संवर्धन सेवाएँ
           </h2>
-          <p className="text-xs text-stone-600">
+          <p className="text-xs text-[#6E5046]">
             विद्यार्थियों के अध्ययन, कक्षा-कक्ष एवं ग्रंथालय निर्माण हेतु सेवा का अवसर
           </p>
         </div>
@@ -94,10 +94,10 @@ export const GurukulView: React.FC<GurukulViewProps> = ({ onOpenDonate }) => {
           {gurukulSevas.map((seva) => (
             <div
               key={seva.id}
-              className="bg-white rounded-xl border border-[#E7D7C4] p-5 shadow-xs flex flex-col justify-between space-y-4 hover:shadow-md transition-shadow"
+              className="bg-[#FFFDF9] rounded-xl border border-[#E7D7C4] p-5 shadow-xs flex flex-col justify-between space-y-4 hover:shadow-md transition-shadow"
             >
               <div className="space-y-2">
-                <span className="text-[11px] font-semibold text-[#793A27] bg-[#FAF0E4] px-2 py-0.5 rounded">
+                <span className="text-[11px] font-semibold text-[#793A27] bg-[#F4EDE1] border border-[#DFB25A]/50 px-2 py-0.5 rounded inline-block">
                   {seva.categoryHindi}
                 </span>
                 <h3 className="font-serif font-bold text-lg text-[#5B2A1B]">
@@ -106,15 +106,15 @@ export const GurukulView: React.FC<GurukulViewProps> = ({ onOpenDonate }) => {
                 <p className="text-xs text-[#3E2B23] leading-relaxed">
                   {seva.description}
                 </p>
-                <div className="text-[11px] text-stone-500 pt-1 border-t border-[#E7D7C4]">
-                  <strong>उद्देश्य:</strong> {seva.purpose}
+                <div className="text-[11px] text-[#793A27]/80 pt-1 border-t border-[#E7D7C4]">
+                  <strong className="text-[#3E2B23]">उद्देश्य:</strong> {seva.purpose}
                 </div>
               </div>
 
               <div className="flex items-center space-x-2 pt-2 border-t border-[#E7D7C4]">
                 <Link
                   to={`/seva/${seva.id}`}
-                  className="flex-1 py-1.5 text-center text-xs font-semibold text-[#5B2A1B] bg-white border border-[#CBD5E1] rounded hover:bg-[#FAF7F2]"
+                  className="flex-1 py-1.5 text-center text-xs font-semibold text-[#5B2A1B] bg-[#FAF7F2] border border-[#E7D7C4] rounded hover:bg-[#F3EADA] transition-colors"
                 >
                   विवरण
                 </Link>

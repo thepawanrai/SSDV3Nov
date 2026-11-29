@@ -93,7 +93,7 @@ export const DynamicUpiQr: React.FC<DynamicUpiQrProps> = ({
 
   return (
     <div className="inline-flex flex-col items-center">
-      <div className="p-2 bg-white rounded-xl border border-[#DFB25A]/60 shadow-2xs">
+      <div className="p-2 bg-white rounded-xl border border-[#E7D7C4] shadow-2xs">
         <img
           src={displaySrc}
           alt={

@@ -8,7 +8,7 @@ export const TermsPage: React.FC = () => {
     <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 space-y-8 font-sans">
       <Link
         to="/"
-        className="inline-flex items-center space-x-1.5 text-xs text-[#5B2A1B] hover:underline font-semibold"
+        className="inline-flex items-center space-x-1.5 text-xs text-[#793A27] hover:underline font-semibold"
       >
         <ArrowLeft className="w-4 h-4" />
         <span>मुख्य पृष्ठ पर लौटें</span>
@@ -18,12 +18,12 @@ export const TermsPage: React.FC = () => {
         <h1 className="font-serif text-3xl sm:text-4xl font-bold text-[#5B2A1B]">
           नियम एवं शर्तें (Terms &amp; Conditions)
         </h1>
-        <p className="text-xs text-stone-500">
+        <p className="text-xs text-[#793A27]/80">
           सत्य सनातन धाम, ग्राम–पासुन, मौदहा, हमीरपुर (उ.प्र.)
         </p>
       </div>
 
-      <div className="bg-white rounded-2xl p-6 sm:p-10 border border-[#E7D7C4] shadow-xs space-y-6 text-xs sm:text-sm text-[#3E2B23] leading-relaxed">
+      <div className="bg-[#FFFDF9] rounded-2xl p-6 sm:p-10 border border-[#E7D7C4] shadow-xs space-y-6 text-xs sm:text-sm text-[#3E2B23] leading-relaxed">
         <section className="space-y-2">
           <h2 className="font-serif font-bold text-lg text-[#5B2A1B]">1. सामान्य नियम</h2>
           <p>
@@ -41,7 +41,7 @@ export const TermsPage: React.FC = () => {
         <section className="space-y-2">
           <h2 className="font-serif font-bold text-lg text-[#5B2A1B]">3. आधिकारिक संपर्क</h2>
           <p>
-            संस्था से संबंधित किसी भी विधिक अथवा सेवा संबंधी जानकारी हेतु आधिकारिक ईमेल <a href={`mailto:${siteConfig.contact.email}`} className="text-[#5B2A1B] underline">{siteConfig.contact.email}</a> अथवा दूरभाष <span className="font-semibold">{siteConfig.contact.primaryPhone}</span> पर संपर्क किया जा सकता है।
+            संस्था से संबंधित किसी भी विधिक अथवा सेवा संबंधी जानकारी हेतु आधिकारिक ईमेल <a href={`mailto:${siteConfig.contact.email}`} className="text-[#793A27] underline font-medium">{siteConfig.contact.email}</a> अथवा दूरभाष <span className="font-semibold text-[#5B2A1B]">{siteConfig.contact.primaryPhone}</span> पर संपर्क किया जा सकता है।
           </p>
         </section>
       </div>

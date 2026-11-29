@@ -13,14 +13,14 @@ export const MobileStickyBar: React.FC<MobileStickyBarProps> = ({ onOpenDonate }
       role="navigation"
       aria-label="मोबाइल त्वरित सेवा बार"
     >
-      {/* 5 Social Media Circular Icons: 100% Transparent background so content behind is clearly visible */}
+      {/* 5 Social Media Circular Icons */}
       <div className="pb-2.5 px-3 flex items-center justify-center space-x-3.5 sm:space-x-4 bg-transparent pointer-events-auto">
         {/* 1. Facebook */}
         <a
           href={siteConfig.social.facebook}
           target="_blank"
           rel="noopener noreferrer"
-          className="w-9 h-9 rounded-full bg-gradient-to-tr from-[#3E1B10] via-[#5B2A1B] to-[#481E13] text-[#DFB25A] border-2 border-[#DFB25A] shadow-md shadow-black/30 hover:border-white hover:text-white hover:scale-110 active:scale-90 transition-all flex items-center justify-center cursor-pointer group"
+          className="w-9 h-9 rounded-full bg-[#481E13] text-[#DFB25A] border border-[#DFB25A]/70 shadow-md shadow-black/20 hover:bg-[#5B2A1B] hover:text-white hover:border-[#DFB25A] hover:scale-110 active:scale-90 transition-all flex items-center justify-center cursor-pointer group"
           title="Facebook - Satya Sanatan Dham"
           aria-label="Facebook"
         >
@@ -34,7 +34,7 @@ export const MobileStickyBar: React.FC<MobileStickyBarProps> = ({ onOpenDonate }
           href={siteConfig.social.instagram}
           target="_blank"
           rel="noopener noreferrer"
-          className="w-9 h-9 rounded-full bg-gradient-to-tr from-[#3E1B10] via-[#5B2A1B] to-[#481E13] text-[#DFB25A] border-2 border-[#DFB25A] shadow-md shadow-black/30 hover:border-white hover:text-white hover:scale-110 active:scale-90 transition-all flex items-center justify-center cursor-pointer group"
+          className="w-9 h-9 rounded-full bg-[#481E13] text-[#DFB25A] border border-[#DFB25A]/70 shadow-md shadow-black/20 hover:bg-[#5B2A1B] hover:text-white hover:border-[#DFB25A] hover:scale-110 active:scale-90 transition-all flex items-center justify-center cursor-pointer group"
           title="Instagram - @satyasanatan.dham"
           aria-label="Instagram"
         >
@@ -48,7 +48,7 @@ export const MobileStickyBar: React.FC<MobileStickyBarProps> = ({ onOpenDonate }
           href={siteConfig.social.youtube}
           target="_blank"
           rel="noopener noreferrer"
-          className="w-9 h-9 rounded-full bg-gradient-to-tr from-[#3E1B10] via-[#5B2A1B] to-[#481E13] text-[#DFB25A] border-2 border-[#DFB25A] shadow-md shadow-black/30 hover:border-white hover:text-white hover:scale-110 active:scale-90 transition-all flex items-center justify-center cursor-pointer group"
+          className="w-9 h-9 rounded-full bg-[#481E13] text-[#DFB25A] border border-[#DFB25A]/70 shadow-md shadow-black/20 hover:bg-[#5B2A1B] hover:text-white hover:border-[#DFB25A] hover:scale-110 active:scale-90 transition-all flex items-center justify-center cursor-pointer group"
           title="YouTube - @satyasanatandhamorg"
           aria-label="YouTube"
         >
@@ -62,7 +62,7 @@ export const MobileStickyBar: React.FC<MobileStickyBarProps> = ({ onOpenDonate }
           href={siteConfig.social.telegram}
           target="_blank"
           rel="noopener noreferrer"
-          className="w-9 h-9 rounded-full bg-gradient-to-tr from-[#3E1B10] via-[#5B2A1B] to-[#481E13] text-[#DFB25A] border-2 border-[#DFB25A] shadow-md shadow-black/30 hover:border-white hover:text-white hover:scale-110 active:scale-90 transition-all flex items-center justify-center cursor-pointer group"
+          className="w-9 h-9 rounded-full bg-[#481E13] text-[#DFB25A] border border-[#DFB25A]/70 shadow-md shadow-black/20 hover:bg-[#5B2A1B] hover:text-white hover:border-[#DFB25A] hover:scale-110 active:scale-90 transition-all flex items-center justify-center cursor-pointer group"
           title="Telegram - @satyasanatandhamorg"
           aria-label="Telegram"
         >
@@ -76,7 +76,7 @@ export const MobileStickyBar: React.FC<MobileStickyBarProps> = ({ onOpenDonate }
           href={siteConfig.social.whatsapp}
           target="_blank"
           rel="noopener noreferrer"
-          className="w-9 h-9 rounded-full bg-gradient-to-tr from-[#3E1B10] via-[#5B2A1B] to-[#481E13] text-[#DFB25A] border-2 border-[#DFB25A] shadow-md shadow-black/30 hover:border-white hover:text-white hover:scale-110 active:scale-90 transition-all flex items-center justify-center cursor-pointer group"
+          className="w-9 h-9 rounded-full bg-[#481E13] text-[#DFB25A] border border-[#DFB25A]/70 shadow-md shadow-black/20 hover:bg-[#5B2A1B] hover:text-white hover:border-[#DFB25A] hover:scale-110 active:scale-90 transition-all flex items-center justify-center cursor-pointer group"
           title="WhatsApp - +91 93354 18041"
           aria-label="WhatsApp"
         >
@@ -87,12 +87,12 @@ export const MobileStickyBar: React.FC<MobileStickyBarProps> = ({ onOpenDonate }
       </div>
 
       {/* 3 CTAs Bar */}
-      <div className="p-2 px-3 bg-[#3E1B10]/95 backdrop-blur-md border-t border-[#DFB25A]/50 shadow-[0_-4px_16px_rgba(0,0,0,0.35)] pointer-events-auto">
+      <div className="p-2 px-3 bg-[#3E1B10]/95 backdrop-blur-md border-t border-[#DFB25A]/40 shadow-[0_-4px_20px_rgba(28,11,6,0.28)] pointer-events-auto">
         <div className="grid grid-cols-3 gap-2 max-w-lg mx-auto">
           {/* CTA 1: महाअभियान */}
           <Link
             to="/mahabhiyan"
-            className="h-10 px-1 bg-[#194023] hover:bg-[#112F19] active:scale-[0.98] text-white text-xs sm:text-sm font-bold rounded-lg flex items-center justify-center text-center transition-all shadow-xs border border-emerald-600/40"
+            className="h-10 px-1 bg-[#194023] hover:bg-[#265B33] active:scale-[0.98] text-[#FAF7F2] border border-[#265B33] text-xs sm:text-sm font-bold rounded-lg flex items-center justify-center text-center transition-all shadow-2xs"
           >
             <span>महाअभियान</span>
           </Link>
@@ -100,7 +100,7 @@ export const MobileStickyBar: React.FC<MobileStickyBarProps> = ({ onOpenDonate }
           {/* CTA 2: सदस्यता */}
           <Link
             to="/membership"
-            className="h-10 px-1 bg-[#DFB25A] hover:bg-[#E5C173] active:scale-[0.98] text-[#3E1B10] border border-[#C49033] text-xs sm:text-sm font-bold rounded-lg flex items-center justify-center text-center transition-all shadow-xs"
+            className="h-10 px-1 bg-[#DFB25A] hover:bg-[#E5C173] active:scale-[0.98] text-[#3E1B10] border border-[#C49033] text-xs sm:text-sm font-bold rounded-lg flex items-center justify-center text-center transition-all shadow-2xs"
           >
             <span>सदस्यता</span>
           </Link>
@@ -109,7 +109,7 @@ export const MobileStickyBar: React.FC<MobileStickyBarProps> = ({ onOpenDonate }
           <button
             type="button"
             onClick={onOpenDonate}
-            className="h-10 px-1 bg-gradient-to-r from-[#793A27] to-[#5B2A1B] hover:from-[#5B2A1B] hover:to-[#3E1B10] active:scale-[0.98] text-white border border-[#DFB25A]/40 text-xs sm:text-sm font-bold rounded-lg flex items-center justify-center text-center transition-all shadow-md cursor-pointer"
+            className="h-10 px-1 bg-[#5B2A1B] hover:bg-[#793A27] active:scale-[0.98] text-[#FAF7F2] border border-[#DFB25A]/50 text-xs sm:text-sm font-bold rounded-lg flex items-center justify-center text-center transition-all shadow-sm cursor-pointer"
           >
             <span>सेवा करें</span>
           </button>

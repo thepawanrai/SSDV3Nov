@@ -9,7 +9,7 @@ interface EventsViewProps {
 
 export const EventsView: React.FC<EventsViewProps> = ({ onNavigate, onOpenDonate }) => {
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 space-y-12 font-sans">
+    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 space-y-12 font-sans text-[#2D2421]">
       {/* Page Header */}
       <div className="text-center max-w-3xl mx-auto space-y-3">
         <span className="text-xs font-bold uppercase tracking-widest text-[#793A27]">
@@ -18,7 +18,7 @@ export const EventsView: React.FC<EventsViewProps> = ({ onNavigate, onOpenDonate
         <h1 className="font-serif text-3xl sm:text-5xl font-bold text-[#5B2A1B]">
           कार्यक्रम एवं उत्सव (Events)
         </h1>
-        <p className="text-sm sm:text-base text-stone-600 font-serif">
+        <p className="text-sm sm:text-base text-[#6E5046] font-serif">
           सत्य सनातन धाम में आयोजित होने वाले पावन पर्व, संकीर्तन एवं अभियान
         </p>
       </div>
@@ -29,9 +29,9 @@ export const EventsView: React.FC<EventsViewProps> = ({ onNavigate, onOpenDonate
           आगामी प्रमुख कार्यक्रम (Upcoming Event)
         </h3>
 
-        <div className="bg-white rounded-2xl border border-[#E7D7C4] p-6 sm:p-8 shadow-xs grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+        <div className="bg-[#FFFDF9] rounded-2xl border border-[#E7D7C4] p-6 sm:p-8 shadow-xs grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
           <div className="lg:col-span-8 space-y-3">
-            <div className="inline-flex items-center space-x-2 text-xs font-bold text-[#265B33] bg-[#E2EEDF] px-3 py-1 rounded">
+            <div className="inline-flex items-center space-x-2 text-xs font-bold text-[#265B33] bg-[#EAF5EC] border border-[#265B33]/30 px-3 py-1 rounded">
               <Calendar className="w-3.5 h-3.5 mr-1" />
               <span>11 अक्टूबर 2026 • शरद नवरात्रि</span>
             </div>
@@ -40,12 +40,12 @@ export const EventsView: React.FC<EventsViewProps> = ({ onNavigate, onOpenDonate
               वृक्षारोपण महाअभियान (प्रथम चरण - 1,100 वृक्ष)
             </h4>
 
-            <p className="text-xs sm:text-sm text-stone-600 font-sans leading-relaxed">
+            <p className="text-xs sm:text-sm text-[#6E5046] font-sans leading-relaxed">
               श्री श्री राधा-कृष्ण एवं भक्त युवराज दास जी के जन्मोत्सव के पावन उपलक्ष्य में धाम परिसर एवं समीपवर्ती क्षेत्र में 1,100 औषधीय व छायादार वृक्षों का रोपण एवं उत्सव पूजन संपन्न होगा।
             </p>
 
-            <div className="flex items-center space-x-2 text-xs text-[#793A27] pt-1">
-              <MapPin className="w-4 h-4 text-[#DFB25A]" />
+            <div className="flex items-center space-x-2 text-xs text-[#3E2B23] pt-1">
+              <MapPin className="w-4 h-4 text-[#793A27]" />
               <span>सत्य सनातन धाम, ग्राम–पासुन, मौदहा, हमीरपुर (उ.प्र.)</span>
             </div>
 
@@ -69,7 +69,7 @@ export const EventsView: React.FC<EventsViewProps> = ({ onNavigate, onOpenDonate
             <p className="font-serif font-bold text-base text-[#5B2A1B]">
               पावन सहभागिता आमंत्रण
             </p>
-            <p className="text-xs text-stone-600 font-sans">
+            <p className="text-xs text-[#6E5046] font-sans">
               समस्त धर्मप्रेमी एवं प्रकृति-सेवकों का इस पावन अवसर पर हार्दिक स्वागत है।
             </p>
           </div>
@@ -81,7 +81,7 @@ export const EventsView: React.FC<EventsViewProps> = ({ onNavigate, onOpenDonate
         <p className="font-serif font-bold text-base text-[#5B2A1B]">
           आगामी अन्य कार्यक्रमों की जानकारी शीघ्र उपलब्ध कराई जाएगी।
         </p>
-        <p className="text-xs text-stone-500 font-sans">
+        <p className="text-xs text-[#793A27]/80 font-sans">
           कथा, संकीर्तन, पर्वोत्सव एवं सत्संग की अधिकृत तिथियाँ यहाँ समय पर प्रकाशित की जाएंगी।
         </p>
       </div>

@@ -37,7 +37,7 @@ export const SevaView: React.FC<SevaViewProps> = ({ onOpenDonate }) => {
   }, [searchQuery, selectedCategory]);
 
   return (
-    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 space-y-10 font-sans">
+    <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 space-y-10 font-sans text-[#2D2421]">
       {/* Page Header */}
       <div className="text-center max-w-3xl mx-auto space-y-3">
         <span className="inline-block text-xs font-bold uppercase tracking-widest text-[#793A27] mb-2 sm:mb-2.5">
@@ -46,22 +46,22 @@ export const SevaView: React.FC<SevaViewProps> = ({ onOpenDonate }) => {
         <h1 className="font-serif text-3xl sm:text-5xl font-bold text-[#5B2A1B] leading-normal pt-1">
           सत्य सनातन धाम सेवा सूची
         </h1>
-        <p className="text-sm sm:text-base text-stone-600 font-sans max-w-2xl mx-auto">
+        <p className="text-sm sm:text-base text-[#6E5046] font-sans max-w-2xl mx-auto">
           अपनी श्रद्धा एवं सामर्थ्यानुसार धर्म, संस्कृति, पर्यावरण एवं मानव सेवा के किसी भी पावन प्रकल्प में सहयोगी बनें।
         </p>
       </div>
 
       {/* Search and Category Filter Bar */}
-      <div className="bg-white p-4 sm:p-5 rounded-xl border border-[#E7D7C4] shadow-xs space-y-4">
+      <div className="bg-[#FFFDF9] p-4 sm:p-5 rounded-xl border border-[#E7D7C4] shadow-xs space-y-4">
         {/* Search Input */}
         <div className="relative">
-          <Search className="w-5 h-5 absolute left-3.5 top-3 text-stone-400" />
+          <Search className="w-5 h-5 absolute left-3.5 top-3 text-[#793A27]/60" />
           <input
             type="text"
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
             placeholder="सेवा का नाम खोजें (उदा. गौ सेवा, वृक्षारोपण, राजभोग, धर्मशाला...)"
-            className="w-full pl-11 pr-4 py-2.5 bg-[#FAF7F2] border border-[#CBD5E1] rounded-lg text-sm text-[#2D2421] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
+            className="w-full pl-11 pr-4 py-2.5 bg-[#FAF7F2] border border-[#E7D7C4] rounded-lg text-sm text-[#5B2A1B] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
           />
         </div>
 
@@ -74,7 +74,7 @@ export const SevaView: React.FC<SevaViewProps> = ({ onOpenDonate }) => {
               className={`px-3 py-1.5 text-xs font-semibold rounded-md transition-colors cursor-pointer ${
                 selectedCategory === c.id
                   ? 'bg-[#5B2A1B] text-[#FAF7F2]'
-                  : 'bg-[#FAF7F2] text-[#3E2B23] hover:bg-[#ECE4D6]'
+                  : 'bg-[#FAF7F2] text-[#3E2B23] border border-[#E7D7C4] hover:bg-[#F3EADA]'
               }`}
             >
               {c.label}
@@ -84,12 +84,12 @@ export const SevaView: React.FC<SevaViewProps> = ({ onOpenDonate }) => {
       </div>
 
       {/* Results Count */}
-      <div className="flex items-center justify-between text-xs text-stone-500 px-1">
-        <span>उपलब्ध सेवा विकल्प: <strong>{filteredSevas.length}</strong></span>
+      <div className="flex items-center justify-between text-xs text-[#793A27]/80 px-1">
+        <span>उपलब्ध सेवा विकल्प: <strong className="text-[#5B2A1B]">{filteredSevas.length}</strong></span>
         {searchQuery && (
           <button
             onClick={() => setSearchQuery('')}
-            className="text-[#5B2A1B] underline hover:text-[#793A27]"
+            className="text-[#793A27] underline hover:text-[#5B2A1B] cursor-pointer"
           >
             खोज रीसेट करें
           </button>
@@ -101,11 +101,11 @@ export const SevaView: React.FC<SevaViewProps> = ({ onOpenDonate }) => {
         {filteredSevas.map((seva) => (
           <div
             key={seva.id}
-            className="bg-white rounded-xl border border-[#E7D7C4] shadow-xs hover:shadow-md transition-all flex flex-col justify-between overflow-hidden group"
+            className="bg-[#FFFDF9] rounded-xl border border-[#E7D7C4] shadow-xs hover:shadow-md transition-all flex flex-col justify-between overflow-hidden group"
           >
             <div className="p-5 space-y-3">
               <div className="flex items-start justify-between gap-2">
-                <span className="text-[11px] font-semibold text-[#793A27] bg-[#FAF0E4] px-2 py-0.5 rounded">
+                <span className="text-[11px] font-semibold text-[#793A27] bg-[#F4EDE1] border border-[#DFB25A]/50 px-2 py-0.5 rounded">
                   {seva.categoryHindi}
                 </span>
                 {seva.amountDisplay ? (
@@ -113,7 +113,7 @@ export const SevaView: React.FC<SevaViewProps> = ({ onOpenDonate }) => {
                     {seva.amountDisplay}
                   </span>
                 ) : (
-                  <span className="text-xs font-medium text-stone-500 italic">
+                  <span className="text-xs font-medium text-[#793A27]/80 italic">
                     योगदान राशि: संपर्क करें
                   </span>
                 )}
@@ -123,7 +123,7 @@ export const SevaView: React.FC<SevaViewProps> = ({ onOpenDonate }) => {
                 <h3 className="font-serif font-bold text-lg text-[#5B2A1B] group-hover:text-[#793A27] transition-colors">
                   {seva.hindiName}
                 </h3>
-                <p className="text-[11px] text-stone-500 font-sans">
+                <p className="text-[11px] text-[#793A27]/80 font-sans">
                   {seva.englishName}
                 </p>
               </div>
@@ -132,17 +132,17 @@ export const SevaView: React.FC<SevaViewProps> = ({ onOpenDonate }) => {
                 {seva.description}
               </p>
 
-              <div className="text-[11px] text-stone-500 pt-2 border-t border-[#E7D7C4]">
-                <strong>सेवा प्रयोजन:</strong> {seva.purpose}
+              <div className="text-[11px] text-[#793A27]/80 pt-2 border-t border-[#E7D7C4]">
+                <strong className="text-[#3E2B23]">सेवा प्रयोजन:</strong> {seva.purpose}
               </div>
             </div>
 
-            <div className="p-4 bg-[#FCFAF6] border-t border-[#E7D7C4] flex items-center space-x-2">
+            <div className="p-4 bg-[#FAF7F2] border-t border-[#E7D7C4] flex items-center space-x-2">
               <Link
                 to={`/seva/${seva.id}`}
-                className="flex-1 py-2 bg-white hover:bg-[#FAF7F2] text-[#5B2A1B] text-xs font-semibold rounded border border-[#CBD5E1] transition-colors cursor-pointer inline-flex items-center justify-center space-x-1"
+                className="flex-1 py-2 bg-[#FFFDF9] hover:bg-[#F3EADA] text-[#5B2A1B] text-xs font-semibold rounded border border-[#E7D7C4] transition-colors cursor-pointer inline-flex items-center justify-center space-x-1"
               >
-                <Info className="w-3.5 h-3.5" />
+                <Info className="w-3.5 h-3.5 text-[#793A27]" />
                 <span>विस्तृत पृष्ठ</span>
               </Link>
               <button
@@ -157,11 +157,11 @@ export const SevaView: React.FC<SevaViewProps> = ({ onOpenDonate }) => {
       </div>
 
       {filteredSevas.length === 0 && (
-        <div className="text-center py-16 bg-white rounded-xl border border-[#E7D7C4] space-y-3">
+        <div className="text-center py-16 bg-[#FFFDF9] rounded-xl border border-[#E7D7C4] space-y-3">
           <p className="font-serif text-lg text-[#5B2A1B]">
             आपकी खोज के अनुसार कोई सेवा नहीं मिली।
           </p>
-          <p className="text-xs text-stone-500">
+          <p className="text-xs text-[#793A27]/80">
             कृपया अन्य शब्द खोजें अथवा सभी श्रेणियाँ चुनें।
           </p>
           <button
@@ -169,7 +169,7 @@ export const SevaView: React.FC<SevaViewProps> = ({ onOpenDonate }) => {
               setSearchQuery('');
               setSelectedCategory('all');
             }}
-            className="px-4 py-2 bg-[#5B2A1B] text-white text-xs font-bold rounded"
+            className="px-4 py-2 bg-[#5B2A1B] hover:bg-[#3E1B10] text-[#FAF7F2] text-xs font-bold rounded cursor-pointer"
           >
             सभी सेवाएँ देखें
           </button>
@@ -178,16 +178,16 @@ export const SevaView: React.FC<SevaViewProps> = ({ onOpenDonate }) => {
 
       {/* Individual Seva Detail Modal */}
       {detailSeva && (
-        <div className="fixed inset-0 z-50 overflow-y-auto bg-black/60 flex items-center justify-center p-4">
-          <div className="bg-[#FAF7F2] border border-[#E7D7C4] rounded-xl max-w-xl w-full p-6 shadow-2xl relative space-y-4">
+        <div className="fixed inset-0 z-50 overflow-y-auto bg-[#1C0B06]/60 flex items-center justify-center p-4">
+          <div className="bg-[#FFFDF9] border border-[#E7D7C4] rounded-xl max-w-xl w-full p-6 shadow-2xl relative space-y-4">
             <button
               onClick={() => setDetailSeva(null)}
-              className="absolute top-4 right-4 text-stone-500 hover:text-black p-1"
+              className="absolute top-4 right-4 text-[#793A27]/80 hover:text-[#5B2A1B] p-1 cursor-pointer"
             >
               <X className="w-5 h-5" />
             </button>
 
-            <span className="text-xs font-semibold text-[#793A27] bg-[#FAF0E4] px-2.5 py-1 rounded">
+            <span className="text-xs font-semibold text-[#793A27] bg-[#F4EDE1] border border-[#DFB25A]/50 px-2.5 py-1 rounded inline-block">
               {detailSeva.categoryHindi}
             </span>
 
@@ -195,11 +195,11 @@ export const SevaView: React.FC<SevaViewProps> = ({ onOpenDonate }) => {
               <h3 className="font-serif font-bold text-2xl text-[#5B2A1B]">
                 {detailSeva.hindiName}
               </h3>
-              <p className="text-xs text-stone-500">{detailSeva.englishName}</p>
+              <p className="text-xs text-[#793A27]/80">{detailSeva.englishName}</p>
             </div>
 
-            <div className="p-3 bg-white rounded-lg border border-[#E7D7C4] space-y-1">
-              <span className="text-xs text-stone-500 block">सहयोग राशि:</span>
+            <div className="p-3 bg-[#FAF7F2] rounded-lg border border-[#E7D7C4] space-y-1">
+              <span className="text-xs text-[#793A27]/80 block">सहयोग राशि:</span>
               <div className="font-bold text-lg text-[#5B2A1B]">
                 {detailSeva.amountDisplay || 'योगदान राशि के लिए संपर्क करें'}
               </div>
@@ -210,7 +210,7 @@ export const SevaView: React.FC<SevaViewProps> = ({ onOpenDonate }) => {
               <p>{detailSeva.description}</p>
             </div>
 
-            <div className="space-y-2 text-xs text-[#3E2B23] leading-relaxed bg-[#FCFAF6] p-3 rounded border border-[#E7D7C4]">
+            <div className="space-y-2 text-xs text-[#3E2B23] leading-relaxed bg-[#FAF7F2] p-3 rounded border border-[#E7D7C4]">
               <h4 className="font-bold text-xs text-[#793A27]">यह सेवा किसमें सहायक होगी?</h4>
               <p>{detailSeva.purpose}</p>
             </div>
@@ -222,14 +222,14 @@ export const SevaView: React.FC<SevaViewProps> = ({ onOpenDonate }) => {
                   setDetailSeva(null);
                   onOpenDonate(s.id, s.amount);
                 }}
-                className="flex-1 py-2.5 bg-[#5B2A1B] text-[#FAF7F2] text-xs font-bold rounded hover:bg-[#3E1B10] transition-colors inline-flex items-center justify-center space-x-1.5"
+                className="flex-1 py-2.5 bg-[#5B2A1B] text-[#FAF7F2] text-xs font-bold rounded hover:bg-[#3E1B10] transition-colors inline-flex items-center justify-center space-x-1.5 cursor-pointer"
               >
                 <Heart className="w-4 h-4 text-[#DFB25A] fill-current" />
                 <span>इस सेवा में योगदान करें</span>
               </button>
               <button
                 onClick={() => setDetailSeva(null)}
-                className="px-4 py-2.5 bg-white border border-[#CBD5E1] text-xs font-semibold text-stone-700 rounded hover:bg-stone-50"
+                className="px-4 py-2.5 bg-[#FAF7F2] border border-[#E7D7C4] text-xs font-semibold text-[#3E2B23] rounded hover:bg-[#F3EADA] cursor-pointer"
               >
                 बंद करें
               </button>

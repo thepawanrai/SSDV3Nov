@@ -1,23 +1,17 @@
 import React, { useState, useRef } from 'react';
-import { siteConfig } from '../config/siteData';
+import { Link } from 'react-router-dom';
 import {
   ShieldCheck,
   CheckCircle2,
   Upload,
-  User,
-  Phone,
-  Mail,
   MapPin,
-  Calendar,
   Heart,
-  Printer,
-  Share2,
-  FileText,
   AlertCircle,
   X,
   BadgeCheck,
   Check,
   Layers,
+  User,
 } from 'lucide-react';
 import { submitToWeb3Forms } from '../utils/web3forms';
 
@@ -52,11 +46,10 @@ export const MembershipView: React.FC<MembershipViewProps> = () => {
   const [errors, setErrors] = useState<{ [key: string]: string }>({});
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSubmitted, setIsSubmitted] = useState(false);
-  const [registeredCard, setRegisteredCard] = useState<any>(null);
-  const [copiedLink, setCopiedLink] = useState(false);
+  const [registrationId, setRegistrationId] = useState<string | null>(null);
+  const [submittedName, setSubmittedName] = useState('');
 
   const fileInputRef = useRef<HTMLInputElement | null>(null);
-  const cardPrintRef = useRef<HTMLDivElement | null>(null);
 
   // Seva options list
   const sevaOptions = [
@@ -194,7 +187,7 @@ export const MembershipView: React.FC<MembershipViewProps> = () => {
     return Object.keys(newErrors).length === 0;
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!validateForm()) {
       window.scrollTo({ top: 380, behavior: 'smooth' });
@@ -203,89 +196,50 @@ export const MembershipView: React.FC<MembershipViewProps> = () => {
 
     setIsSubmitting(true);
 
-    // Simulate registration generation
-    setTimeout(() => {
-      const randomNum = Math.floor(1000 + Math.random() * 9000);
-      const cardData = {
-        id: `SSD-SEWA-${new Date().getFullYear()}-${randomNum}`,
-        fullName,
-        guardianName,
-        gender,
-        dob: dob || 'उपलब्ध नहीं',
-        phone,
-        email: email || 'उपलब्ध नहीं',
-        // Mask Aadhaar for privacy on ID display
-        aadhaarMasked: `XXXX XXXX ${aadhaar.slice(-4)}`,
-        stateName,
-        district,
-        address,
-        pincode,
-        sevas: selectedSevas,
-        availability,
-        photo: photoPreview,
-        issueDate: new Date().toLocaleDateString('hi-IN', {
-          day: 'numeric',
-          month: 'long',
-          year: 'numeric',
-        }),
-      };
+    const randomNum = Math.floor(1000 + Math.random() * 9000);
+    const newRegId = `SSD-SEWA-${new Date().getFullYear()}-${randomNum}`;
+    const fullFormattedAadhaar = formatAadhaarDisplay(aadhaar);
 
-      setRegisteredCard(cardData);
-      setIsSubmitting(false);
-      setIsSubmitted(true);
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-
-      // Send sewadaar registration lead to Web3Forms
-      submitToWeb3Forms({
+    try {
+      await submitToWeb3Forms({
         formTitle: 'निःशुल्क सेवादार सदस्यता पंजीकरण (Volunteering Membership)',
         senderName: fullName,
         senderEmail: email || undefined,
         data: {
-          membershipId: cardData.id,
+          membershipId: newRegId,
           fullName,
           guardianName,
           gender,
           dob: dob || 'उपलब्ध नहीं',
           phone,
           email: email || 'उपलब्ध नहीं',
-          aadhaarMasked: `XXXX XXXX ${aadhaar.slice(-4)}`,
+          aadhaarNumber: fullFormattedAadhaar,
           stateName,
           district,
+          tehsil: tehsil || 'उपलब्ध नहीं',
           address,
           pincode,
           selectedSevas: selectedSevas.join(', '),
           availability,
+          specialSkills: specialSkills || 'उपलब्ध नहीं',
           hasPhoto: photoPreview ? 'हाँ (संलग्न)' : 'नहीं',
         },
-      }).catch((err) => console.error('Web3Forms registration error:', err));
-    }, 900);
-  };
-
-  const handlePrint = () => {
-    window.print();
-  };
-
-  const handleShare = () => {
-    if (navigator.share) {
-      navigator
-        .share({
-          title: 'सत्य सनातन धाम सेवादार पहचान पत्र',
-          text: `जय श्री कृष्णा! मैं सत्य सनातन धाम का अधिकृत सेवादार बन चुका हूँ (सदस्यता क्रमांक: ${registeredCard?.id})। आप भी निःशुल्क सेवादार बनकर धर्म सेवा में जुड़ें!`,
-          url: window.location.href,
-        })
-        .catch(() => {});
-    } else {
-      navigator.clipboard.writeText(
-        `जय श्री कृष्णा! मैं सत्य सनातन धाम का अधिकृत सेवादार बन चुका हूँ (सदस्यता क्रमांक: ${registeredCard?.id})। निःशुल्क सेवादार बनने हेतु यहाँ जाएँ: ${window.location.href}`
-      );
-      setCopiedLink(true);
-      setTimeout(() => setCopiedLink(false), 3000);
+      });
+    } catch (err) {
+      console.error('Web3Forms registration error:', err);
+    } finally {
+      setRegistrationId(newRegId);
+      setSubmittedName(fullName);
+      setIsSubmitting(false);
+      setIsSubmitted(true);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
     }
   };
 
   const handleReset = () => {
     setIsSubmitted(false);
-    setRegisteredCard(null);
+    setRegistrationId(null);
+    setSubmittedName('');
     setFullName('');
     setGuardianName('');
     setDob('');
@@ -297,12 +251,13 @@ export const MembershipView: React.FC<MembershipViewProps> = () => {
     setTehsil('');
     setAddress('');
     setPincode('');
+    setSpecialSkills('');
     setPledgeAccepted(false);
     setErrors({});
   };
 
   return (
-    <div className="bg-[#F8FAFC] min-h-screen text-slate-800">
+    <div className="bg-[#FAF7F2] min-h-screen text-[#2D2421]">
       {/* Hero Banner */}
       <section className="relative bg-gradient-to-b from-[#3E1B10] via-[#5B2A1B] to-[#793A27] text-white py-14 sm:py-20 px-4 sm:px-6 lg:px-8 border-b-4 border-[#DFB25A]">
         <div className="max-w-4xl mx-auto text-center relative z-10">
@@ -327,8 +282,8 @@ export const MembershipView: React.FC<MembershipViewProps> = () => {
               <p className="text-[11px] text-white/80">कोई पंजीकरण शुल्क या चंदा नहीं</p>
             </div>
             <div className="p-3 rounded-lg bg-black/25 border border-white/10 backdrop-blur-xs">
-              <p className="text-[#DFB25A] text-xs font-bold font-serif">पहचान पत्र</p>
-              <p className="text-[11px] text-white/80">आधिकारिक डिजिटल सेवादार कार्ड</p>
+              <p className="text-[#DFB25A] text-xs font-bold font-serif">अधिकृत पंजीकरण</p>
+              <p className="text-[11px] text-white/80">त्वरित सेवादार सदस्यता पुष्टि</p>
             </div>
             <div className="p-3 rounded-lg bg-black/25 border border-white/10 backdrop-blur-xs">
               <p className="text-[#DFB25A] text-xs font-bold font-serif">आधार सत्यापन</p>
@@ -344,184 +299,52 @@ export const MembershipView: React.FC<MembershipViewProps> = () => {
 
       {/* Main Content Area */}
       <section className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
-        {/* If successfully registered, show the Digital Sewadaar ID Card & Confirmation */}
-        {isSubmitted && registeredCard ? (
-          <div className="space-y-8 animate-fadeIn">
-            {/* Success notification banner */}
-            <div className="bg-[#EAF5EC] border-2 border-[#265B33]/40 rounded-2xl p-6 sm:p-8 text-center shadow-md">
-              <div className="w-16 h-16 bg-[#265B33] text-white rounded-full flex items-center justify-center mx-auto mb-4 shadow-md">
+        {/* Registration Thank You Confirmation */}
+        {isSubmitted && registrationId ? (
+          <div className="max-w-2xl mx-auto animate-fadeIn">
+            <div className="bg-white border-2 border-[#265B33]/30 rounded-2xl p-8 sm:p-10 text-center shadow-lg">
+              <div className="w-16 h-16 bg-[#265B33] text-white rounded-full flex items-center justify-center mx-auto mb-5 shadow-md">
                 <Check className="w-8 h-8 stroke-[3]" />
               </div>
-              <h2 className="text-2xl sm:text-3xl font-serif font-bold text-[#194023] mb-2">
-                बधाई हो! आप सत्य सनातन धाम के अधिकृत सेवादार बन चुके हैं
+
+              <p className="text-xs font-bold uppercase tracking-wider text-[#265B33] mb-2">
+                Thank you for registering with us
+              </p>
+
+              <h2 className="text-2xl sm:text-3xl font-serif font-bold text-[#194023] mb-3">
+                हमारे साथ पंजीकरण करने के लिए धन्यवाद!
               </h2>
-              <p className="text-sm sm:text-base text-[#2E5E3A] max-w-2xl mx-auto leading-relaxed">
-                आपका सेवादार पंजीकरण सफलतापूर्वक संपन्न हो चुका है। नीचे आपका आधिकारिक डिजिटल सेवादार पहचान पत्र तैयार है। इसे सुरक्षित रखें अथवा प्रिंट करें।
+
+              <p className="text-sm sm:text-base text-[#3E2B23] max-w-xl mx-auto leading-relaxed">
+                {submittedName ? (
+                  <>
+                    <span className="font-semibold text-[#5B2A1B]">{submittedName}</span> जी, सत्य सनातन धाम में आपका निःशुल्क सेवादार सदस्यता आवेदन सफलतापूर्वक प्राप्त हो गया है। हमारे सेवा समन्वयक शीघ्र ही आपसे संपर्क करेंगे।
+                  </>
+                ) : (
+                  'सत्य सनातन धाम में आपका निःशुल्क सेवादार सदस्यता आवेदन सफलतापूर्वक प्राप्त हो गया है। हमारे सेवा समन्वयक शीघ्र ही आपसे संपर्क करेंगे।'
+                )}
               </p>
-              <p className="mt-3 text-xs font-bold text-[#5B2A1B] bg-white/70 py-1.5 px-4 rounded-full inline-block border border-[#265B33]/20">
-                पंजीकरण संख्या (Member ID): <span className="font-mono text-sm">{registeredCard.id}</span>
-              </p>
-            </div>
 
-            {/* Printable Digital Sewadaar Card */}
-            <div className="flex flex-col items-center">
-              <div
-                ref={cardPrintRef}
-                className="w-full max-w-xl bg-gradient-to-br from-[#FFFDF9] via-[#FAF6EE] to-[#F3EADA] rounded-2xl border-2 border-[#5B2A1B] shadow-2xl overflow-hidden relative"
-              >
-                {/* Decorative header */}
-                <div className="bg-[#481E13] text-[#FAF7F2] p-4 sm:p-5 border-b-2 border-[#DFB25A] flex items-center justify-between">
-                  <div className="flex items-center space-x-3">
-                    <img
-                      src="/ssd-logo-transparent.png"
-                      alt="Satya Sanatan Dham Crest"
-                      className="w-12 h-12 rounded-full bg-white p-0.5 border border-[#DFB25A]"
-                      onError={(e) => {
-                        (e.target as HTMLImageElement).src =
-                          'https://plain-apac-prod-public.komododecks.com/202611/19/r4WwktR5EXpYPHaku7rn/image.png';
-                      }}
-                    />
-                    <div>
-                      <h3 className="font-serif font-bold text-base sm:text-lg text-[#DFB25A] leading-tight">
-                        सत्य सनातन धाम
-                      </h3>
-                      <p className="text-[11px] text-white/80 tracking-wide">
-                        श्री श्री राधा कृष्ण बिहारी जी मंदिर • सेवादार पहचान पत्र
-                      </p>
-                    </div>
-                  </div>
-                  <div className="text-right">
-                    <span className="text-[10px] uppercase font-bold tracking-wider px-2 py-0.5 rounded bg-[#DFB25A] text-[#3E1B10]">
-                      SEWADAAR
-                    </span>
-                    <p className="text-[10px] text-white/70 mt-1 font-mono">{registeredCard.id}</p>
-                  </div>
-                </div>
-
-                {/* Card Body */}
-                <div className="p-5 sm:p-6">
-                  <div className="flex flex-col sm:flex-row items-center sm:items-start gap-5">
-                    {/* Passport Photo / Avatar */}
-                    <div className="flex-shrink-0">
-                      <div className="w-28 h-32 sm:w-32 sm:h-36 rounded-xl border-2 border-[#5B2A1B] bg-white overflow-hidden shadow-inner flex items-center justify-center relative">
-                        {registeredCard.photo ? (
-                          <img
-                            src={registeredCard.photo}
-                            alt={registeredCard.fullName}
-                            className="w-full h-full object-cover"
-                          />
-                        ) : (
-                          <div className="w-full h-full flex flex-col items-center justify-center bg-[#F4EDE1] text-[#793A27] p-2 text-center">
-                            <User className="w-12 h-12 mb-1 text-[#5B2A1B]/50" />
-                            <span className="text-[10px] font-serif font-semibold">सत्य सनातन सेवादार</span>
-                          </div>
-                        )}
-                        <span className="absolute bottom-0 inset-x-0 bg-[#481E13]/85 text-[#DFB25A] text-[9px] text-center py-0.5 font-bold">
-                          प्रमाणित सेवादार
-                        </span>
-                      </div>
-                    </div>
-
-                    {/* Member Details */}
-                    <div className="flex-1 w-full text-center sm:text-left space-y-2">
-                      <div>
-                        <h4 className="text-xl sm:text-2xl font-serif font-bold text-[#5B2A1B]">
-                          {registeredCard.fullName}
-                        </h4>
-                        <p className="text-xs text-[#793A27] font-medium">
-                          आत्मज/पति: <span className="text-[#2D2421] font-semibold">{registeredCard.guardianName}</span>
-                        </p>
-                      </div>
-
-                      <div className="grid grid-cols-2 gap-2 text-xs py-1 border-t border-b border-[#E7D7C4]/70">
-                        <div>
-                          <span className="text-[#793A27] text-[11px]">लिंग / आयु:</span>
-                          <p className="font-semibold">{registeredCard.gender}</p>
-                        </div>
-                        <div>
-                          <span className="text-[#793A27] text-[11px]">आधार संख्या:</span>
-                          <p className="font-mono font-bold text-[#3E1B10]">{registeredCard.aadhaarMasked}</p>
-                        </div>
-                        <div>
-                          <span className="text-[#793A27] text-[11px]">मोबाइल:</span>
-                          <p className="font-semibold">{registeredCard.phone}</p>
-                        </div>
-                        <div>
-                          <span className="text-[#793A27] text-[11px]">जिला / राज्य:</span>
-                          <p className="font-semibold text-truncate">
-                            {registeredCard.district}, {registeredCard.stateName}
-                          </p>
-                        </div>
-                      </div>
-
-                      {/* Selected Sevas */}
-                      <div>
-                        <span className="text-[11px] text-[#793A27] font-semibold block mb-1">
-                          संबद्ध सेवा प्रभाग:
-                        </span>
-                        <div className="flex flex-wrap gap-1 justify-center sm:justify-start">
-                          {registeredCard.sevas.map((seva: string, i: number) => (
-                            <span
-                              key={i}
-                              className="text-[10px] font-medium bg-[#EAE3D2] text-[#481E13] px-2 py-0.5 rounded border border-[#DFB25A]/40"
-                            >
-                              {seva}
-                            </span>
-                          ))}
-                        </div>
-                      </div>
-                    </div>
-                  </div>
-
-                  {/* Card Footer Stamp / Verification */}
-                  <div className="mt-5 pt-3 border-t border-[#DFB25A]/60 flex items-center justify-between text-[11px] text-[#793A27]">
-                    <div>
-                      <p className="text-[10px]">पंजीकरण तिथि: {registeredCard.issueDate}</p>
-                      <p className="text-[10px] font-semibold text-[#194023]">✓ पूर्णतः निःशुल्क सदस्यता</p>
-                    </div>
-                    <div className="text-right flex items-center space-x-1.5">
-                      <BadgeCheck className="w-5 h-5 text-[#265B33]" />
-                      <div className="text-right">
-                        <p className="text-[10px] font-serif font-bold text-[#5B2A1B]">सत्य सनातन धाम</p>
-                        <p className="text-[8px] text-gray-500">अधिकृत मुहर एवं हस्ताक्षर</p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-
-                {/* Bottom decorative bar */}
-                <div className="bg-[#DFB25A] py-1 text-center text-[10px] font-bold text-[#3E1B10] tracking-wider uppercase">
-                  एक कदम सेवा की ओर • एक कदम संस्कार की ओर
-                </div>
+              <div className="mt-5 inline-block bg-[#FAF7F2] py-2 px-5 rounded-lg border border-[#E7D7C4] text-xs font-semibold text-[#5B2A1B]">
+                पंजीकरण क्रमांक (Registration ID):{' '}
+                <span className="font-mono text-sm font-bold text-[#194023]">{registrationId}</span>
               </div>
 
-              {/* Action Buttons: Print, Share, Register Another */}
-              <div className="flex flex-wrap items-center justify-center gap-3 mt-6">
-                <button
-                  type="button"
-                  onClick={handlePrint}
-                  className="px-5 py-2.5 bg-[#5B2A1B] text-[#FAF7F2] hover:bg-[#3E1B10] rounded-lg font-semibold text-sm flex items-center space-x-2 shadow-md transition-all cursor-pointer"
-                >
-                  <Printer className="w-4 h-4" />
-                  <span>पहचान पत्र प्रिंट करें</span>
-                </button>
-
-                <button
-                  type="button"
-                  onClick={handleShare}
-                  className="px-5 py-2.5 bg-[#265B33] text-white hover:bg-[#194023] rounded-lg font-semibold text-sm flex items-center space-x-2 shadow-md transition-all cursor-pointer"
-                >
-                  <Share2 className="w-4 h-4" />
-                  <span>{copiedLink ? 'लिंक कॉपी हो गया!' : 'शेयर करें'}</span>
-                </button>
-
+              <div className="flex flex-wrap items-center justify-center gap-3 mt-8">
                 <button
                   type="button"
                   onClick={handleReset}
-                  className="px-5 py-2.5 bg-[#FAF7F2] text-[#5B2A1B] border border-[#5B2A1B]/40 hover:bg-[#ECE4D6] rounded-lg font-semibold text-sm transition-all cursor-pointer"
+                  className="px-6 py-2.5 bg-[#5B2A1B] text-[#FAF7F2] hover:bg-[#3E1B10] rounded-lg font-semibold text-sm shadow-md transition-all cursor-pointer"
                 >
                   नया पंजीकरण करें
                 </button>
+
+                <Link
+                  to="/"
+                  className="px-5 py-2.5 bg-[#FAF7F2] text-[#5B2A1B] border border-[#5B2A1B]/40 hover:bg-[#ECE4D6] rounded-lg font-semibold text-sm transition-all cursor-pointer"
+                >
+                  मुख्य पृष्ठ पर जाएँ
+                </Link>
               </div>
             </div>
           </div>
@@ -765,7 +588,7 @@ export const MembershipView: React.FC<MembershipViewProps> = () => {
                     ) : (
                       <p className="text-[11px] text-gray-500 mt-1.5 flex items-center space-x-1">
                         <ShieldCheck className="w-3 h-3 text-[#265B33]" />
-                        <span>पहचान पत्र पर आधार नंबर को सुरक्षित रूप से मास्क (XXXX) किया जाता है।</span>
+                        <span>आपकी 12 अंकों की आधार संख्या सेवादार सत्यापन एवं रिकॉर्ड हेतु सुरक्षित रखी जाती है।</span>
                       </p>
                     )}
                   </div>
@@ -782,7 +605,7 @@ export const MembershipView: React.FC<MembershipViewProps> = () => {
                     </div>
 
                     <p className="text-[11px] text-[#793A27] mb-2.5 leading-normal">
-                      यदि आप चाहें तो पहचान पत्र पर अपनी फोटो जोड़ने हेतु अपनी पासपोर्ट साइज फोटो अपलोड कर सकते हैं।
+                      यदि आप चाहें तो सेवादार रिकॉर्ड हेतु अपनी पासपोर्ट साइज फोटो अपलोड कर सकते हैं।
                     </p>
 
                     {photoPreview ? (
@@ -1104,7 +927,7 @@ export const MembershipView: React.FC<MembershipViewProps> = () => {
                   )}
                 </button>
                 <p className="text-[11px] text-gray-500 mt-2">
-                  ✓ कोई शुल्क नहीं • तत्काल डिजिटल पहचान पत्र जनरेट होगा
+                  ✓ कोई शुल्क नहीं • तत्काल पंजीकरण पुष्टि प्राप्त होगी
                 </p>
               </div>
             </form>
@@ -1142,10 +965,10 @@ export const MembershipView: React.FC<MembershipViewProps> = () => {
               <BadgeCheck className="w-5 h-5" />
             </div>
             <h4 className="font-serif font-bold text-base text-[#5B2A1B] mb-2">
-              सम्मान एवं पहचान पत्र
+              सेवादार सम्मान एवं सहभागिता
             </h4>
             <p className="text-xs text-[#793A27] leading-relaxed">
-              पंजीकृत सेवादार को धाम का आधिकारिक डिजिटल पहचान पत्र प्रदान किया जाता है, जिससे आयोजनों एवं अभियानों में प्राथमिकता से सहभागिता मिलती है।
+              पंजीकृत सेवादार को धाम के सभी 6 महाअभियानों, गौशाला सेवा एवं प्रमुख धार्मिक आयोजनों में प्राथमिकता से सहभागिता का अवसर प्राप्त होता है।
             </p>
           </div>
         </div>

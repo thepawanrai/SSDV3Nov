@@ -42,16 +42,16 @@ export const Header: React.FC<HeaderProps> = ({ onOpenDonate }) => {
   ];
 
   const constantMessage =
-    'हरे कृष्ण महामंत्र : हरे कृष्ण हरे कृष्ण, कृष्ण कृष्ण हरे हरे। हरे राम हरे राम, राम राम हरे हरे॥  • वसुधैव कुटुम्बकम् : सत्य सनातन धाम का मुख्य उद्देश्य है कि सत्य सनातनियों के सहयोग से पूरे विश्व पटल पर प्रत्येक राज्य के जिले-स्तर पर श्री श्री राधा कृष्ण बिहारी जी का भव्य मंदिर 7 से 10 एकड़ की स्थापना करना।';
+    'हरे कृष्ण महामंत्र : हरे कृष्ण हरे कृष्ण, कृष्ण कृष्ण हरे हरे। हरे राम हरे राम, राम राम हरे हरे॥ • वसुधैव कुटुम्बकम् : सत्य सनातन धाम का मुख्य उद्देश्य है कि सत्य सनातनियों के सहयोग से पूरे विश्व पटल पर प्रत्येक राज्य के जिले-स्तर पर श्री श्री राधा कृष्ण बिहारी जी का भव्य मंदिर (7 से 10 एकड़) की स्थापना करना।';
 
   return (
     <>
       {/* Top Header Bar: Continuous constant scrolling announcement without any icons or CTA button */}
       <div className="bg-[#481E13] text-[#FAF7F2] text-xs font-sans border-b border-[#5B2A1B]/40 relative z-50 overflow-hidden py-2">
         <div className="w-full overflow-hidden whitespace-nowrap relative flex items-center">
-          <div className="animate-marquee flex items-center space-x-16 text-[12px] sm:text-xs font-serif tracking-wider text-[#DFB25A]">
-            <span>{constantMessage}</span>
-            <span>{constantMessage}</span>
+          <div className="animate-marquee flex items-center text-[12px] sm:text-xs font-serif tracking-wider text-[#DFB25A]">
+            <span className="pr-16">{constantMessage}</span>
+            <span className="pr-16">{constantMessage}</span>
           </div>
         </div>
       </div>
@@ -60,8 +60,8 @@ export const Header: React.FC<HeaderProps> = ({ onOpenDonate }) => {
       <header
         className={`sticky top-0 z-40 w-full transition-all duration-300 ${
           isScrolled
-            ? 'bg-white/95 backdrop-blur-md shadow-xs py-2.5 border-b border-slate-200'
-            : 'bg-white py-3 border-b border-slate-200/80'
+            ? 'bg-[#FAF7F2]/95 backdrop-blur-md shadow-xs py-2.5 border-b border-[#E7D7C4]'
+            : 'bg-[#FAF7F2] py-3 border-b border-[#E7D7C4]/90'
         }`}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between relative min-h-[48px] sm:min-h-[52px]">
@@ -105,8 +105,8 @@ export const Header: React.FC<HeaderProps> = ({ onOpenDonate }) => {
                 className={({ isActive }) =>
                   `px-3 py-1.5 text-sm font-medium transition-colors cursor-pointer rounded-md ${
                     isActive
-                      ? 'text-[#5B2A1B] font-bold bg-slate-100'
-                      : 'text-slate-700 hover:text-[#5B2A1B] hover:bg-slate-50'
+                      ? 'text-[#5B2A1B] font-bold bg-[#F3EADA]'
+                      : 'text-[#3E2B23] hover:text-[#5B2A1B] hover:bg-[#F3EADA]/60'
                   }`
                 }
               >
@@ -155,7 +155,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenDonate }) => {
             <div className="flex lg:hidden items-center">
               <button
                 onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-                className="p-1.5 -mr-1 text-[#5B2A1B] hover:bg-slate-100 rounded-md focus:outline-none cursor-pointer"
+                className="p-1.5 -mr-1 text-[#5B2A1B] hover:bg-[#F3EADA] rounded-md focus:outline-none cursor-pointer"
                 aria-label="Toggle Navigation Menu"
               >
                 {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
@@ -166,10 +166,10 @@ export const Header: React.FC<HeaderProps> = ({ onOpenDonate }) => {
 
         {/* Mobile Full Dropdown Menu */}
         {mobileMenuOpen && (
-          <div className="lg:hidden bg-white border-b border-slate-200 shadow-lg animate-in fade-in duration-150">
+          <div className="lg:hidden bg-[#FAF7F2] border-b border-[#E7D7C4] shadow-lg animate-in fade-in duration-150">
             <div className="px-4 pt-3 pb-5 space-y-1">
-              <div className="px-3 py-2 bg-slate-50 border border-slate-200 rounded-md mb-3 flex items-center justify-between">
-                <span className="text-xs text-stone-600 font-semibold">{siteConfig.tagline}</span>
+              <div className="px-3 py-2 bg-[#F3EADA] border border-[#E7D7C4] rounded-md mb-3 flex items-center justify-between">
+                <span className="text-xs text-[#793A27] font-semibold">{siteConfig.tagline}</span>
                 <span className="text-xs text-[#5B2A1B] font-bold">ग्राम – पासुन, मौदहा</span>
               </div>
 
@@ -184,8 +184,8 @@ export const Header: React.FC<HeaderProps> = ({ onOpenDonate }) => {
                     className={({ isActive }) =>
                       `w-full flex items-center justify-between px-3.5 py-2.5 text-sm font-medium rounded-md transition-colors ${
                         isActive
-                          ? 'bg-[#5B2A1B] text-white font-bold'
-                          : 'text-slate-800 hover:bg-slate-100'
+                          ? 'bg-[#5B2A1B] text-[#FAF7F2] font-bold'
+                          : 'text-[#3E2B23] hover:bg-[#F3EADA]'
                       }`
                     }
                   >

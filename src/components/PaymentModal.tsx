@@ -98,12 +98,12 @@ export const PaymentModal: React.FC<PaymentModalProps> = ({
   const currentSevaObj = sevasData.find((s) => s.id === selectedSeva);
 
   return (
-    <div className="fixed inset-0 z-50 overflow-y-auto bg-black/60 backdrop-blur-xs flex items-center justify-center p-3 sm:p-6 animate-in fade-in duration-200">
+    <div className="fixed inset-0 z-50 overflow-y-auto bg-[#1C0B06]/60 backdrop-blur-xs flex items-center justify-center p-3 sm:p-6 animate-in fade-in duration-200">
       <div className="bg-[#FAF7F2] border border-[#E7D7C4] rounded-xl shadow-2xl max-w-3xl w-full overflow-hidden text-[#2D2421] my-8 max-h-[92vh] flex flex-col">
         {/* Modal Header */}
-        <div className="bg-[#5B2A1B] text-[#FAF7F2] px-6 py-4 flex items-center justify-between border-b border-[#3E1B10]">
+        <div className="bg-[#481E13] text-[#FAF7F2] px-6 py-4 flex items-center justify-between border-b border-[#DFB25A]/40">
           <div className="flex items-center space-x-3">
-            <div className="w-8 h-8 rounded-full bg-white p-0.5 flex-shrink-0 flex items-center justify-center">
+            <div className="w-8 h-8 rounded-full bg-[#FAF7F2] p-0.5 flex-shrink-0 flex items-center justify-center border border-[#DFB25A]/60">
               <img
                 src="/ssd-logo-transparent.png"
                 alt="Logo"
@@ -114,27 +114,27 @@ export const PaymentModal: React.FC<PaymentModalProps> = ({
               />
             </div>
             <div>
-              <h3 className="font-serif font-bold text-lg leading-tight">
+              <h3 className="font-serif font-bold text-lg leading-tight text-[#DFB25A]">
                 सेवा सहयोग एवं समर्पण
               </h3>
-              <p className="text-xs text-[#DFB25A]">
+              <p className="text-xs text-[#FAF7F2]/85 font-medium">
                 {siteConfig.name} • {siteConfig.tagline}
               </p>
             </div>
           </div>
           <button
             onClick={onClose}
-            className="text-[#FAF7F2]/80 hover:text-white p-1 rounded-md hover:bg-[#3E1B10] transition-colors"
+            className="text-[#FAF7F2]/80 hover:text-[#DFB25A] p-1 rounded-md hover:bg-white/10 transition-colors cursor-pointer"
           >
             <X className="w-5 h-5" />
           </button>
         </div>
 
         {/* Modal Body */}
-        <div className="overflow-y-auto p-5 sm:p-6 space-y-6">
+        <div className="overflow-y-auto p-5 sm:p-6 space-y-6 bg-[#FAF7F2]">
           {submitted ? (
-            <div className="py-10 px-4 text-center space-y-4 bg-white rounded-lg border border-[#E7D7C4] shadow-xs">
-              <div className="w-16 h-16 bg-[#265B33]/10 text-[#265B33] rounded-full mx-auto flex items-center justify-center">
+            <div className="py-10 px-4 text-center space-y-4 bg-[#FFFDF9] rounded-lg border border-[#E7D7C4] shadow-xs">
+              <div className="w-16 h-16 bg-[#EAF5EC] text-[#265B33] rounded-full mx-auto flex items-center justify-center border border-[#265B33]/30">
                 <Check className="w-8 h-8" />
               </div>
               <h4 className="font-serif text-2xl font-bold text-[#5B2A1B]">
@@ -146,11 +146,11 @@ export const PaymentModal: React.FC<PaymentModalProps> = ({
               <div className="p-4 bg-[#FAF7F2] rounded-md max-w-md mx-auto text-left text-xs text-[#3E2B23] space-y-1.5 border border-[#E7D7C4]">
                 <p><strong>सेवा:</strong> {currentSevaObj?.hindiName || 'सत्य सनातन धाम सेवा'}</p>
                 <p><strong>सहयोग राशि:</strong> ₹{customAmount}</p>
-                <p><strong>यूटीआर / आईडी:</strong> <code className="font-mono text-[#5B2A1B]">{utrNumber}</code></p>
+                <p><strong>यूटीआर / आईडी:</strong> <code className="font-mono text-[#793A27] font-semibold">{utrNumber}</code></p>
                 <p><strong>सेवाधारी:</strong> {fullName} ({mobile})</p>
                 {dedicatedTo && <p><strong>संकल्प / समर्पण:</strong> {dedicatedTo} ({occasion})</p>}
               </div>
-              <p className="text-xs text-stone-500 italic">
+              <p className="text-xs text-[#793A27]/80 italic">
                 किसी भी सहायता के लिए संपर्क करें: {siteConfig.contact.primaryPhone}
               </p>
               <div className="pt-2">
@@ -159,7 +159,7 @@ export const PaymentModal: React.FC<PaymentModalProps> = ({
                     setSubmitted(false);
                     onClose();
                   }}
-                  className="px-6 py-2.5 bg-[#5B2A1B] text-[#FAF7F2] font-bold text-sm rounded-md hover:bg-[#3E1B10] transition-colors"
+                  className="px-6 py-2.5 bg-[#5B2A1B] text-[#FAF7F2] font-bold text-sm rounded-md hover:bg-[#3E1B10] transition-colors cursor-pointer"
                 >
                   समाप्त करें
                 </button>
@@ -175,7 +175,7 @@ export const PaymentModal: React.FC<PaymentModalProps> = ({
                   className={`pb-2.5 px-4 text-sm font-bold transition-all border-b-2 cursor-pointer ${
                     activeTab === 'details'
                       ? 'border-[#5B2A1B] text-[#5B2A1B]'
-                      : 'border-transparent text-stone-500 hover:text-[#5B2A1B]'
+                      : 'border-transparent text-[#793A27]/70 hover:text-[#5B2A1B]'
                   }`}
                 >
                   1. बैंक एवं यूपीआई विवरण (Step 1)
@@ -186,7 +186,7 @@ export const PaymentModal: React.FC<PaymentModalProps> = ({
                   className={`pb-2.5 px-4 text-sm font-bold transition-all border-b-2 cursor-pointer ${
                     activeTab === 'confirm'
                       ? 'border-[#5B2A1B] text-[#5B2A1B]'
-                      : 'border-transparent text-stone-500 hover:text-[#5B2A1B]'
+                      : 'border-transparent text-[#793A27]/70 hover:text-[#5B2A1B]'
                   }`}
                 >
                   2. भुगतान पुष्टि फॉर्म (Step 2)
@@ -196,8 +196,8 @@ export const PaymentModal: React.FC<PaymentModalProps> = ({
               {activeTab === 'details' ? (
                 <div className="space-y-6">
                   {/* Seva selection preview */}
-                  <div className="bg-[#FCFAF6] border border-[#E7D7C4] p-4 rounded-lg">
-                    <label className="block text-xs font-bold text-[#5B2A1B] uppercase tracking-wide mb-1.5">
+                  <div className="bg-[#FFFDF9] border border-[#E7D7C4] p-4 rounded-lg">
+                    <label className="block text-xs font-bold text-[#793A27] uppercase tracking-wide mb-1.5">
                       सेवा का चयन करें (Choose Seva)
                     </label>
                     <select
@@ -209,7 +209,7 @@ export const PaymentModal: React.FC<PaymentModalProps> = ({
                           setCustomAmount(sel.amount.toString());
                         }
                       }}
-                      className="w-full p-2.5 bg-white border border-[#CBD5E1] rounded-md text-sm text-[#2D2421] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
+                      className="w-full p-2.5 bg-[#FAF7F2] border border-[#E7D7C4] rounded-md text-sm text-[#2D2421] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
                     >
                       {sevasData.map((s) => (
                         <option key={s.id} value={s.id}>
@@ -225,16 +225,16 @@ export const PaymentModal: React.FC<PaymentModalProps> = ({
 
                     <div className="mt-3 space-y-2">
                       <div className="flex-1">
-                        <label className="block text-xs font-medium text-stone-600 mb-1">
+                        <label className="block text-xs font-medium text-[#6E5046] mb-1">
                           सहयोग राशि (Contribution Amount ₹) - QR राशि स्वतः अपडेट होगी
                         </label>
                         <div className="relative">
-                          <span className="absolute left-3 top-2.5 text-stone-500 font-bold">₹</span>
+                          <span className="absolute left-3 top-2.5 text-[#793A27] font-bold">₹</span>
                           <input
                             type="number"
                             value={customAmount}
                             onChange={(e) => setCustomAmount(e.target.value)}
-                            className="w-full pl-8 pr-3 py-2 bg-white border border-[#CBD5E1] rounded-md text-sm font-bold text-[#5B2A1B]"
+                            className="w-full pl-8 pr-3 py-2 bg-[#FAF7F2] border border-[#E7D7C4] rounded-md text-sm font-bold text-[#5B2A1B] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
                             placeholder="राशि दर्ज करें"
                           />
                         </div>
@@ -248,8 +248,8 @@ export const PaymentModal: React.FC<PaymentModalProps> = ({
                             onClick={() => setCustomAmount(preset)}
                             className={`px-2 py-1 text-[11px] font-semibold rounded transition-colors cursor-pointer ${
                               customAmount === preset
-                                ? 'bg-[#5B2A1B] text-white'
-                                : 'bg-white text-stone-700 border border-[#E7D7C4] hover:bg-[#F2ECE1]'
+                                ? 'bg-[#5B2A1B] text-[#FAF7F2]'
+                                : 'bg-[#FAF7F2] text-[#3E2B23] border border-[#E7D7C4] hover:bg-[#F3EADA]'
                             }`}
                           >
                             ₹{Number(preset).toLocaleString('en-IN')}
@@ -260,23 +260,23 @@ export const PaymentModal: React.FC<PaymentModalProps> = ({
                   </div>
 
                   {/* Official Bank Account Information */}
-                  <div className="bg-white border-2 border-[#5B2A1B]/30 rounded-xl p-5 shadow-xs space-y-4">
+                  <div className="bg-[#FFFDF9] border border-[#E7D7C4] rounded-xl p-5 shadow-xs space-y-4">
                     <div className="flex items-center justify-between pb-3 border-b border-[#E7D7C4]">
                       <div className="flex items-center space-x-2">
-                        <ShieldCheck className="w-5 h-5 text-[#265B33]" />
+                        <ShieldCheck className="w-5 h-5 text-[#793A27]" />
                         <span className="font-serif font-bold text-base text-[#5B2A1B]">
                           अधिकृत बैंक खाता विवरण
                         </span>
                       </div>
-                      <span className="text-xs bg-[#FAF7F2] text-[#793A27] px-2.5 py-1 rounded border border-[#E7D7C4] font-medium">
+                      <span className="text-xs bg-[#F3EADA] text-[#793A27] px-2.5 py-1 rounded border border-[#E7D7C4] font-medium">
                         भारतीय स्टेट बैंक
                       </span>
                     </div>
 
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs font-sans">
                       <div className="space-y-1">
-                        <span className="text-stone-500 block">खाताधारक का नाम (Account Holder):</span>
-                        <div className="font-bold text-sm text-[#2D2421]">
+                        <span className="text-[#793A27]/80 block">खाताधारक का नाम (Account Holder):</span>
+                        <div className="font-bold text-sm text-[#5B2A1B]">
                           {siteConfig.payment.accountHolder}
                         </div>
                         <span className="text-[11px] text-[#793A27] block font-medium">
@@ -285,11 +285,11 @@ export const PaymentModal: React.FC<PaymentModalProps> = ({
                       </div>
 
                       <div className="space-y-1">
-                        <span className="text-stone-500 block">बैंक एवं शाखा (Bank &amp; Branch):</span>
-                        <div className="font-bold text-sm text-[#2D2421]">
+                        <span className="text-[#793A27]/80 block">बैंक एवं शाखा (Bank &amp; Branch):</span>
+                        <div className="font-bold text-sm text-[#5B2A1B]">
                           {siteConfig.payment.bank}
                         </div>
-                        <span className="text-[11px] text-stone-600 block">
+                        <span className="text-[11px] text-[#6E5046] block">
                           {siteConfig.payment.branch}
                         </span>
                       </div>
@@ -299,7 +299,7 @@ export const PaymentModal: React.FC<PaymentModalProps> = ({
                     <div className="space-y-2.5 pt-2">
                       <div className="flex items-center justify-between p-3 bg-[#FAF7F2] rounded-lg border border-[#E7D7C4]">
                         <div>
-                          <span className="text-[11px] text-stone-500 block">खाता संख्या (Account No):</span>
+                          <span className="text-[11px] text-[#793A27]/80 block">खाता संख्या (Account No):</span>
                           <span className="font-mono text-base font-bold text-[#5B2A1B] tracking-wider">
                             {siteConfig.payment.accountNumber}
                           </span>
@@ -307,12 +307,12 @@ export const PaymentModal: React.FC<PaymentModalProps> = ({
                         <button
                           type="button"
                           onClick={() => handleCopy(siteConfig.payment.accountNumber, 'acc')}
-                          className="px-3 py-1.5 bg-white border border-[#CBD5E1] rounded text-xs font-semibold text-[#5B2A1B] hover:bg-[#ECE4D6] transition-colors inline-flex items-center space-x-1 cursor-pointer"
+                          className="px-3 py-1.5 bg-[#FFFDF9] border border-[#E7D7C4] rounded text-xs font-semibold text-[#5B2A1B] hover:bg-[#F3EADA] transition-colors inline-flex items-center space-x-1 cursor-pointer"
                         >
                           {copiedField === 'acc' ? (
                             <>
-                              <Check className="w-3.5 h-3.5 text-green-600" />
-                              <span className="text-green-700">कॉपी हुआ!</span>
+                              <Check className="w-3.5 h-3.5 text-[#265B33]" />
+                              <span className="text-[#265B33]">कॉपी हुआ!</span>
                             </>
                           ) : (
                             <>
@@ -325,7 +325,7 @@ export const PaymentModal: React.FC<PaymentModalProps> = ({
 
                       <div className="flex items-center justify-between p-3 bg-[#FAF7F2] rounded-lg border border-[#E7D7C4]">
                         <div>
-                          <span className="text-[11px] text-stone-500 block">IFSC Code:</span>
+                          <span className="text-[11px] text-[#793A27]/80 block">IFSC Code:</span>
                           <span className="font-mono text-base font-bold text-[#5B2A1B] tracking-wider">
                             {siteConfig.payment.ifsc}
                           </span>
@@ -333,12 +333,12 @@ export const PaymentModal: React.FC<PaymentModalProps> = ({
                         <button
                           type="button"
                           onClick={() => handleCopy(siteConfig.payment.ifsc, 'ifsc')}
-                          className="px-3 py-1.5 bg-white border border-[#CBD5E1] rounded text-xs font-semibold text-[#5B2A1B] hover:bg-[#ECE4D6] transition-colors inline-flex items-center space-x-1 cursor-pointer"
+                          className="px-3 py-1.5 bg-[#FFFDF9] border border-[#E7D7C4] rounded text-xs font-semibold text-[#5B2A1B] hover:bg-[#F3EADA] transition-colors inline-flex items-center space-x-1 cursor-pointer"
                         >
                           {copiedField === 'ifsc' ? (
                             <>
-                              <Check className="w-3.5 h-3.5 text-green-600" />
-                              <span className="text-green-700">कॉपी हुआ!</span>
+                              <Check className="w-3.5 h-3.5 text-[#265B33]" />
+                              <span className="text-[#265B33]">कॉपी हुआ!</span>
                             </>
                           ) : (
                             <>
@@ -350,20 +350,20 @@ export const PaymentModal: React.FC<PaymentModalProps> = ({
                       </div>
 
                       {/* Official UPI QR Code Card */}
-                      <div className="p-4 bg-[#FAF7F2] rounded-xl border border-[#DFB25A]/60 space-y-3">
+                      <div className="p-4 bg-[#FAF7F2] rounded-xl border border-[#E7D7C4] space-y-3">
                         <div className="flex items-center justify-between flex-wrap gap-2">
                           <div className="flex items-center space-x-2 text-[#5B2A1B]">
-                            <QrCode className="w-4 h-4 text-[#265B33]" />
+                            <QrCode className="w-4 h-4 text-[#793A27]" />
                             <h4 className="font-serif font-bold text-sm">
                               स्कैन करके भुगतान करें (आधिकारिक UPI QR कोड)
                             </h4>
                           </div>
-                          <span className="text-[11px] font-semibold text-[#194023] bg-[#E2EEDF] px-2 py-0.5 rounded border border-[#265B33]/30">
+                          <span className="text-[11px] font-semibold text-[#793A27] bg-[#F4EDE1] px-2 py-0.5 rounded border border-[#DFB25A]/50">
                             PhonePe / GPay / Paytm / BHIM
                           </span>
                         </div>
 
-                        <div className="flex flex-col sm:flex-row items-center gap-4 bg-white p-3.5 rounded-lg border border-[#E7D7C4]">
+                        <div className="flex flex-col sm:flex-row items-center gap-4 bg-[#FFFDF9] p-3.5 rounded-lg border border-[#E7D7C4]">
                           <div className="flex-shrink-0">
                             <DynamicUpiQr
                               amount={customAmount}
@@ -376,25 +376,25 @@ export const PaymentModal: React.FC<PaymentModalProps> = ({
                               <p className="font-serif font-bold text-sm text-[#5B2A1B]">
                                 {siteConfig.payment.accountHolder} (सत्य सनातन धाम)
                               </p>
-                              <p className="text-xs text-stone-600 leading-relaxed mt-0.5">
+                              <p className="text-xs text-[#6E5046] leading-relaxed mt-0.5">
                                 किसी भी UPI ऐप से यह QR कोड स्कैन कर सीधे सेवा राशि समर्पित करें, अथवा खाता संख्या व IFSC से NEFT / RTGS / IMPS करें।
                               </p>
                             </div>
-                            <div className="flex items-center justify-between p-2 bg-[#E2EEDF] rounded border border-[#265B33]/30">
+                            <div className="flex items-center justify-between p-2 bg-[#F3EADA] rounded border border-[#E7D7C4]">
                               <div className="text-left">
-                                <span className="text-[10px] text-[#194023] block font-medium">UPI ID:</span>
-                                <span className="font-mono text-xs font-bold text-[#194023]">
+                                <span className="text-[10px] text-[#793A27] block font-medium">UPI ID:</span>
+                                <span className="font-mono text-xs font-bold text-[#5B2A1B]">
                                   {siteConfig.payment.upiId}
                                 </span>
                               </div>
                               <button
                                 type="button"
                                 onClick={() => handleCopy(siteConfig.payment.upiId, 'upi')}
-                                className="px-2.5 py-1 bg-white border border-[#265B33]/40 rounded text-[11px] font-semibold text-[#194023] hover:bg-[#FAF7F2] transition-colors inline-flex items-center space-x-1 cursor-pointer"
+                                className="px-2.5 py-1 bg-[#FFFDF9] border border-[#E7D7C4] rounded text-[11px] font-semibold text-[#5B2A1B] hover:bg-[#FAF7F2] transition-colors inline-flex items-center space-x-1 cursor-pointer"
                               >
                                 {copiedField === 'upi' ? (
                                   <>
-                                    <Check className="w-3 h-3 text-green-600" />
+                                    <Check className="w-3 h-3 text-[#265B33]" />
                                     <span>कॉपी हुआ!</span>
                                   </>
                                 ) : (
@@ -411,8 +411,8 @@ export const PaymentModal: React.FC<PaymentModalProps> = ({
                     </div>
 
                     {/* Disclaimer box as specified */}
-                    <div className="p-3 bg-[#FCFAF6] border border-[#E7D7C4] rounded text-xs text-[#793A27] leading-relaxed">
-                      <strong>महत्वपूर्ण सूचना:</strong> {siteConfig.payment.disclaimer}
+                    <div className="p-3 bg-[#FAF7F2] border border-[#E7D7C4] rounded text-xs text-[#3E2B23] leading-relaxed">
+                      <strong className="text-[#5B2A1B]">महत्वपूर्ण सूचना:</strong> {siteConfig.payment.disclaimer}
                     </div>
                   </div>
 
@@ -424,14 +424,14 @@ export const PaymentModal: React.FC<PaymentModalProps> = ({
                       className="px-6 py-3 bg-[#5B2A1B] hover:bg-[#3E1B10] text-[#FAF7F2] font-bold text-sm rounded-md transition-all inline-flex items-center space-x-2 cursor-pointer shadow-sm"
                     >
                       <span>भुगतान उपरांत विवरण दर्ज करें</span>
-                      <ArrowRight className="w-4 h-4" />
+                      <ArrowRight className="w-4 h-4 text-[#DFB25A]" />
                     </button>
                   </div>
                 </div>
               ) : (
                 /* Step 2: Payment Confirmation Form */
                 <form onSubmit={handleFormSubmit} className="space-y-4">
-                  <div className="bg-[#FAF0E4] p-3 rounded-md border border-[#E7D7C4] text-xs text-[#5B2A1B] leading-relaxed">
+                  <div className="bg-[#F4EDE1] p-3 rounded-md border border-[#DFB25A]/50 text-xs text-[#5B2A1B] leading-relaxed">
                     कृपया बैंक अथवा यूपीआई से भुगतान करने के उपरांत यह फॉर्म भरें ताकि आपके सेवा सहयोग का अधिकृत लेखा दर्ज किया जा सके।
                   </div>
 
@@ -446,7 +446,7 @@ export const PaymentModal: React.FC<PaymentModalProps> = ({
                         value={fullName}
                         onChange={(e) => setFullName(e.target.value)}
                         placeholder="उदा. राजेश कुमार"
-                        className="w-full p-2.5 bg-white border border-[#CBD5E1] rounded-md text-sm text-[#2D2421] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
+                        className="w-full p-2.5 bg-[#FFFDF9] border border-[#E7D7C4] rounded-md text-sm text-[#2D2421] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
                       />
                     </div>
 
@@ -460,7 +460,7 @@ export const PaymentModal: React.FC<PaymentModalProps> = ({
                         value={mobile}
                         onChange={(e) => setMobile(e.target.value)}
                         placeholder="+91 98765 43210"
-                        className="w-full p-2.5 bg-white border border-[#CBD5E1] rounded-md text-sm text-[#2D2421] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
+                        className="w-full p-2.5 bg-[#FFFDF9] border border-[#E7D7C4] rounded-md text-sm text-[#2D2421] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
                       />
                     </div>
                   </div>
@@ -475,7 +475,7 @@ export const PaymentModal: React.FC<PaymentModalProps> = ({
                         value={email}
                         onChange={(e) => setEmail(e.target.value)}
                         placeholder="rajesh@example.com"
-                        className="w-full p-2.5 bg-white border border-[#CBD5E1] rounded-md text-sm text-[#2D2421] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
+                        className="w-full p-2.5 bg-[#FFFDF9] border border-[#E7D7C4] rounded-md text-sm text-[#2D2421] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
                       />
                     </div>
 
@@ -488,7 +488,7 @@ export const PaymentModal: React.FC<PaymentModalProps> = ({
                         required
                         value={customAmount}
                         onChange={(e) => setCustomAmount(e.target.value)}
-                        className="w-full p-2.5 bg-white border border-[#CBD5E1] rounded-md text-sm font-bold text-[#5B2A1B] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
+                        className="w-full p-2.5 bg-[#FFFDF9] border border-[#E7D7C4] rounded-md text-sm font-bold text-[#5B2A1B] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
                       />
                     </div>
                   </div>
@@ -501,7 +501,7 @@ export const PaymentModal: React.FC<PaymentModalProps> = ({
                       <select
                         value={paymentMethod}
                         onChange={(e) => setPaymentMethod(e.target.value)}
-                        className="w-full p-2 bg-white border border-[#CBD5E1] rounded-md text-xs"
+                        className="w-full p-2 bg-[#FFFDF9] border border-[#E7D7C4] rounded-md text-xs text-[#2D2421]"
                       >
                         <option value="UPI">UPI (GPay / PhonePe / Paytm)</option>
                         <option value="NEFT/IMPS">NEFT / Net Banking / IMPS</option>
@@ -518,7 +518,7 @@ export const PaymentModal: React.FC<PaymentModalProps> = ({
                         required
                         value={paymentDate}
                         onChange={(e) => setPaymentDate(e.target.value)}
-                        className="w-full p-2 bg-white border border-[#CBD5E1] rounded-md text-xs"
+                        className="w-full p-2 bg-[#FFFDF9] border border-[#E7D7C4] rounded-md text-xs text-[#2D2421]"
                       />
                     </div>
 
@@ -532,14 +532,14 @@ export const PaymentModal: React.FC<PaymentModalProps> = ({
                         value={utrNumber}
                         onChange={(e) => setUtrNumber(e.target.value)}
                         placeholder="उदा. 429384729104"
-                        className="w-full p-2 bg-white border border-[#CBD5E1] rounded-md text-xs font-mono"
+                        className="w-full p-2 bg-[#FFFDF9] border border-[#E7D7C4] rounded-md text-xs font-mono text-[#2D2421]"
                       />
                     </div>
                   </div>
 
                   <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                     <div>
-                      <label className="block text-xs font-medium text-stone-600 mb-1">
+                      <label className="block text-xs font-medium text-[#6E5046] mb-1">
                         किसके नाम समर्पित (Dedicated To)
                       </label>
                       <input
@@ -547,12 +547,12 @@ export const PaymentModal: React.FC<PaymentModalProps> = ({
                         value={dedicatedTo}
                         onChange={(e) => setDedicatedTo(e.target.value)}
                         placeholder="उदा. पूज्य माता-पिता की स्मृति में"
-                        className="w-full p-2 bg-white border border-[#CBD5E1] rounded-md text-xs"
+                        className="w-full p-2 bg-[#FFFDF9] border border-[#E7D7C4] rounded-md text-xs text-[#2D2421]"
                       />
                     </div>
 
                     <div>
-                      <label className="block text-xs font-medium text-stone-600 mb-1">
+                      <label className="block text-xs font-medium text-[#6E5046] mb-1">
                         पावन अवसर (Occasion)
                       </label>
                       <input
@@ -560,12 +560,12 @@ export const PaymentModal: React.FC<PaymentModalProps> = ({
                         value={occasion}
                         onChange={(e) => setOccasion(e.target.value)}
                         placeholder="उदा. जन्मदिन / विवाह वर्षगांठ"
-                        className="w-full p-2 bg-white border border-[#CBD5E1] rounded-md text-xs"
+                        className="w-full p-2 bg-[#FFFDF9] border border-[#E7D7C4] rounded-md text-xs text-[#2D2421]"
                       />
                     </div>
 
                     <div>
-                      <label className="block text-xs font-medium text-stone-600 mb-1">
+                      <label className="block text-xs font-medium text-[#6E5046] mb-1">
                         शहर / निवास (City/State)
                       </label>
                       <input
@@ -573,19 +573,19 @@ export const PaymentModal: React.FC<PaymentModalProps> = ({
                         value={city}
                         onChange={(e) => setCity(e.target.value)}
                         placeholder="उदा. लखनऊ / कानपुर"
-                        className="w-full p-2 bg-white border border-[#CBD5E1] rounded-md text-xs"
+                        className="w-full p-2 bg-[#FFFDF9] border border-[#E7D7C4] rounded-md text-xs text-[#2D2421]"
                       />
                     </div>
                   </div>
 
                   {/* Screenshot upload simulation */}
                   <div>
-                    <label className="block text-xs font-medium text-stone-600 mb-1">
+                    <label className="block text-xs font-medium text-[#6E5046] mb-1">
                       भुगतान का स्क्रीनशॉट / रसीद (Optional Screenshot)
                     </label>
-                    <label className="flex items-center justify-center p-3 border-2 border-dashed border-[#CBD5E1] hover:border-[#5B2A1B] rounded-lg cursor-pointer bg-white transition-colors">
-                      <Upload className="w-4 h-4 text-stone-400 mr-2" />
-                      <span className="text-xs text-stone-600">
+                    <label className="flex items-center justify-center p-3 border-2 border-dashed border-[#E7D7C4] hover:border-[#793A27] rounded-lg cursor-pointer bg-[#FFFDF9] transition-colors">
+                      <Upload className="w-4 h-4 text-[#793A27]/60 mr-2" />
+                      <span className="text-xs text-[#6E5046]">
                         {screenshotName || 'स्क्रीनशॉट फाइल चुनें (JPG, PNG)'}
                       </span>
                       <input
@@ -605,7 +605,7 @@ export const PaymentModal: React.FC<PaymentModalProps> = ({
                     <button
                       type="button"
                       onClick={() => setActiveTab('details')}
-                      className="text-xs text-stone-600 hover:text-[#5B2A1B] underline cursor-pointer"
+                      className="text-xs text-[#793A27] hover:text-[#5B2A1B] underline cursor-pointer"
                     >
                       ← बैंक विवरण पुनः देखें
                     </button>

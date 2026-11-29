@@ -175,7 +175,7 @@ export const siteConfig = {
         amount: 2001,
         dedication: "पूज्य माता-पिता के नाम",
         avatarText: "SV",
-        avatarBg: "#D9531E"
+        avatarBg: "#793A27"
       },
       {
         name: "राजेश कुमार शर्मा (Rajesh Sharma)",
@@ -184,7 +184,7 @@ export const siteConfig = {
         amount: 5001,
         dedication: "परिवार के सुख-समृद्धि एवं शांति हेतु",
         avatarText: "RS",
-        avatarBg: "#2E7D32"
+        avatarBg: "#265B33"
       },
       {
         name: "डॉ. अरविन्द पटेल (Dr. Arvind Patel)",
@@ -193,7 +193,7 @@ export const siteConfig = {
         amount: 3001,
         dedication: "पूर्वजों की पावन पुण्यस्मृति में",
         avatarText: "AP",
-        avatarBg: "#C59B27"
+        avatarBg: "#B34909"
       },
       {
         name: "मीनाक्षी एवं आलोक गुप्ता (M. & A. Gupta)",
@@ -202,7 +202,7 @@ export const siteConfig = {
         amount: 2001,
         dedication: "विवाह की 10वीं वर्षगांठ के पावन अवसर पर",
         avatarText: "AG",
-        avatarBg: "#7A3B27"
+        avatarBg: "#3E1B10"
       }
     ],
     web3formsAccessKey: "400e28fe-032b-42ee-993a-2ebbd4d17640",

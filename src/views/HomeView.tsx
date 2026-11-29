@@ -40,7 +40,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
 
       {/* 2. TRUST & IDENTITY STRIP */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-6 sm:-mt-10 relative z-20">
-        <div className="bg-white rounded-xl shadow-md border border-[#E7D7C4] p-5 sm:p-6 grid grid-cols-2 md:grid-cols-4 gap-4 divide-y sm:divide-y-0 sm:divide-x divide-[#E7D7C4]">
+        <div className="bg-[#FFFDF9] rounded-xl shadow-md border border-[#E7D7C4] p-5 sm:p-6 grid grid-cols-2 md:grid-cols-4 gap-4 divide-y sm:divide-y-0 sm:divide-x divide-[#E7D7C4]">
           <div className="p-2 sm:p-3 text-center sm:text-left">
             <div className="text-xs uppercase text-[#793A27] font-semibold tracking-wider">
               पावन धाम
@@ -48,7 +48,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
             <div className="font-serif font-bold text-base sm:text-lg text-[#5B2A1B] mt-0.5">
               सत्य सनातन धाम
             </div>
-            <div className="text-[11px] text-stone-500 font-sans mt-0.5">
+            <div className="text-[11px] text-[#793A27]/80 font-sans mt-0.5">
               पासुन, मौदहा (हमीरपुर)
             </div>
           </div>
@@ -60,7 +60,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
             <div className="font-serif font-bold text-base sm:text-lg text-[#5B2A1B] mt-0.5">
               श्री श्री राधा कृष्ण बिहारी जी मंदिर
             </div>
-            <div className="text-[11px] text-stone-500 font-sans mt-0.5">
+            <div className="text-[11px] text-[#793A27]/80 font-sans mt-0.5">
               25,000 वर्ग फीट परिसर
             </div>
           </div>
@@ -72,7 +72,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
             <div className="font-serif font-bold text-base sm:text-lg text-[#265B33] mt-0.5">
               11,000 वृक्षों का संकल्प
             </div>
-            <div className="text-[11px] text-stone-500 font-sans mt-0.5">
+            <div className="text-[11px] text-[#793A27]/80 font-sans mt-0.5">
               प्रथम चरण: 1,100 वृक्ष (11 अक्टू.)
             </div>
           </div>
@@ -84,7 +84,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
             <div className="font-serif font-bold text-base sm:text-lg text-[#5B2A1B] mt-0.5">
               गौ • गुरुकुल • अन्न दान
             </div>
-            <div className="text-[11px] text-stone-500 font-sans mt-0.5">
+            <div className="text-[11px] text-[#793A27]/80 font-sans mt-0.5">
               पारदर्शी एवं समर्पित प्रयास
             </div>
           </div>
@@ -98,7 +98,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
             <div className="inline-flex items-center space-x-2 text-xs font-bold uppercase tracking-widest text-[#793A27] mb-2">
               <span>संस्था परिचय</span>
               <span>•</span>
-              <span className="text-[#C49033]">सत्य सनातन धाम</span>
+              <span className="text-[#5B2A1B]">सत्य सनातन धाम</span>
             </div>
 
             <h2 className="font-serif text-2xl sm:text-4xl font-bold text-[#5B2A1B] leading-normal pt-1">
@@ -119,11 +119,11 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 className="px-5 py-2.5 bg-[#5B2A1B] text-[#FAF7F2] hover:bg-[#3E1B10] text-sm font-bold rounded-md transition-colors cursor-pointer inline-flex items-center space-x-2 shadow-xs"
               >
                 <span>विस्तृत परिचय पढ़ें</span>
-                <ArrowRight className="w-4 h-4" />
+                <ArrowRight className="w-4 h-4 text-[#DFB25A]" />
               </Link>
               <Link
                 to="/temple"
-                className="px-5 py-2.5 bg-white text-[#5B2A1B] border border-[#CBD5E1] hover:bg-[#FAF7F2] text-sm font-semibold rounded-md transition-colors cursor-pointer"
+                className="px-5 py-2.5 bg-[#FFFDF9] text-[#5B2A1B] border border-[#E7D7C4] hover:bg-[#F3EADA] text-sm font-semibold rounded-md transition-colors cursor-pointer"
               >
                 मंदिर निर्माण व दर्शन
               </Link>
@@ -131,7 +131,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
           </div>
 
           <div className="lg:col-span-5">
-            <div className="relative rounded-2xl overflow-hidden border-4 border-white shadow-xl bg-[#5B2A1B]/5">
+            <div className="relative rounded-2xl overflow-hidden border-4 border-[#FFFDF9] shadow-xl bg-[#F3EADA]">
               <img
                 src="/2.png"
                 alt="मंदिर संकुल मास्टर दृश्य"
@@ -158,7 +158,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
       </section>
 
       {/* 4. OUR THREE PILLARS (सेवा • संस्कार • सनातन) */}
-      <section className="bg-[#FAF0E4]/60 border-y border-[#E7D7C4] py-14 sm:py-20">
+      <section className="bg-[#F3EADA]/65 border-y border-[#E7D7C4] py-14 sm:py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           <div className="text-center max-w-2xl mx-auto space-y-2">
             <span className="inline-block text-xs uppercase tracking-widest text-[#793A27] font-semibold mb-2 sm:mb-2.5">
@@ -167,15 +167,15 @@ export const HomeView: React.FC<HomeViewProps> = ({
             <h2 className="font-serif text-2xl sm:text-4xl font-bold text-[#5B2A1B] leading-normal pt-1">
               सेवा • संस्कार • सनातन
             </h2>
-            <p className="text-sm text-stone-600 font-sans">
+            <p className="text-sm text-[#6E5046] font-sans">
               यह तीन स्तंभ हमारे समस्त सेवा कार्यों, शैक्षणिक प्रकल्पों और आध्यात्मिक आयोजनों की आधारशिला हैं।
             </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {/* Pillar 1: सेवा */}
-            <div className="bg-white rounded-xl p-7 border border-[#E7D7C4] shadow-xs space-y-4 hover:shadow-md transition-shadow">
-              <div className="w-12 h-12 rounded-lg bg-[#5B2A1B]/10 text-[#5B2A1B] flex items-center justify-center font-serif text-2xl font-bold">
+            <div className="bg-[#FFFDF9] rounded-xl p-7 border border-[#E7D7C4] shadow-xs space-y-4 hover:shadow-md transition-shadow">
+              <div className="w-12 h-12 rounded-lg bg-[#F4EDE1] border border-[#DFB25A]/50 text-[#793A27] flex items-center justify-center font-serif text-2xl font-bold">
                 1
               </div>
               <h3 className="font-serif text-2xl font-bold text-[#5B2A1B]">सेवा (Service)</h3>
@@ -187,7 +187,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
               </p>
               <Link
                 to="/seva"
-                className="text-xs font-bold text-[#5B2A1B] hover:underline inline-flex items-center"
+                className="text-xs font-bold text-[#793A27] hover:underline inline-flex items-center"
               >
                 <span>सेवा प्रकल्प देखें</span>
                 <ArrowRight className="w-3.5 h-3.5 ml-1" />
@@ -195,8 +195,8 @@ export const HomeView: React.FC<HomeViewProps> = ({
             </div>
 
             {/* Pillar 2: संस्कार */}
-            <div className="bg-white rounded-xl p-7 border border-[#E7D7C4] shadow-xs space-y-4 hover:shadow-md transition-shadow">
-              <div className="w-12 h-12 rounded-lg bg-[#C49033]/15 text-[#996C1B] flex items-center justify-center font-serif text-2xl font-bold">
+            <div className="bg-[#FFFDF9] rounded-xl p-7 border border-[#E7D7C4] shadow-xs space-y-4 hover:shadow-md transition-shadow">
+              <div className="w-12 h-12 rounded-lg bg-[#F3EADA] border border-[#E7D7C4] text-[#5B2A1B] flex items-center justify-center font-serif text-2xl font-bold">
                 2
               </div>
               <h3 className="font-serif text-2xl font-bold text-[#5B2A1B]">संस्कार (Values)</h3>
@@ -208,7 +208,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
               </p>
               <Link
                 to="/gurukul"
-                className="text-xs font-bold text-[#5B2A1B] hover:underline inline-flex items-center"
+                className="text-xs font-bold text-[#793A27] hover:underline inline-flex items-center"
               >
                 <span>गुरुकुल दृष्टि जानें</span>
                 <ArrowRight className="w-3.5 h-3.5 ml-1" />
@@ -216,8 +216,8 @@ export const HomeView: React.FC<HomeViewProps> = ({
             </div>
 
             {/* Pillar 3: सनातन */}
-            <div className="bg-white rounded-xl p-7 border border-[#E7D7C4] shadow-xs space-y-4 hover:shadow-md transition-shadow">
-              <div className="w-12 h-12 rounded-lg bg-[#265B33]/10 text-[#265B33] flex items-center justify-center font-serif text-2xl font-bold">
+            <div className="bg-[#FFFDF9] rounded-xl p-7 border border-[#E7D7C4] shadow-xs space-y-4 hover:shadow-md transition-shadow">
+              <div className="w-12 h-12 rounded-lg bg-[#EAF5EC] border border-[#265B33]/30 text-[#265B33] flex items-center justify-center font-serif text-2xl font-bold">
                 3
               </div>
               <h3 className="font-serif text-2xl font-bold text-[#5B2A1B]">सनातन (Tradition)</h3>
@@ -229,7 +229,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
               </p>
               <Link
                 to="/temple"
-                className="text-xs font-bold text-[#5B2A1B] hover:underline inline-flex items-center"
+                className="text-xs font-bold text-[#793A27] hover:underline inline-flex items-center"
               >
                 <span>मंदिर दर्शन विवरण</span>
                 <ArrowRight className="w-3.5 h-3.5 ml-1" />
@@ -241,31 +241,31 @@ export const HomeView: React.FC<HomeViewProps> = ({
 
       {/* 5. FEATURED CAMPAIGN: वृक्षारोपण महाअभियान (11,000 TREES) */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="bg-[#194023] text-white rounded-2xl overflow-hidden shadow-xl border border-[#265B33] grid grid-cols-1 lg:grid-cols-12">
+        <div className="bg-[#FFFDF9] text-[#5B2A1B] rounded-2xl overflow-hidden shadow-md border border-[#E7D7C4] grid grid-cols-1 lg:grid-cols-12">
           {/* Left Text Column */}
           <div className="lg:col-span-7 p-6 sm:p-10 lg:p-12 space-y-6 flex flex-col justify-between">
             <div className="space-y-4">
               <div className="flex flex-wrap items-center gap-2">
-                <div className="inline-flex items-center space-x-1.5 px-3 py-1 rounded bg-[#265B33] text-[#A3E635] text-xs font-bold uppercase tracking-wider">
+                <div className="inline-flex items-center space-x-1.5 px-3 py-1 rounded bg-[#EAF5EC] border border-[#265B33]/30 text-[#265B33] text-xs font-bold uppercase tracking-wider">
                   <TreeDeciduous className="w-4 h-4 mr-1" />
                   <span>अभियान प्रारंभ - भव्य प्रगति पर</span>
                 </div>
-                <div className="inline-flex items-center px-2.5 py-1 rounded bg-black/30 border border-emerald-400/40 text-xs font-semibold text-emerald-200">
+                <div className="inline-flex items-center px-2.5 py-1 rounded bg-[#F4EDE1] border border-[#DFB25A]/50 text-xs font-semibold text-[#793A27]">
                   <span>₹2.36 लाख+ जनसहयोग प्राप्त</span>
                 </div>
               </div>
 
-              <h2 className="font-serif text-2xl sm:text-4xl font-bold text-white leading-tight">
+              <h2 className="font-serif text-2xl sm:text-4xl font-bold text-[#5B2A1B] leading-tight">
                 {siteConfig.treeCampaign.title}
               </h2>
 
-              <p className="text-[#A3E635] font-serif text-lg font-medium">
+              <p className="text-[#265B33] font-serif text-lg font-medium">
                 11,000 वृक्षों का पावन संकल्प • प्रथम चरण: 1,100 वृक्ष (सफलतापूर्वक संचालित)
               </p>
 
-              <div className="p-3 bg-[#112F19] rounded-lg border border-[#265B33] text-xs text-[#E2EEDF] space-y-1">
+              <div className="p-3.5 bg-[#FAF7F2] rounded-lg border border-[#E7D7C4] text-xs text-[#3E2B23] space-y-1">
                 <p>
-                  <strong>अभियान स्थिति:</strong> <span className="text-[#A3E635] font-bold">अभियान का शुभारंभ हो चुका है और यह अभूतपूर्व जनसहभागिता के साथ अत्यंत सफलतापूर्वक चल रहा है।</span>
+                  <strong>अभियान स्थिति:</strong> <span className="text-[#265B33] font-bold">अभियान का शुभारंभ हो चुका है और यह अभूतपूर्व जनसहभागिता के साथ अत्यंत सफलतापूर्वक चल रहा है।</span>
                 </p>
                 <p>
                   <strong>शुभ तिथि:</strong> {siteConfig.treeCampaign.date} (शरद नवरात्रि)
@@ -278,13 +278,13 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 </p>
               </div>
 
-              <p className="text-sm text-[#E2EEDF]/90 leading-relaxed font-sans">
-                प्रकृति की रक्षा, गोवंश एवं भावी पीढ़ियों के कल्याण हेतु सत्य सनातन धाम द्वारा वृक्षारोपण महाअभियान का शुभारंभ हो चुका है और यह विशाल स्तर पर अत्यंत उत्साहपूर्वक निरंतर प्रगति पर है। आप मात्र <strong className="text-[#A3E635] text-base">₹1,001</strong> में एक वृक्ष (5 वर्षों के संपूर्ण पोषण, खाद-पानी एवं संरक्षण सहित) समर्पित कर इस पावन महाअभियान के गौरवशाली सहभागी बन सकते हैं।
+              <p className="text-sm text-[#3E2B23] leading-relaxed font-sans">
+                प्रकृति की रक्षा, गोवंश एवं भावी पीढ़ियों के कल्याण हेतु सत्य सनातन धाम द्वारा वृक्षारोपण महाअभियान का शुभारंभ हो चुका है और यह विशाल स्तर पर अत्यंत उत्साहपूर्वक निरंतर प्रगति पर है। आप मात्र <strong className="text-[#265B33] text-base">₹1,001</strong> में एक वृक्ष (5 वर्षों के संपूर्ण पोषण, खाद-पानी एवं संरक्षण सहित) समर्पित कर इस पावन महाअभियान के गौरवशाली सहभागी बन सकते हैं।
               </p>
 
               {/* Tree Contribution Tiers */}
               <div className="pt-2">
-                <span className="text-xs text-[#DFB25A] font-semibold uppercase tracking-wider block mb-2">
+                <span className="text-xs text-[#793A27] font-semibold uppercase tracking-wider block mb-2">
                   सहयोग विकल्प:
                 </span>
                 <div className="grid grid-cols-2 sm:grid-cols-5 gap-2">
@@ -292,10 +292,10 @@ export const HomeView: React.FC<HomeViewProps> = ({
                     <button
                       key={t.count}
                       onClick={() => onOpenDonate('vriksharopan-seva', t.amount)}
-                      className="p-2 bg-[#265B33] hover:bg-[#3D7A4D] rounded text-center transition-colors cursor-pointer border border-[#3D7A4D]/40"
+                      className="p-2 bg-[#FAF7F2] hover:bg-[#F3EADA] rounded text-center transition-colors cursor-pointer border border-[#E7D7C4] hover:border-[#793A27]"
                     >
-                      <div className="text-xs font-medium text-white">{t.label}</div>
-                      <div className="text-sm font-bold text-[#A3E635]">₹{t.amount}</div>
+                      <div className="text-xs font-medium text-[#5B2A1B]">{t.label}</div>
+                      <div className="text-sm font-bold text-[#265B33]">₹{t.amount}</div>
                     </button>
                   ))}
                 </div>
@@ -305,27 +305,27 @@ export const HomeView: React.FC<HomeViewProps> = ({
             <div className="pt-4 flex flex-wrap items-center gap-3">
               <Link
                 to="/tree-plantation"
-                className="px-6 py-3 bg-[#A3E635] hover:bg-[#84CC16] text-[#194023] font-bold text-sm rounded-md transition-all shadow-md cursor-pointer inline-flex items-center space-x-2"
+                className="px-6 py-3 bg-[#5B2A1B] hover:bg-[#3E1B10] text-[#FAF7F2] font-bold text-sm rounded-md transition-all shadow-sm cursor-pointer inline-flex items-center space-x-2"
               >
                 <span>वृक्षारोपण अभियान विवरण</span>
-                <ArrowRight className="w-4 h-4" />
+                <ArrowRight className="w-4 h-4 text-[#DFB25A]" />
               </Link>
 
               <a
                 href={siteConfig.treeCampaign.externalUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="px-5 py-3 bg-white/10 hover:bg-white/20 text-white font-semibold text-sm rounded-md transition-colors border border-white/20 inline-flex items-center space-x-1.5"
+                className="px-5 py-3 bg-[#FFFDF9] hover:bg-[#F3EADA] text-[#5B2A1B] font-semibold text-sm rounded-md transition-colors border border-[#E7D7C4] inline-flex items-center space-x-1.5"
               >
                 <span>अभियान वेबसाइट</span>
-                <ExternalLink className="w-4 h-4" />
+                <ExternalLink className="w-4 h-4 text-[#793A27]" />
               </a>
             </div>
           </div>
 
           {/* Right Visual Column (Satellite Map with Yellow Outline) */}
-          <div className="lg:col-span-5 bg-[#112F19] p-4 sm:p-6 flex flex-col justify-center">
-            <div className="relative rounded-xl overflow-hidden border-2 border-[#265B33] shadow-md group">
+          <div className="lg:col-span-5 bg-[#FAF7F2] border-t lg:border-t-0 lg:border-l border-[#E7D7C4] p-4 sm:p-6 flex flex-col justify-center">
+            <div className="relative rounded-xl overflow-hidden border border-[#E7D7C4] shadow-md group">
               <img
                 src="/Satelight Image of Satya Sanatan Dham.png"
                 alt="वृक्षारोपण एवं मंदिर निर्माण क्षेत्र - उपग्रह मानचित्र"
@@ -344,7 +344,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 }}
               />
               <div className="absolute bottom-0 inset-x-0 bg-black/75 p-3 text-center text-xs text-white">
-                <span className="font-semibold text-[#FACC15]">
+                <span className="font-semibold text-[#DFB25A]">
                   उपग्रह मानचित्र: पीला घेरा (वृक्षारोपण क्षेत्र)
                 </span>
                 <p className="text-[10px] text-stone-300">बड़ा करके देखने हेतु क्लिक करें</p>
@@ -364,7 +364,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
             <h2 className="font-serif text-2xl sm:text-4xl font-bold text-[#5B2A1B] leading-normal mt-1">
               सत्य सनातन धाम के 6 महाअभियान
             </h2>
-            <p className="text-xs sm:text-sm text-stone-600 font-sans mt-0.5">
+            <p className="text-xs sm:text-sm text-[#6E5046] font-sans mt-0.5">
               प्रकृति, गोवंश, धर्म, शिक्षा एवं समाज के सर्वांगीण उत्थान हेतु समर्पित महाप्रकल्प
             </p>
           </div>
@@ -380,26 +380,26 @@ export const HomeView: React.FC<HomeViewProps> = ({
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {/* 1. वृक्षारोपण */}
-          <div className="bg-white rounded-2xl p-6 border border-[#265B33]/30 shadow-xs hover:shadow-md transition-all flex flex-col justify-between space-y-4">
+          <div className="bg-[#FFFDF9] rounded-2xl p-6 border border-[#E7D7C4] shadow-xs hover:shadow-md transition-all flex flex-col justify-between space-y-4">
             <div className="space-y-2.5">
-              <span className="inline-block px-2.5 py-0.5 rounded bg-[#EAF5EC] text-[#194023] text-[11px] font-bold">
+              <span className="inline-block px-2.5 py-0.5 rounded bg-[#EAF5EC] border border-[#265B33]/30 text-[#265B33] text-[11px] font-bold">
                 अभियान 1 • पर्यावरण
               </span>
-              <h3 className="font-serif text-xl font-bold text-[#194023]">
+              <h3 className="font-serif text-xl font-bold text-[#5B2A1B]">
                 वृक्षारोपण महाअभियान
               </h3>
-              <p className="text-xs text-stone-600 leading-relaxed font-sans">
+              <p className="text-xs text-[#6E5046] leading-relaxed font-sans">
                 11,000 वृक्षों का पावन महासंकल्प। प्रति वृक्ष ₹1,001 में 5 वर्षों का संपूर्ण पोषण एवं संरक्षण।
               </p>
             </div>
             <div className="pt-2 flex items-center justify-between border-t border-[#E7D7C4]">
-              <Link to="/tree-plantation" className="text-xs font-bold text-[#194023] hover:underline inline-flex items-center">
+              <Link to="/tree-plantation" className="text-xs font-bold text-[#793A27] hover:underline inline-flex items-center">
                 <span>विस्तृत पृष्ठ</span>
                 <ArrowRight className="w-3.5 h-3.5 ml-1" />
               </Link>
               <button
                 onClick={() => onOpenDonate('vriksharopan-seva', 1001)}
-                className="px-3 py-1.5 bg-[#265B33] hover:bg-[#194023] text-white text-xs font-semibold rounded cursor-pointer"
+                className="px-3 py-1.5 bg-[#5B2A1B] hover:bg-[#3E1B10] text-[#FAF7F2] text-xs font-semibold rounded cursor-pointer"
               >
                 सहयोग करें
               </button>
@@ -407,20 +407,20 @@ export const HomeView: React.FC<HomeViewProps> = ({
           </div>
 
           {/* 2. गौ सेवा */}
-          <div className="bg-white rounded-2xl p-6 border border-[#E7D7C4] shadow-xs hover:shadow-md transition-all flex flex-col justify-between space-y-4">
+          <div className="bg-[#FFFDF9] rounded-2xl p-6 border border-[#E7D7C4] shadow-xs hover:shadow-md transition-all flex flex-col justify-between space-y-4">
             <div className="space-y-2.5">
-              <span className="inline-block px-2.5 py-0.5 rounded bg-[#FAF0E4] text-[#793A27] text-[11px] font-bold">
+              <span className="inline-block px-2.5 py-0.5 rounded bg-[#F4EDE1] border border-[#DFB25A]/50 text-[#793A27] text-[11px] font-bold">
                 अभियान 2 • गोवंश
               </span>
               <h3 className="font-serif text-xl font-bold text-[#5B2A1B]">
                 गौ सेवा महाअभियान
               </h3>
-              <p className="text-xs text-stone-600 leading-relaxed font-sans">
+              <p className="text-xs text-[#6E5046] leading-relaxed font-sans">
                 निराश्रित एवं वृद्ध देशी गायों के लिए सुरभि गौशाला, नित्य हरा चारा एवं 24 घंटे चिकित्सा सेवा।
               </p>
             </div>
             <div className="pt-2 flex items-center justify-between border-t border-[#E7D7C4]">
-              <Link to="/mahabhiyan/gau-seva" className="text-xs font-bold text-[#5B2A1B] hover:underline inline-flex items-center">
+              <Link to="/mahabhiyan/gau-seva" className="text-xs font-bold text-[#793A27] hover:underline inline-flex items-center">
                 <span>विस्तृत पृष्ठ</span>
                 <ArrowRight className="w-3.5 h-3.5 ml-1" />
               </Link>
@@ -434,26 +434,26 @@ export const HomeView: React.FC<HomeViewProps> = ({
           </div>
 
           {/* 3. मंदिर निर्माण */}
-          <div className="bg-white rounded-2xl p-6 border border-[#DFB25A]/50 shadow-xs hover:shadow-md transition-all flex flex-col justify-between space-y-4">
+          <div className="bg-[#FFFDF9] rounded-2xl p-6 border border-[#E7D7C4] shadow-xs hover:shadow-md transition-all flex flex-col justify-between space-y-4">
             <div className="space-y-2.5">
-              <span className="inline-block px-2.5 py-0.5 rounded bg-[#FEF3C7] text-[#92400E] text-[11px] font-bold">
+              <span className="inline-block px-2.5 py-0.5 rounded bg-[#F4EDE1] border border-[#DFB25A]/50 text-[#793A27] text-[11px] font-bold">
                 अभियान 3 • धर्म धाम
               </span>
               <h3 className="font-serif text-xl font-bold text-[#5B2A1B]">
                 मंदिर निर्माण अभियान
               </h3>
-              <p className="text-xs text-stone-600 leading-relaxed font-sans">
+              <p className="text-xs text-[#6E5046] leading-relaxed font-sans">
                 25,000 वर्ग फीट बंसी पहाड़पुर सैंडस्टोन नागर शैली श्री श्री राधा कृष्ण बिहारी जी मंदिर संकुल निर्माण।
               </p>
             </div>
             <div className="pt-2 flex items-center justify-between border-t border-[#E7D7C4]">
-              <Link to="/mahabhiyan/mandir-nirman" className="text-xs font-bold text-[#5B2A1B] hover:underline inline-flex items-center">
+              <Link to="/mahabhiyan/mandir-nirman" className="text-xs font-bold text-[#793A27] hover:underline inline-flex items-center">
                 <span>विस्तृत पृष्ठ</span>
                 <ArrowRight className="w-3.5 h-3.5 ml-1" />
               </Link>
               <button
                 onClick={() => onOpenDonate('mandir-nirman-seva', 5100)}
-                className="px-3 py-1.5 bg-[#DFB25A] hover:bg-[#C49033] text-[#3E1B10] text-xs font-bold rounded cursor-pointer"
+                className="px-3 py-1.5 bg-[#5B2A1B] hover:bg-[#3E1B10] text-[#FAF7F2] text-xs font-bold rounded cursor-pointer"
               >
                 शिला सेवा
               </button>
@@ -461,20 +461,20 @@ export const HomeView: React.FC<HomeViewProps> = ({
           </div>
 
           {/* 4. अन्नदान */}
-          <div className="bg-white rounded-2xl p-6 border border-[#E7D7C4] shadow-xs hover:shadow-md transition-all flex flex-col justify-between space-y-4">
+          <div className="bg-[#FFFDF9] rounded-2xl p-6 border border-[#E7D7C4] shadow-xs hover:shadow-md transition-all flex flex-col justify-between space-y-4">
             <div className="space-y-2.5">
-              <span className="inline-block px-2.5 py-0.5 rounded bg-[#FAF0E4] text-[#793A27] text-[11px] font-bold">
+              <span className="inline-block px-2.5 py-0.5 rounded bg-[#F3EADA] border border-[#E7D7C4] text-[#5B2A1B] text-[11px] font-bold">
                 अभियान 4 • प्रसादम
               </span>
               <h3 className="font-serif text-xl font-bold text-[#5B2A1B]">
                 अन्नदान महाअभियान
               </h3>
-              <p className="text-xs text-stone-600 leading-relaxed font-sans">
+              <p className="text-xs text-[#6E5046] leading-relaxed font-sans">
                 "अन्नं परब्रह्म" - तीर्थयात्रियों, साधु-संतों एवं निर्धनों हेतु नित्य अक्षय पात्र महाप्रसादम भंडारा।
               </p>
             </div>
             <div className="pt-2 flex items-center justify-between border-t border-[#E7D7C4]">
-              <Link to="/mahabhiyan/annadaan" className="text-xs font-bold text-[#5B2A1B] hover:underline inline-flex items-center">
+              <Link to="/mahabhiyan/annadaan" className="text-xs font-bold text-[#793A27] hover:underline inline-flex items-center">
                 <span>विस्तृत पृष्ठ</span>
                 <ArrowRight className="w-3.5 h-3.5 ml-1" />
               </Link>
@@ -488,20 +488,20 @@ export const HomeView: React.FC<HomeViewProps> = ({
           </div>
 
           {/* 5. गुरुकुल */}
-          <div className="bg-white rounded-2xl p-6 border border-[#E7D7C4] shadow-xs hover:shadow-md transition-all flex flex-col justify-between space-y-4">
+          <div className="bg-[#FFFDF9] rounded-2xl p-6 border border-[#E7D7C4] shadow-xs hover:shadow-md transition-all flex flex-col justify-between space-y-4">
             <div className="space-y-2.5">
-              <span className="inline-block px-2.5 py-0.5 rounded bg-[#E2EEDF] text-[#194023] text-[11px] font-bold">
+              <span className="inline-block px-2.5 py-0.5 rounded bg-[#EAF5EC] border border-[#265B33]/30 text-[#265B33] text-[11px] font-bold">
                 अभियान 5 • शिक्षा
               </span>
               <h3 className="font-serif text-xl font-bold text-[#5B2A1B]">
                 गुरुकुल अभियान
               </h3>
-              <p className="text-xs text-stone-600 leading-relaxed font-sans">
+              <p className="text-xs text-[#6E5046] leading-relaxed font-sans">
                 ग्रामीण बच्चों को निःशुल्क वेद, संस्कृत, आधुनिक गणित, विज्ञान एवं कंप्यूटर की आवासीय शिक्षा।
               </p>
             </div>
             <div className="pt-2 flex items-center justify-between border-t border-[#E7D7C4]">
-              <Link to="/mahabhiyan/gurukul" className="text-xs font-bold text-[#5B2A1B] hover:underline inline-flex items-center">
+              <Link to="/mahabhiyan/gurukul" className="text-xs font-bold text-[#793A27] hover:underline inline-flex items-center">
                 <span>विस्तृत पृष्ठ</span>
                 <ArrowRight className="w-3.5 h-3.5 ml-1" />
               </Link>
@@ -515,20 +515,20 @@ export const HomeView: React.FC<HomeViewProps> = ({
           </div>
 
           {/* 6. नशा मुक्ति */}
-          <div className="bg-white rounded-2xl p-6 border border-[#E7D7C4] shadow-xs hover:shadow-md transition-all flex flex-col justify-between space-y-4">
+          <div className="bg-[#FFFDF9] rounded-2xl p-6 border border-[#E7D7C4] shadow-xs hover:shadow-md transition-all flex flex-col justify-between space-y-4">
             <div className="space-y-2.5">
-              <span className="inline-block px-2.5 py-0.5 rounded bg-[#FAF0E4] text-[#793A27] text-[11px] font-bold">
+              <span className="inline-block px-2.5 py-0.5 rounded bg-[#F3EADA] border border-[#E7D7C4] text-[#5B2A1B] text-[11px] font-bold">
                 अभियान 6 • समाज सुधार
               </span>
               <h3 className="font-serif text-xl font-bold text-[#5B2A1B]">
                 नशा मुक्ति अभियान
               </h3>
-              <p className="text-xs text-stone-600 leading-relaxed font-sans">
+              <p className="text-xs text-[#6E5046] leading-relaxed font-sans">
                 गाँव-गाँव में चौपाल, नशामुक्त संकल्प शिविर, आयुर्वेदिक उपचार एवं युवाओं का खेलकूद से जुड़ाव।
               </p>
             </div>
             <div className="pt-2 flex items-center justify-between border-t border-[#E7D7C4]">
-              <Link to="/mahabhiyan/nasha-mukti" className="text-xs font-bold text-[#5B2A1B] hover:underline inline-flex items-center">
+              <Link to="/mahabhiyan/nasha-mukti" className="text-xs font-bold text-[#793A27] hover:underline inline-flex items-center">
                 <span>विस्तृत पृष्ठ</span>
                 <ArrowRight className="w-3.5 h-3.5 ml-1" />
               </Link>
@@ -553,7 +553,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
             <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#5B2A1B] leading-normal mt-1">
               प्रमुख सेवा के अवसर
             </h2>
-            <p className="text-xs sm:text-sm text-stone-600 font-sans mt-0.5">
+            <p className="text-xs sm:text-sm text-[#6E5046] font-sans mt-0.5">
               प्रत्येक सेवा का उद्देश्य एवं अधिकृत योगदान पारदर्शी रूप से प्रस्तुत है।
             </p>
           </div>
@@ -563,7 +563,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
             className="px-4 py-2 bg-[#5B2A1B] hover:bg-[#3E1B10] text-[#FAF7F2] text-xs sm:text-sm font-bold rounded-md transition-colors inline-flex items-center space-x-1.5 self-start sm:self-auto cursor-pointer"
           >
             <span>सभी 50+ सेवाएँ देखें</span>
-            <ArrowRight className="w-4 h-4" />
+            <ArrowRight className="w-4 h-4 text-[#DFB25A]" />
           </Link>
         </div>
 
@@ -572,11 +572,11 @@ export const HomeView: React.FC<HomeViewProps> = ({
           {featuredSevas.map((seva) => (
             <div
               key={seva.id}
-              className="bg-white rounded-xl border border-[#E7D7C4] shadow-xs hover:shadow-md transition-all flex flex-col justify-between overflow-hidden group"
+              className="bg-[#FFFDF9] rounded-xl border border-[#E7D7C4] shadow-xs hover:shadow-md transition-all flex flex-col justify-between overflow-hidden group"
             >
               <div className="p-5 space-y-3">
                 <div className="flex items-center justify-between">
-                  <span className="text-[11px] font-semibold text-[#793A27] bg-[#FAF0E4] px-2 py-0.5 rounded">
+                  <span className="text-[11px] font-semibold text-[#793A27] bg-[#F4EDE1] border border-[#DFB25A]/50 px-2 py-0.5 rounded">
                     {seva.categoryHindi}
                   </span>
                   {seva.amountDisplay && (
@@ -594,15 +594,15 @@ export const HomeView: React.FC<HomeViewProps> = ({
                   {seva.description}
                 </p>
 
-                <div className="text-[11px] text-stone-500 pt-1 border-t border-[#E7D7C4]">
+                <div className="text-[11px] text-[#793A27]/80 pt-1 border-t border-[#E7D7C4]">
                   <strong>उद्देश्य:</strong> {seva.purpose}
                 </div>
               </div>
 
-              <div className="p-4 bg-[#FCFAF6] border-t border-[#E7D7C4] flex items-center space-x-2">
+              <div className="p-4 bg-[#FAF7F2] border-t border-[#E7D7C4] flex items-center space-x-2">
                 <Link
                   to={`/seva/${seva.id}`}
-                  className="flex-1 py-2 bg-white hover:bg-[#FAF7F2] text-[#5B2A1B] text-xs font-semibold rounded border border-[#CBD5E1] transition-colors cursor-pointer inline-flex items-center justify-center space-x-1"
+                  className="flex-1 py-2 bg-[#FFFDF9] hover:bg-[#F3EADA] text-[#5B2A1B] text-xs font-semibold rounded border border-[#E7D7C4] transition-colors cursor-pointer inline-flex items-center justify-center space-x-1"
                 >
                   <span>विस्तृत पृष्ठ</span>
                 </Link>
@@ -619,7 +619,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
       </section>
 
       {/* 7. TEMPLE ARCHITECTURE & MASTERPLAN HIGHLIGHT */}
-      <section className="bg-white border-y border-[#E7D7C4] py-14 sm:py-20">
+      <section className="bg-[#F3EADA]/45 border-y border-[#E7D7C4] py-14 sm:py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
           <div className="text-center max-w-2xl mx-auto space-y-2">
             <span className="inline-block text-xs uppercase tracking-widest text-[#793A27] font-semibold mb-2 sm:mb-3">
@@ -628,7 +628,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
             <h2 className="font-serif text-2xl sm:text-4xl font-bold text-[#5B2A1B] leading-normal pt-1">
               श्री श्री राधा कृष्ण बिहारी जी मंदिर
             </h2>
-            <p className="text-sm text-stone-600 font-sans">
+            <p className="text-sm text-[#6E5046] font-sans">
               25,000 वर्ग फीट के भूखंड पर नागर शैली एवं लाल बलुआ पत्थर से निर्मित हो रहा भव्य मंदिर संकुल।
             </p>
           </div>
@@ -636,7 +636,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
             {/* Visual 1: Temple Front Architecture */}
             <div className="space-y-3">
-              <div className="rounded-xl overflow-hidden border border-[#E7D7C4] shadow-md bg-stone-100 group">
+              <div className="rounded-xl overflow-hidden border border-[#E7D7C4] shadow-md bg-[#F3EADA] group">
                 <img
                   src="/images/temple/temple-main-hero.jpg"
                   alt="श्री श्री राधा कृष्ण बिहारी जी मंदिर अग्र दृश्य"
@@ -654,7 +654,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                   }}
                 />
               </div>
-              <div className="flex items-center justify-between text-xs text-stone-600 px-1">
+              <div className="flex items-center justify-between text-xs text-[#6E5046] px-1">
                 <span className="font-semibold text-[#5B2A1B]">
                   मुख्य मंदिर संरचना: 2,500 वर्ग फीट
                 </span>
@@ -664,11 +664,11 @@ export const HomeView: React.FC<HomeViewProps> = ({
 
             {/* Visual 2: CAD Masterplan */}
             <div className="space-y-3">
-              <div className="rounded-xl overflow-hidden border border-[#E7D7C4] shadow-md bg-stone-100 group">
+              <div className="rounded-xl overflow-hidden border border-[#E7D7C4] shadow-md bg-[#F3EADA] group">
                 <img
                   src="/Temple Masterplan.png"
                   alt="आधिकारिक मूल वास्तु मास्टरप्लान"
-                  className="w-full h-72 sm:h-80 object-contain bg-white cursor-pointer group-hover:scale-102 transition-transform duration-300"
+                  className="w-full h-72 sm:h-80 object-contain bg-[#FFFDF9] cursor-pointer group-hover:scale-102 transition-transform duration-300"
                   onClick={() =>
                     onOpenLightbox(
                       '/Temple Masterplan.png',
@@ -682,7 +682,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                   }}
                 />
               </div>
-              <div className="flex items-center justify-between text-xs text-stone-600 px-1">
+              <div className="flex items-center justify-between text-xs text-[#6E5046] px-1">
                 <span className="font-semibold text-[#5B2A1B]">
                   भूखंड माप: 100' x 250' (25,000 वर्ग फीट)
                 </span>
@@ -694,7 +694,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
           {/* 4 Additional Original Views Grid */}
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-2">
             <div
-              className="group cursor-pointer rounded-lg overflow-hidden border border-[#E7D7C4] shadow-xs bg-stone-100"
+              className="group cursor-pointer rounded-lg overflow-hidden border border-[#E7D7C4] shadow-xs bg-[#FAF7F2]"
               onClick={() =>
                 onOpenLightbox(
                   '/images/temple/temple-main-2.png',
@@ -712,12 +712,12 @@ export const HomeView: React.FC<HomeViewProps> = ({
                   (e.target as HTMLImageElement).src = '/2.png';
                 }}
               />
-              <div className="p-2 bg-[#FAF7F2] text-[11px] font-semibold text-[#5B2A1B] text-center border-t border-[#E7D7C4]">
+              <div className="p-2 bg-[#FFFDF9] text-[11px] font-semibold text-[#5B2A1B] text-center border-t border-[#E7D7C4]">
                 विहंगम वास्तु कोण (View 2)
               </div>
             </div>
             <div
-              className="group cursor-pointer rounded-lg overflow-hidden border border-[#E7D7C4] shadow-xs bg-stone-100"
+              className="group cursor-pointer rounded-lg overflow-hidden border border-[#E7D7C4] shadow-xs bg-[#FAF7F2]"
               onClick={() =>
                 onOpenLightbox(
                   '/images/temple/temple-main-3.png',
@@ -735,12 +735,12 @@ export const HomeView: React.FC<HomeViewProps> = ({
                   (e.target as HTMLImageElement).src = '/3.png';
                 }}
               />
-              <div className="p-2 bg-[#FAF7F2] text-[11px] font-semibold text-[#5B2A1B] text-center border-t border-[#E7D7C4]">
+              <div className="p-2 bg-[#FFFDF9] text-[11px] font-semibold text-[#5B2A1B] text-center border-t border-[#E7D7C4]">
                 परिक्रमा व वाटिका (View 3)
               </div>
             </div>
             <div
-              className="group cursor-pointer rounded-lg overflow-hidden border border-[#E7D7C4] shadow-xs bg-stone-100"
+              className="group cursor-pointer rounded-lg overflow-hidden border border-[#E7D7C4] shadow-xs bg-[#FAF7F2]"
               onClick={() =>
                 onOpenLightbox(
                   '/images/temple/temple-main-4.png',
@@ -758,12 +758,12 @@ export const HomeView: React.FC<HomeViewProps> = ({
                   (e.target as HTMLImageElement).src = '/4.png';
                 }}
               />
-              <div className="p-2 bg-[#FAF7F2] text-[11px] font-semibold text-[#5B2A1B] text-center border-t border-[#E7D7C4]">
+              <div className="p-2 bg-[#FFFDF9] text-[11px] font-semibold text-[#5B2A1B] text-center border-t border-[#E7D7C4]">
                 पत्थर नक्काशी व जाली (View 4)
               </div>
             </div>
             <div
-              className="group cursor-pointer rounded-lg overflow-hidden border border-[#E7D7C4] shadow-xs bg-stone-100"
+              className="group cursor-pointer rounded-lg overflow-hidden border border-[#E7D7C4] shadow-xs bg-[#FAF7F2]"
               onClick={() =>
                 onOpenLightbox(
                   '/images/temple/temple-main-5.png',
@@ -781,7 +781,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                   (e.target as HTMLImageElement).src = '/5.png';
                 }}
               />
-              <div className="p-2 bg-[#FAF7F2] text-[11px] font-semibold text-[#5B2A1B] text-center border-t border-[#E7D7C4]">
+              <div className="p-2 bg-[#FFFDF9] text-[11px] font-semibold text-[#5B2A1B] text-center border-t border-[#E7D7C4]">
                 जलकुंड व प्रांगण (View 5)
               </div>
             </div>
@@ -793,7 +793,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
               className="px-6 py-3 bg-[#5B2A1B] hover:bg-[#3E1B10] text-[#FAF7F2] font-bold text-sm rounded-md transition-colors cursor-pointer inline-flex items-center space-x-2"
             >
               <span>मंदिर के संपूर्ण वास्तु एवं सेवा विकल्प देखें</span>
-              <ArrowRight className="w-4 h-4" />
+              <ArrowRight className="w-4 h-4 text-[#DFB25A]" />
             </Link>
           </div>
         </div>
@@ -803,7 +803,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {/* Gau Seva Card */}
-          <div className="bg-[#FAF0E4]/70 rounded-2xl p-6 sm:p-8 border border-[#E7D7C4] shadow-xs flex flex-col justify-between space-y-6">
+          <div className="bg-[#FFFDF9] rounded-2xl p-6 sm:p-8 border border-[#E7D7C4] shadow-xs flex flex-col justify-between space-y-6">
             <div className="space-y-3">
               <span className="inline-block text-xs uppercase font-bold text-[#793A27] tracking-wider mb-2">
                 सुरभि संरक्षण
@@ -815,15 +815,15 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 सत्य सनातन धाम में गोमाता को साक्षात कामधेनु मानकर नित्य सेवा, हरा चारा, सुपाच्य पौष्टिक आहार और औषधीय चिकित्सा की सुव्यवस्था की गई है।
               </p>
               <div className="space-y-2 pt-2 text-xs font-sans">
-                <div className="flex items-center justify-between p-2 bg-white rounded border border-[#E7D7C4]">
+                <div className="flex items-center justify-between p-2.5 bg-[#FAF7F2] rounded border border-[#E7D7C4]">
                   <span>गोमाता का हरा चारा (1 दिन):</span>
                   <span className="font-bold text-[#5B2A1B]">₹3,100</span>
                 </div>
-                <div className="flex items-center justify-between p-2 bg-white rounded border border-[#E7D7C4]">
+                <div className="flex items-center justify-between p-2.5 bg-[#FAF7F2] rounded border border-[#E7D7C4]">
                   <span>गोमाता का एक दिन का संपूर्ण भोजन:</span>
                   <span className="font-bold text-[#5B2A1B]">₹5,100</span>
                 </div>
-                <div className="flex items-center justify-between p-2 bg-white rounded border border-[#E7D7C4]">
+                <div className="flex items-center justify-between p-2.5 bg-[#FAF7F2] rounded border border-[#E7D7C4]">
                   <span>गोमाता का औषधि उपचार (1 माह):</span>
                   <span className="font-bold text-[#5B2A1B]">₹11,000</span>
                 </div>
@@ -838,7 +838,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
               </Link>
               <Link
                 to="/gaushala"
-                className="text-xs font-bold text-[#5B2A1B] hover:underline"
+                className="text-xs font-bold text-[#793A27] hover:underline"
               >
                 विस्तृत जानकारी →
               </Link>
@@ -846,18 +846,18 @@ export const HomeView: React.FC<HomeViewProps> = ({
           </div>
 
           {/* Gurukul Card */}
-          <div className="bg-[#E2EEDF]/60 rounded-2xl p-6 sm:p-8 border border-[#265B33]/20 shadow-xs flex flex-col justify-between space-y-6">
+          <div className="bg-[#FAF7F2] rounded-2xl p-6 sm:p-8 border border-[#E7D7C4] shadow-xs flex flex-col justify-between space-y-6">
             <div className="space-y-3">
-              <span className="inline-block text-xs uppercase font-bold text-[#194023] tracking-wider mb-2">
+              <span className="inline-block text-xs uppercase font-bold text-[#265B33] tracking-wider mb-2">
                 संस्कार संवर्धन
               </span>
-              <h3 className="font-serif text-2xl font-bold text-[#194023] leading-normal">
+              <h3 className="font-serif text-2xl font-bold text-[#5B2A1B] leading-normal">
                 गुरुकुल एवं संस्कृति शिक्षण
               </h3>
-              <p className="text-sm text-[#2D2421] leading-relaxed font-sans">
+              <p className="text-sm text-[#3E2B23] leading-relaxed font-sans">
                 आधुनिक शिक्षा के साथ-साथ नैतिक मूल्य, चरित्र निर्माण, वेद-वेदांग और सनातन संस्कारों की रक्षा हेतु गुरुकुल का सुनियोजित विकास किया जा रहा है।
               </p>
-              <div className="space-y-2.5 pt-2 text-xs text-[#2D2421] font-sans">
+              <div className="space-y-2.5 pt-2 text-xs text-[#3E2B23] font-sans">
                 <div className="flex items-start space-x-2">
                   <CheckCircle2 className="w-4 h-4 text-[#265B33] flex-shrink-0 mt-0.5" />
                   <span>वैदिक एवं आधुनिक शिक्षा का सम्यक समन्वय</span>
@@ -875,13 +875,13 @@ export const HomeView: React.FC<HomeViewProps> = ({
             <div className="pt-2 flex items-center space-x-3">
               <Link
                 to="/donate?seva=gurukul-expansion-seva"
-                className="px-5 py-2.5 bg-[#194023] text-white text-xs font-bold rounded-md hover:bg-[#112F19] transition-colors"
+                className="px-5 py-2.5 bg-[#5B2A1B] text-[#FAF7F2] text-xs font-bold rounded-md hover:bg-[#3E1B10] transition-colors"
               >
                 गुरुकुल विस्तार सेवा
               </Link>
               <Link
                 to="/gurukul"
-                className="text-xs font-bold text-[#194023] hover:underline"
+                className="text-xs font-bold text-[#793A27] hover:underline"
               >
                 गुरुकुल विजन पढ़ें →
               </Link>
@@ -892,7 +892,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
 
       {/* 9. SITE & SATELLITE STORY */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="bg-white rounded-2xl border border-[#E7D7C4] p-6 sm:p-10 shadow-xs space-y-6">
+        <div className="bg-[#FFFDF9] rounded-2xl border border-[#E7D7C4] p-6 sm:p-10 shadow-xs space-y-6">
           <div className="max-w-3xl space-y-2">
             <span className="inline-block text-xs uppercase tracking-widest text-[#793A27] font-semibold mb-2">
               साइट एवं क्षेत्र
@@ -900,7 +900,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
             <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#5B2A1B] leading-normal pt-1">
               यह वह स्थान है जहाँ Satya Sanatan Dham की सेवा और निर्माण गतिविधियों का विस्तार हो रहा है।
             </h2>
-            <p className="text-sm text-stone-600 font-sans leading-relaxed">
+            <p className="text-sm text-[#6E5046] font-sans leading-relaxed">
               ग्राम पासुन, मौदहा (जनपद हमीरपुर, उ.प्र.) की पावन धरा पर पर्यावरण, गोसेवा एवं मंदिर निर्माण का कार्य निरंतर प्रगति पर है।
             </p>
           </div>
@@ -973,7 +973,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
           </div>
           <Link
             to="/gallery"
-            className="text-xs sm:text-sm font-bold text-[#5B2A1B] hover:underline inline-flex items-center"
+            className="text-xs sm:text-sm font-bold text-[#793A27] hover:underline inline-flex items-center"
           >
             <span>दीर्घा में सभी देखें</span>
             <ArrowRight className="w-4 h-4 ml-1" />
@@ -994,7 +994,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                     item.description
                   )
                 }
-                className="group relative rounded-xl overflow-hidden border border-[#E7D7C4] shadow-xs cursor-pointer bg-stone-100 h-48 sm:h-56"
+                className="group relative rounded-xl overflow-hidden border border-[#E7D7C4] shadow-xs cursor-pointer bg-[#F3EADA] h-48 sm:h-56"
               >
                 <img
                   src={imgSrc}
@@ -1036,22 +1036,22 @@ export const HomeView: React.FC<HomeViewProps> = ({
             return (
               <div
                 key={idx}
-                className="bg-white rounded-lg border border-[#E7D7C4] overflow-hidden shadow-xs transition-colors"
+                className="bg-[#FFFDF9] rounded-lg border border-[#E7D7C4] overflow-hidden shadow-xs transition-colors"
               >
                 <button
                   type="button"
                   onClick={() => setOpenFaq(isOpen ? null : idx)}
-                  className="w-full text-left p-4 sm:p-5 flex items-center justify-between text-sm sm:text-base font-bold text-[#3E2B23] hover:text-[#5B2A1B] cursor-pointer"
+                  className="w-full text-left p-4 sm:p-5 flex items-center justify-between text-sm sm:text-base font-bold text-[#5B2A1B] hover:text-[#793A27] cursor-pointer"
                 >
                   <span className="pr-4">{faq.q}</span>
                   <ChevronDown
-                    className={`w-5 h-5 flex-shrink-0 text-stone-400 transition-transform duration-200 ${
-                      isOpen ? 'transform rotate-180 text-[#5B2A1B]' : ''
+                    className={`w-5 h-5 flex-shrink-0 text-[#793A27]/60 transition-transform duration-200 ${
+                      isOpen ? 'transform rotate-180 text-[#793A27]' : ''
                     }`}
                   />
                 </button>
                 {isOpen && (
-                  <div className="px-4 pb-4 sm:px-5 sm:pb-5 text-xs sm:text-sm text-stone-700 leading-relaxed font-sans border-t border-[#FAF0E4] pt-3">
+                  <div className="px-4 pb-4 sm:px-5 sm:pb-5 text-xs sm:text-sm text-[#3E2B23] leading-relaxed font-sans border-t border-[#E7D7C4] pt-3 bg-[#FAF7F2]/80">
                     {faq.a}
                   </div>
                 )}
@@ -1063,7 +1063,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
 
       {/* 12. LOCATION & CONTACT MAP SUMMARY */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="bg-[#FAF0E4]/80 rounded-2xl p-6 sm:p-10 border border-[#E7D7C4] grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+        <div className="bg-[#FFFDF9] rounded-2xl p-6 sm:p-10 border border-[#E7D7C4] shadow-xs grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
           <div className="space-y-3">
             <span className="inline-block text-xs uppercase tracking-widest text-[#793A27] font-semibold mb-2">
               भौगोलिक स्थिति
@@ -1074,7 +1074,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
             <p className="text-xs sm:text-sm text-[#3E2B23] leading-relaxed font-sans">
               उत्तर प्रदेश के बुंदेलखंड अंचल अंतर्गत हमीरपुर जिले की मौदहा तहसील के ग्राम पासुन में यह पावन स्थल स्थित है। यहाँ दर्शनार्थी एवं सेवाभावी भक्त सुगमता से पहुंच सकते हैं।
             </p>
-            <div className="p-3.5 bg-white rounded-lg border border-[#E7D7C4] space-y-1.5 text-xs text-[#3E2B23]">
+            <div className="p-3.5 bg-[#FAF7F2] rounded-lg border border-[#E7D7C4] space-y-1.5 text-xs text-[#3E2B23]">
               <p>
                 <strong>पता (Address):</strong> {siteConfig.address.hindiFull}
               </p>
@@ -1093,31 +1093,31 @@ export const HomeView: React.FC<HomeViewProps> = ({
             </Link>
           </div>
 
-          <div className="bg-white p-5 rounded-xl border border-[#E7D7C4] space-y-3">
+          <div className="bg-[#FAF7F2] p-5 rounded-xl border border-[#E7D7C4] space-y-3">
             <h4 className="font-serif font-bold text-base text-[#5B2A1B]">
               समीपवर्ती यात्रा मार्ग
             </h4>
-            <ul className="space-y-2 text-xs text-stone-700 font-sans">
+            <ul className="space-y-2 text-xs text-[#3E2B23] font-sans">
               <li className="flex items-start space-x-2">
-                <span className="text-[#DFB25A] font-bold">•</span>
+                <span className="text-[#793A27] font-bold">•</span>
                 <span>
                   <strong>सड़क मार्ग:</strong> कानपुर से हमीरपुर होते हुए मौदहा एवं पासुन।
                 </span>
               </li>
               <li className="flex items-start space-x-2">
-                <span className="text-[#DFB25A] font-bold">•</span>
+                <span className="text-[#793A27] font-bold">•</span>
                 <span>
                   <strong>रेलवे स्टेशन:</strong> मौदहा (RGU), हमीरपुर रोड एवं बांदा जंक्शन।
                 </span>
               </li>
               <li className="flex items-start space-x-2">
-                <span className="text-[#DFB25A] font-bold">•</span>
+                <span className="text-[#793A27] font-bold">•</span>
                 <span>
                   <strong>हवाई अड्डा:</strong> चकेरी हवाई अड्डा (कानपुर) अथवा अमौसी (लखनऊ)।
                 </span>
               </li>
             </ul>
-            <div className="p-3 bg-[#FCFAF6] rounded border border-[#E7D7C4] text-[11px] text-stone-500">
+            <div className="p-3 bg-[#FFFDF9] rounded border border-[#E7D7C4] text-[11px] text-[#793A27]/80">
               * यात्रा से पूर्व धाम कार्यालय में संपर्क कर व्यवस्था व दर्शन समय की जानकारी प्राप्त की जा सकती है।
             </div>
           </div>
