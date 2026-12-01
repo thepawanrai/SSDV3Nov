@@ -68,7 +68,7 @@ export const ContactView: React.FC = () => {
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
         {/* Contact Info Column */}
         <div className="lg:col-span-5 space-y-6">
-          <div className="bg-[#FFFDF9] p-6 sm:p-8 rounded-2xl border border-[#E7D7C4] shadow-xs space-y-6">
+          <div className="bg-white p-6 sm:p-8 rounded-2xl border border-[#E2E8F0] shadow-xs space-y-6">
             <h2 className="font-serif font-bold text-xl text-[#5B2A1B]">
               पता एवं संपर्क विवरण
             </h2>
@@ -140,7 +140,7 @@ export const ContactView: React.FC = () => {
           </div>
 
           {/* Account Transparency Card */}
-          <div className="bg-[#FAF7F2] p-5 rounded-xl border border-[#E7D7C4] text-xs text-[#3E2B23] space-y-1.5 leading-relaxed">
+          <div className="bg-[#F8FAFC] p-5 rounded-xl border border-[#E2E8F0] text-xs text-[#3E2B23] space-y-1.5 leading-relaxed">
             <div className="flex items-center text-[#5B2A1B] font-bold text-sm">
               <ShieldCheck className="w-4 h-4 mr-1 text-[#265B33]" />
               <span>अधिकृत सेवा खाता</span>
@@ -154,11 +154,11 @@ export const ContactView: React.FC = () => {
             <p>
               UPI: <code className="font-mono text-[#265B33] font-bold">{siteConfig.payment.upiId}</code>
             </p>
-            <div className="pt-2 flex items-center space-x-3 bg-[#FFFDF9] p-2.5 rounded-lg border border-[#E7D7C4]">
+            <div className="pt-2 flex items-center space-x-3 bg-white p-2.5 rounded-lg border border-[#E2E8F0]">
               <img
                 src={siteConfig.payment.qrCodeUrl}
                 alt="सत्य सनातन धाम आधिकारिक UPI QR कोड"
-                className="w-20 h-20 object-contain rounded border border-[#E7D7C4] p-0.5 bg-white"
+                className="w-20 h-20 object-contain rounded border border-[#E2E8F0] p-0.5 bg-white"
               />
               <div className="text-[11px] text-[#5B2A1B]">
                 <strong className="block font-serif text-xs">सत्य सनातन धाम</strong>
@@ -172,7 +172,7 @@ export const ContactView: React.FC = () => {
         </div>
 
         {/* Contact Form Column */}
-        <div className="lg:col-span-7 bg-[#FFFDF9] p-6 sm:p-10 rounded-2xl border border-[#E7D7C4] shadow-xs">
+        <div className="lg:col-span-7 bg-white p-6 sm:p-10 rounded-2xl border border-[#E2E8F0] shadow-xs">
           {submitted ? (
             <div className="py-12 text-center space-y-4">
               <div className="w-16 h-16 bg-[#EAF5EC] text-[#265B33] border border-[#265B33]/30 rounded-full mx-auto flex items-center justify-center">
@@ -227,7 +227,7 @@ export const ContactView: React.FC = () => {
                     value={name}
                     onChange={(e) => setName(e.target.value)}
                     placeholder="उदा. अमित शर्मा"
-                    className="w-full p-2.5 bg-[#FAF7F2] border border-[#E7D7C4] rounded-md text-sm text-[#5B2A1B] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
+                    className="w-full p-2.5 bg-[#F8FAFC] border border-[#E2E8F0] rounded-md text-sm text-[#5B2A1B] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
                   />
                 </div>
 
@@ -242,7 +242,7 @@ export const ContactView: React.FC = () => {
                     value={mobile}
                     onChange={(e) => setMobile(e.target.value)}
                     placeholder="+91 98765 43210"
-                    className="w-full p-2.5 bg-[#FAF7F2] border border-[#E7D7C4] rounded-md text-sm text-[#5B2A1B] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
+                    className="w-full p-2.5 bg-[#F8FAFC] border border-[#E2E8F0] rounded-md text-sm text-[#5B2A1B] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
                   />
                 </div>
               </div>
@@ -258,7 +258,7 @@ export const ContactView: React.FC = () => {
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     placeholder="amit@example.com"
-                    className="w-full p-2.5 bg-[#FAF7F2] border border-[#E7D7C4] rounded-md text-sm text-[#5B2A1B] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
+                    className="w-full p-2.5 bg-[#F8FAFC] border border-[#E2E8F0] rounded-md text-sm text-[#5B2A1B] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
                   />
                 </div>
 
@@ -272,7 +272,7 @@ export const ContactView: React.FC = () => {
                     value={subject}
                     onChange={(e) => setSubject(e.target.value)}
                     placeholder="उदा. सेवा समर्पण / दर्शन जानकारी"
-                    className="w-full p-2.5 bg-[#FAF7F2] border border-[#E7D7C4] rounded-md text-sm text-[#5B2A1B] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
+                    className="w-full p-2.5 bg-[#F8FAFC] border border-[#E2E8F0] rounded-md text-sm text-[#5B2A1B] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
                   />
                 </div>
               </div>
@@ -288,7 +288,7 @@ export const ContactView: React.FC = () => {
                   value={message}
                   onChange={(e) => setMessage(e.target.value)}
                   placeholder="अपना संदेश यहाँ लिखें..."
-                  className="w-full p-2.5 bg-[#FAF7F2] border border-[#E7D7C4] rounded-md text-sm text-[#5B2A1B] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
+                  className="w-full p-2.5 bg-[#F8FAFC] border border-[#E2E8F0] rounded-md text-sm text-[#5B2A1B] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
                 />
               </div>
 

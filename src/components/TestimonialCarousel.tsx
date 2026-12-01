@@ -204,7 +204,7 @@ export const TestimonialCarousel: React.FC<TestimonialCarouselProps> = ({
       tabIndex={0}
     >
       {/* 1. SECTION HEADER */}
-      <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-[#E7D7C4] pb-4">
+      <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-[#E2E8F0] pb-4">
         <div className="space-y-1.5">
           <div className="flex items-center gap-2 text-xs text-[#793A27] font-semibold tracking-widest uppercase">
             <span>आत्मीय उद्गार</span>
@@ -226,7 +226,7 @@ export const TestimonialCarousel: React.FC<TestimonialCarouselProps> = ({
           <button
             type="button"
             onClick={() => setIsModalOpen(true)}
-            className="px-4 py-2 bg-[#FFFDF9] hover:bg-[#F3EADA] text-[#5B2A1B] text-xs font-semibold rounded-md border border-[#E7D7C4] transition-colors cursor-pointer inline-flex items-center space-x-1.5 shadow-xs"
+            className="px-4 py-2 bg-white hover:bg-[#F1F5F9] text-[#5B2A1B] text-xs font-semibold rounded-md border border-[#E2E8F0] transition-colors cursor-pointer inline-flex items-center space-x-1.5 shadow-xs"
           >
             <MessageSquareHeart className="w-3.5 h-3.5 text-[#793A27]" />
             <span>अपना अनुभव साझा करें</span>
@@ -247,7 +247,7 @@ export const TestimonialCarousel: React.FC<TestimonialCarouselProps> = ({
 
       {/* 2. CATEGORY SEGMENTED FILTER CONTROLS */}
       <div className="flex flex-wrap items-center justify-between gap-3">
-        <div className="flex flex-wrap items-center gap-1 p-1 bg-[#FFFDF9] rounded-lg border border-[#E7D7C4] shadow-2xs max-w-full">
+        <div className="flex flex-wrap items-center gap-1 p-1 bg-white rounded-lg border border-[#E2E8F0] shadow-2xs max-w-full">
           <button
             type="button"
             onClick={() => setActiveCategory('all')}
@@ -302,7 +302,7 @@ export const TestimonialCarousel: React.FC<TestimonialCarouselProps> = ({
             onClick={() => setIsPlaying(!isPlaying)}
             aria-label={isPlaying ? 'स्वतः अग्रसर रोकें (Pause)' : 'स्वतः अग्रसर चालू करें (Play)'}
             title={isPlaying ? 'स्वतः अग्रसर रोकें' : 'स्वतः अग्रसर चालू करें'}
-            className="w-8 h-8 rounded-full border border-[#E7D7C4] bg-[#FFFDF9] hover:bg-[#F3EADA] text-[#6E5046] hover:text-[#5B2A1B] flex items-center justify-center transition-colors cursor-pointer"
+            className="w-8 h-8 rounded-full border border-[#E2E8F0] bg-white hover:bg-[#F1F5F9] text-[#6E5046] hover:text-[#5B2A1B] flex items-center justify-center transition-colors cursor-pointer"
           >
             {isPlaying ? <Pause className="w-3.5 h-3.5" /> : <Play className="w-3.5 h-3.5" />}
           </button>
@@ -318,7 +318,7 @@ export const TestimonialCarousel: React.FC<TestimonialCarouselProps> = ({
             type="button"
             onClick={handlePrev}
             aria-label="पिछला अनुभव (Previous)"
-            className="w-9 h-9 rounded-full border border-[#E7D7C4] bg-[#FFFDF9] hover:bg-[#F3EADA] text-[#5B2A1B] flex items-center justify-center transition-colors shadow-2xs cursor-pointer active:scale-95"
+            className="w-9 h-9 rounded-full border border-[#E2E8F0] bg-white hover:bg-[#F1F5F9] text-[#5B2A1B] flex items-center justify-center transition-colors shadow-2xs cursor-pointer active:scale-95"
           >
             <ChevronLeft className="w-4 h-4" />
           </button>
@@ -326,7 +326,7 @@ export const TestimonialCarousel: React.FC<TestimonialCarouselProps> = ({
             type="button"
             onClick={handleNext}
             aria-label="अगला अनुभव (Next)"
-            className="w-9 h-9 rounded-full border border-[#E7D7C4] bg-[#FFFDF9] hover:bg-[#F3EADA] text-[#5B2A1B] flex items-center justify-center transition-colors shadow-2xs cursor-pointer active:scale-95"
+            className="w-9 h-9 rounded-full border border-[#E2E8F0] bg-white hover:bg-[#F1F5F9] text-[#5B2A1B] flex items-center justify-center transition-colors shadow-2xs cursor-pointer active:scale-95"
           >
             <ChevronRight className="w-4 h-4" />
           </button>
@@ -341,7 +341,7 @@ export const TestimonialCarousel: React.FC<TestimonialCarouselProps> = ({
         onTouchEnd={handleTouchEnd}
       >
         {totalCount === 0 ? (
-          <div className="bg-[#FFFDF9] rounded-xl border border-[#E7D7C4] p-12 text-center text-[#793A27]/80 space-y-2">
+          <div className="bg-white rounded-xl border border-[#E2E8F0] p-12 text-center text-[#793A27]/80 space-y-2">
             <p className="text-sm">इस श्रेणी में अभी कोई अनुभव उपलब्ध नहीं है।</p>
             <button
               type="button"
@@ -357,12 +357,12 @@ export const TestimonialCarousel: React.FC<TestimonialCarouselProps> = ({
             {currentItem && (
               <div
                 key={currentItem.id}
-                className="bg-[#FFFDF9] rounded-2xl border border-[#E7D7C4] shadow-xs p-6 sm:p-8 flex flex-col justify-between space-y-6 transition-all duration-300 relative group"
+                className="bg-white rounded-2xl border border-[#E2E8F0] shadow-xs p-6 sm:p-8 flex flex-col justify-between space-y-6 transition-all duration-300 relative group"
               >
                 {/* Top Quote Icon & Meta */}
                 <div className="space-y-4">
                   <div className="flex items-center justify-between">
-                    <div className="w-10 h-10 rounded-full bg-[#FAF7F2] border border-[#E7D7C4] flex items-center justify-center text-[#793A27]">
+                    <div className="w-10 h-10 rounded-full bg-[#F8FAFC] border border-[#E2E8F0] flex items-center justify-center text-[#793A27]">
                       <Quote className="w-5 h-5 fill-current" />
                     </div>
 
@@ -390,7 +390,7 @@ export const TestimonialCarousel: React.FC<TestimonialCarouselProps> = ({
 
                   {/* Seva attribution if available */}
                   {currentItem.sevaContributed && (
-                    <div className="pt-3 border-t border-[#F3EADA] flex items-center gap-1.5 text-xs text-[#793A27]">
+                    <div className="pt-3 border-t border-[#E2E8F0] flex items-center gap-1.5 text-xs text-[#793A27]">
                       <span className="font-semibold">सहयोग:</span>
                       <span className="font-sans">{currentItem.sevaContributed}</span>
                     </div>
@@ -398,10 +398,10 @@ export const TestimonialCarousel: React.FC<TestimonialCarouselProps> = ({
                 </div>
 
                 {/* Author Block */}
-                <div className="pt-4 border-t border-[#E7D7C4] flex items-center justify-between gap-4">
+                <div className="pt-4 border-t border-[#E2E8F0] flex items-center justify-between gap-4">
                   <div className="flex items-center gap-3">
                     {currentItem.avatarSrc ? (
-                      <div className="w-11 h-11 rounded-full overflow-hidden border border-[#E7D7C4] bg-[#F3EADA] shrink-0 shadow-xs">
+                      <div className="w-11 h-11 rounded-full overflow-hidden border border-[#E2E8F0] bg-[#F1F5F9] shrink-0 shadow-xs">
                         <img
                           src={currentItem.avatarSrc}
                           alt={currentItem.hindiName}
@@ -409,7 +409,7 @@ export const TestimonialCarousel: React.FC<TestimonialCarouselProps> = ({
                         />
                       </div>
                     ) : (
-                      <div className="w-11 h-11 rounded-full bg-[#F3EADA] border border-[#E7D7C4] flex items-center justify-center font-serif font-bold text-sm text-[#5B2A1B] shrink-0">
+                      <div className="w-11 h-11 rounded-full bg-[#F1F5F9] border border-[#E2E8F0] flex items-center justify-center font-serif font-bold text-sm text-[#5B2A1B] shrink-0">
                         {currentItem.hindiName.slice(0, 2)}
                       </div>
                     )}
@@ -428,7 +428,7 @@ export const TestimonialCarousel: React.FC<TestimonialCarouselProps> = ({
                     </div>
                   </div>
 
-                  <span className="text-[11px] font-semibold text-[#793A27] bg-[#F3EADA] px-2.5 py-1 rounded border border-[#E7D7C4]">
+                  <span className="text-[11px] font-semibold text-[#793A27] bg-[#F1F5F9] px-2.5 py-1 rounded border border-[#E2E8F0]">
                     {currentItem.categoryHindi}
                   </span>
                 </div>
@@ -439,11 +439,11 @@ export const TestimonialCarousel: React.FC<TestimonialCarouselProps> = ({
             {secondaryItem && secondaryItem.id !== currentItem?.id ? (
               <div
                 key={secondaryItem.id}
-                className="hidden lg:flex bg-[#FAF7F2] rounded-2xl border border-[#E7D7C4] shadow-xs p-6 sm:p-8 flex-col justify-between space-y-6 transition-all duration-300 relative"
+                className="hidden lg:flex bg-[#F8FAFC] rounded-2xl border border-[#E2E8F0] shadow-xs p-6 sm:p-8 flex-col justify-between space-y-6 transition-all duration-300 relative"
               >
                 <div className="space-y-4">
                   <div className="flex items-center justify-between">
-                    <div className="w-10 h-10 rounded-full bg-[#FFFDF9] border border-[#E7D7C4] flex items-center justify-center text-[#793A27]">
+                    <div className="w-10 h-10 rounded-full bg-white border border-[#E2E8F0] flex items-center justify-center text-[#793A27]">
                       <Quote className="w-5 h-5 fill-current" />
                     </div>
 
@@ -468,17 +468,17 @@ export const TestimonialCarousel: React.FC<TestimonialCarouselProps> = ({
                   </p>
 
                   {secondaryItem.sevaContributed && (
-                    <div className="pt-3 border-t border-[#E7D7C4] flex items-center gap-1.5 text-xs text-[#793A27]">
+                    <div className="pt-3 border-t border-[#E2E8F0] flex items-center gap-1.5 text-xs text-[#793A27]">
                       <span className="font-semibold">सहयोग:</span>
                       <span className="font-sans">{secondaryItem.sevaContributed}</span>
                     </div>
                   )}
                 </div>
 
-                <div className="pt-4 border-t border-[#E7D7C4] flex items-center justify-between gap-4">
+                <div className="pt-4 border-t border-[#E2E8F0] flex items-center justify-between gap-4">
                   <div className="flex items-center gap-3">
                     {secondaryItem.avatarSrc ? (
-                      <div className="w-11 h-11 rounded-full overflow-hidden border border-[#E7D7C4] bg-[#FFFDF9] shrink-0 shadow-xs">
+                      <div className="w-11 h-11 rounded-full overflow-hidden border border-[#E2E8F0] bg-white shrink-0 shadow-xs">
                         <img
                           src={secondaryItem.avatarSrc}
                           alt={secondaryItem.hindiName}
@@ -486,7 +486,7 @@ export const TestimonialCarousel: React.FC<TestimonialCarouselProps> = ({
                         />
                       </div>
                     ) : (
-                      <div className="w-11 h-11 rounded-full bg-[#FFFDF9] border border-[#E7D7C4] flex items-center justify-center font-serif font-bold text-sm text-[#5B2A1B] shrink-0">
+                      <div className="w-11 h-11 rounded-full bg-white border border-[#E2E8F0] flex items-center justify-center font-serif font-bold text-sm text-[#5B2A1B] shrink-0">
                         {secondaryItem.hindiName.slice(0, 2)}
                       </div>
                     )}
@@ -505,7 +505,7 @@ export const TestimonialCarousel: React.FC<TestimonialCarouselProps> = ({
                     </div>
                   </div>
 
-                  <span className="text-[11px] font-semibold text-[#793A27] bg-[#FFFDF9] px-2.5 py-1 rounded border border-[#E7D7C4]">
+                  <span className="text-[11px] font-semibold text-[#793A27] bg-white px-2.5 py-1 rounded border border-[#E2E8F0]">
                     {secondaryItem.categoryHindi}
                   </span>
                 </div>
@@ -527,7 +527,7 @@ export const TestimonialCarousel: React.FC<TestimonialCarouselProps> = ({
               className={`h-2 transition-all duration-300 rounded-full cursor-pointer ${
                 currentIndex === idx
                   ? 'w-8 bg-[#5B2A1B]'
-                  : 'w-2 bg-[#E7D7C4] hover:bg-[#793A27]/60'
+                  : 'w-2 bg-[#E2E8F0] hover:bg-[#793A27]/60'
               }`}
             />
           ))}
@@ -537,16 +537,16 @@ export const TestimonialCarousel: React.FC<TestimonialCarouselProps> = ({
       {/* 5. USER TESTIMONIAL SUBMISSION MODAL */}
       {isModalOpen && (
         <div className="fixed inset-0 z-50 bg-[#1C0B06]/60 backdrop-blur-xs flex items-center justify-center p-4">
-          <div className="bg-[#FAF7F2] rounded-2xl max-w-lg w-full border border-[#E7D7C4] shadow-2xl p-6 sm:p-8 relative max-h-[90vh] overflow-y-auto">
+          <div className="bg-[#F8FAFC] rounded-2xl max-w-lg w-full border border-[#E2E8F0] shadow-2xl p-6 sm:p-8 relative max-h-[90vh] overflow-y-auto">
             <button
               type="button"
               onClick={() => setIsModalOpen(false)}
-              className="absolute top-4 right-4 p-1.5 rounded-full text-[#793A27]/70 hover:text-[#5B2A1B] hover:bg-[#F3EADA] transition-colors cursor-pointer"
+              className="absolute top-4 right-4 p-1.5 rounded-full text-[#793A27]/70 hover:text-[#5B2A1B] hover:bg-[#F1F5F9] transition-colors cursor-pointer"
             >
               <X className="w-5 h-5" />
             </button>
 
-            <div className="space-y-2 pb-4 border-b border-[#E7D7C4]">
+            <div className="space-y-2 pb-4 border-b border-[#E2E8F0]">
               <span className="text-xs uppercase tracking-widest text-[#793A27] font-semibold">
                 अनुभव प्रविष्टि
               </span>
@@ -582,7 +582,7 @@ export const TestimonialCarousel: React.FC<TestimonialCarouselProps> = ({
                     value={formData.name}
                     onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                     placeholder="उदा. श्री आनंद प्रकाश बाजपेयी"
-                    className="w-full px-3 py-2 text-xs bg-[#FFFDF9] text-[#2D2421] rounded-md border border-[#E7D7C4] focus:outline-hidden focus:border-[#5B2A1B]"
+                    className="w-full px-3 py-2 text-xs bg-white text-[#2D2421] rounded-md border border-[#E2E8F0] focus:outline-hidden focus:border-[#5B2A1B]"
                   />
                 </div>
 
@@ -597,7 +597,7 @@ export const TestimonialCarousel: React.FC<TestimonialCarouselProps> = ({
                       value={formData.city}
                       onChange={(e) => setFormData({ ...formData, city: e.target.value })}
                       placeholder="उदा. कानपुर / मौदहा / लखनऊ"
-                      className="w-full px-3 py-2 text-xs bg-[#FFFDF9] text-[#2D2421] rounded-md border border-[#E7D7C4] focus:outline-hidden focus:border-[#5B2A1B]"
+                      className="w-full px-3 py-2 text-xs bg-white text-[#2D2421] rounded-md border border-[#E2E8F0] focus:outline-hidden focus:border-[#5B2A1B]"
                     />
                   </div>
                   <div>
@@ -608,7 +608,7 @@ export const TestimonialCarousel: React.FC<TestimonialCarouselProps> = ({
                       type="text"
                       value={formData.state}
                       onChange={(e) => setFormData({ ...formData, state: e.target.value })}
-                      className="w-full px-3 py-2 text-xs bg-[#FFFDF9] text-[#2D2421] rounded-md border border-[#E7D7C4] focus:outline-hidden focus:border-[#5B2A1B]"
+                      className="w-full px-3 py-2 text-xs bg-white text-[#2D2421] rounded-md border border-[#E2E8F0] focus:outline-hidden focus:border-[#5B2A1B]"
                     />
                   </div>
                 </div>
@@ -626,7 +626,7 @@ export const TestimonialCarousel: React.FC<TestimonialCarouselProps> = ({
                           category: e.target.value as 'donor' | 'visitor' | 'volunteer',
                         })
                       }
-                      className="w-full px-3 py-2 text-xs bg-[#FFFDF9] text-[#2D2421] rounded-md border border-[#E7D7C4] focus:outline-hidden focus:border-[#5B2A1B]"
+                      className="w-full px-3 py-2 text-xs bg-white text-[#2D2421] rounded-md border border-[#E2E8F0] focus:outline-hidden focus:border-[#5B2A1B]"
                     >
                       <option value="visitor">दर्शनार्थी (Visitor)</option>
                       <option value="donor">दानदाता (Donor)</option>
@@ -642,7 +642,7 @@ export const TestimonialCarousel: React.FC<TestimonialCarouselProps> = ({
                       value={formData.sevaContributed}
                       onChange={(e) => setFormData({ ...formData, sevaContributed: e.target.value })}
                       placeholder="उदा. वृक्षारोपण / मंदिर निर्माण सेवा"
-                      className="w-full px-3 py-2 text-xs bg-[#FFFDF9] text-[#2D2421] rounded-md border border-[#E7D7C4] focus:outline-hidden focus:border-[#5B2A1B]"
+                      className="w-full px-3 py-2 text-xs bg-white text-[#2D2421] rounded-md border border-[#E2E8F0] focus:outline-hidden focus:border-[#5B2A1B]"
                     />
                   </div>
                 </div>
@@ -656,7 +656,7 @@ export const TestimonialCarousel: React.FC<TestimonialCarouselProps> = ({
                     value={formData.highlight}
                     onChange={(e) => setFormData({ ...formData, highlight: e.target.value })}
                     placeholder="उदा. मंदिर दर्शन से असीम शांति और आत्मबल मिला"
-                    className="w-full px-3 py-2 text-xs bg-[#FFFDF9] text-[#2D2421] rounded-md border border-[#E7D7C4] focus:outline-hidden focus:border-[#5B2A1B]"
+                    className="w-full px-3 py-2 text-xs bg-white text-[#2D2421] rounded-md border border-[#E2E8F0] focus:outline-hidden focus:border-[#5B2A1B]"
                   />
                 </div>
 
@@ -670,7 +670,7 @@ export const TestimonialCarousel: React.FC<TestimonialCarouselProps> = ({
                     value={formData.quote}
                     onChange={(e) => setFormData({ ...formData, quote: e.target.value })}
                     placeholder="धाम की व्यवस्था, मंदिर निर्माण, गोशाला या वृक्षारोपण के प्रति अपनी भावना व्यक्त करें..."
-                    className="w-full px-3 py-2 text-xs bg-[#FFFDF9] text-[#2D2421] rounded-md border border-[#E7D7C4] focus:outline-hidden focus:border-[#5B2A1B]"
+                    className="w-full px-3 py-2 text-xs bg-white text-[#2D2421] rounded-md border border-[#E2E8F0] focus:outline-hidden focus:border-[#5B2A1B]"
                   />
                 </div>
 

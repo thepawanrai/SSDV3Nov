@@ -7,7 +7,7 @@ export const Footer: React.FC = () => {
   return (
     <footer className="bg-[#3E1B10] text-[#FAF7F2] border-t-4 border-[#DFB25A]">
       {/* Upper Seva Sankalpa Banner */}
-      <div className="bg-[#F3EADA] text-[#2D2421] border-b border-[#DFB25A]/50 py-10 px-4 sm:px-6 lg:px-8">
+      <div className="bg-[#F1F5F9] text-[#2D2421] border-b border-[#DFB25A]/50 py-10 px-4 sm:px-6 lg:px-8">
         <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6">
           <div className="text-center md:text-left">
             <span className="text-xs uppercase tracking-widest text-[#793A27] font-semibold">
@@ -23,7 +23,7 @@ export const Footer: React.FC = () => {
           <div className="flex flex-wrap items-center gap-3">
             <Link
               to="/tree-plantation"
-              className="px-5 py-2.5 bg-[#FFFDF9] hover:bg-[#FAF7F2] text-[#194023] text-sm font-bold rounded-md transition-colors cursor-pointer border border-[#265B33]/40 shadow-2xs"
+              className="px-5 py-2.5 bg-white hover:bg-[#F8FAFC] text-[#194023] text-sm font-bold rounded-md transition-colors cursor-pointer border border-[#265B33]/40 shadow-2xs"
             >
               वृक्ष सेवा (₹1,001 से)
             </Link>
@@ -44,7 +44,7 @@ export const Footer: React.FC = () => {
           {/* Column 1: Brand & Identity */}
           <div className="space-y-4">
             <div className="flex items-center space-x-3">
-              <div className="w-12 h-12 rounded-full bg-[#FFFDF9] p-1 flex-shrink-0 flex items-center justify-center border border-[#DFB25A] shadow-xs">
+              <div className="w-12 h-12 rounded-full bg-white p-1 flex-shrink-0 flex items-center justify-center border border-[#DFB25A] shadow-xs">
                 <img
                   src="/ssd-logo-transparent.png"
                   alt="Satya Sanatan Dham Logo"
@@ -306,7 +306,7 @@ export const Footer: React.FC = () => {
             <h4 className="font-serif font-bold text-base text-[#DFB25A] mb-4 pb-1 border-b border-[#5B2A1B]">
               सेवा समर्पण खाता (Bank Details)
             </h4>
-            <div className="bg-[#FFFDF9] text-[#2D2421] p-3.5 rounded-xl border border-[#DFB25A]/60 shadow-xs space-y-2 text-xs font-sans">
+            <div className="bg-white text-[#2D2421] p-3.5 rounded-xl border border-[#DFB25A]/60 shadow-xs space-y-2 text-xs font-sans">
               <div className="flex items-center text-[#5B2A1B] text-[11px] font-semibold">
                 <ShieldCheck className="w-4 h-4 mr-1 text-[#265B33]" />
                 <span>अधिकृत बैंक विवरण</span>
@@ -321,7 +321,7 @@ export const Footer: React.FC = () => {
                 <br />
                 <strong className="text-[#5B2A1B]">शाखा:</strong> {siteConfig.payment.branch}
               </p>
-              <div className="p-2.5 bg-[#FAF7F2] rounded-lg border border-[#E7D7C4] space-y-1.5">
+              <div className="p-2.5 bg-[#F8FAFC] rounded-lg border border-[#E2E8F0] space-y-1.5">
                 <p className="text-[11px] text-[#3E2B23]">
                   <strong>खाता संख्या:</strong> <code className="text-[#5B2A1B] font-mono font-bold">{siteConfig.payment.accountNumber}</code>
                 </p>
@@ -331,8 +331,8 @@ export const Footer: React.FC = () => {
                 <p className="text-[11px] text-[#3E2B23]">
                   <strong>UPI ID:</strong> <code className="text-[#5B2A1B] font-mono font-bold">{siteConfig.payment.upiId}</code>
                 </p>
-                <div className="pt-1.5 mt-1 border-t border-[#E7D7C4] flex items-center gap-2.5">
-                  <div className="bg-white p-1 rounded border border-[#E7D7C4] flex-shrink-0">
+                <div className="pt-1.5 mt-1 border-t border-[#E2E8F0] flex items-center gap-2.5">
+                  <div className="bg-white p-1 rounded border border-[#E2E8F0] flex-shrink-0">
                     <img
                       src={siteConfig.payment.qrCodeUrl}
                       alt="सत्य सनातन धाम आधिकारिक UPI QR कोड"

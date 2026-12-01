@@ -23,7 +23,7 @@ export const TermsPage: React.FC = () => {
         </p>
       </div>
 
-      <div className="bg-[#FFFDF9] rounded-2xl p-6 sm:p-10 border border-[#E7D7C4] shadow-xs space-y-6 text-xs sm:text-sm text-[#3E2B23] leading-relaxed">
+      <div className="bg-white rounded-2xl p-6 sm:p-10 border border-[#E2E8F0] shadow-xs space-y-6 text-xs sm:text-sm text-[#3E2B23] leading-relaxed">
         <section className="space-y-2">
           <h2 className="font-serif font-bold text-lg text-[#5B2A1B]">1. सामान्य नियम</h2>
           <p>

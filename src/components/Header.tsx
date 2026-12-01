@@ -60,8 +60,8 @@ export const Header: React.FC<HeaderProps> = ({ onOpenDonate }) => {
       <header
         className={`sticky top-0 z-40 w-full transition-all duration-300 ${
           isScrolled
-            ? 'bg-[#FAF7F2]/95 backdrop-blur-md shadow-xs py-2.5 border-b border-[#E7D7C4]'
-            : 'bg-[#FAF7F2] py-3 border-b border-[#E7D7C4]/90'
+            ? 'bg-white/95 backdrop-blur-md shadow-xs py-2.5 border-b border-[#E2E8F0]'
+            : 'bg-white py-3 border-b border-[#E2E8F0]/90'
         }`}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between relative min-h-[48px] sm:min-h-[52px]">
@@ -105,8 +105,8 @@ export const Header: React.FC<HeaderProps> = ({ onOpenDonate }) => {
                 className={({ isActive }) =>
                   `px-3 py-1.5 text-sm font-medium transition-colors cursor-pointer rounded-md ${
                     isActive
-                      ? 'text-[#5B2A1B] font-bold bg-[#F3EADA]'
-                      : 'text-[#3E2B23] hover:text-[#5B2A1B] hover:bg-[#F3EADA]/60'
+                      ? 'text-[#5B2A1B] font-bold bg-[#F1F5F9]'
+                      : 'text-[#3E2B23] hover:text-[#5B2A1B] hover:bg-[#F1F5F9]/60'
                   }`
                 }
               >
@@ -155,7 +155,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenDonate }) => {
             <div className="flex lg:hidden items-center">
               <button
                 onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-                className="p-1.5 -mr-1 text-[#5B2A1B] hover:bg-[#F3EADA] rounded-md focus:outline-none cursor-pointer"
+                className="p-1.5 -mr-1 text-[#5B2A1B] hover:bg-[#F1F5F9] rounded-md focus:outline-none cursor-pointer"
                 aria-label="Toggle Navigation Menu"
               >
                 {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
@@ -166,9 +166,9 @@ export const Header: React.FC<HeaderProps> = ({ onOpenDonate }) => {
 
         {/* Mobile Full Dropdown Menu */}
         {mobileMenuOpen && (
-          <div className="lg:hidden bg-[#FAF7F2] border-b border-[#E7D7C4] shadow-lg animate-in fade-in duration-150">
+          <div className="lg:hidden bg-white border-b border-[#E2E8F0] shadow-lg animate-in fade-in duration-150">
             <div className="px-4 pt-3 pb-5 space-y-1">
-              <div className="px-3 py-2 bg-[#F3EADA] border border-[#E7D7C4] rounded-md mb-3 flex items-center justify-between">
+              <div className="px-3 py-2 bg-[#F1F5F9] border border-[#E2E8F0] rounded-md mb-3 flex items-center justify-between">
                 <span className="text-xs text-[#793A27] font-semibold">{siteConfig.tagline}</span>
                 <span className="text-xs text-[#5B2A1B] font-bold">ग्राम – पासुन, मौदहा</span>
               </div>
@@ -185,7 +185,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenDonate }) => {
                       `w-full flex items-center justify-between px-3.5 py-2.5 text-sm font-medium rounded-md transition-colors ${
                         isActive
                           ? 'bg-[#5B2A1B] text-[#FAF7F2] font-bold'
-                          : 'text-[#3E2B23] hover:bg-[#F3EADA]'
+                          : 'text-[#3E2B23] hover:bg-[#F1F5F9]'
                       }`
                     }
                   >
@@ -196,7 +196,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenDonate }) => {
                             className={`w-5 h-5 rounded-full flex items-center justify-center text-xs font-semibold ${
                               isActive
                                 ? 'bg-[#DFB25A] text-[#3E1B10]'
-                                : 'bg-[#E7D7C4] text-[#5B2A1B]'
+                                : 'bg-[#E2E8F0] text-[#5B2A1B]'
                             }`}
                           >
                             {index + 1}
@@ -234,7 +234,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenDonate }) => {
               </div>
 
               {/* Sub-menu of 6 Mahabhiyans in Drawer */}
-              <div className="p-3 bg-white rounded-xl border border-[#E7D7C4] space-y-1.5 mt-2">
+              <div className="p-3 bg-white rounded-xl border border-[#E2E8F0] space-y-1.5 mt-2">
                 <span className="text-[11px] font-bold text-[#793A27] uppercase tracking-wider block">
                   संस्था के 6 महाअभियान:
                 </span>
@@ -242,42 +242,42 @@ export const Header: React.FC<HeaderProps> = ({ onOpenDonate }) => {
                   <Link
                     to="/tree-plantation"
                     onClick={() => setMobileMenuOpen(false)}
-                    className="p-1.5 hover:bg-[#FAF0E4] rounded text-[#194023] font-medium"
+                    className="p-1.5 hover:bg-[#F1F5F9] rounded text-[#194023] font-medium"
                   >
                     1. वृक्षारोपण
                   </Link>
                   <Link
                     to="/mahabhiyan/gau-seva"
                     onClick={() => setMobileMenuOpen(false)}
-                    className="p-1.5 hover:bg-[#FAF0E4] rounded text-[#5B2A1B] font-medium"
+                    className="p-1.5 hover:bg-[#F1F5F9] rounded text-[#5B2A1B] font-medium"
                   >
                     2. गौ सेवा
                   </Link>
                   <Link
                     to="/mahabhiyan/mandir-nirman"
                     onClick={() => setMobileMenuOpen(false)}
-                    className="p-1.5 hover:bg-[#FAF0E4] rounded text-[#5B2A1B] font-medium"
+                    className="p-1.5 hover:bg-[#F1F5F9] rounded text-[#5B2A1B] font-medium"
                   >
                     3. मंदिर निर्माण
                   </Link>
                   <Link
                     to="/mahabhiyan/annadaan"
                     onClick={() => setMobileMenuOpen(false)}
-                    className="p-1.5 hover:bg-[#FAF0E4] rounded text-[#5B2A1B] font-medium"
+                    className="p-1.5 hover:bg-[#F1F5F9] rounded text-[#5B2A1B] font-medium"
                   >
                     4. अन्नदान
                   </Link>
                   <Link
                     to="/mahabhiyan/gurukul"
                     onClick={() => setMobileMenuOpen(false)}
-                    className="p-1.5 hover:bg-[#FAF0E4] rounded text-[#5B2A1B] font-medium"
+                    className="p-1.5 hover:bg-[#F1F5F9] rounded text-[#5B2A1B] font-medium"
                   >
                     5. गुरुकुल
                   </Link>
                   <Link
                     to="/mahabhiyan/nasha-mukti"
                     onClick={() => setMobileMenuOpen(false)}
-                    className="p-1.5 hover:bg-[#FAF0E4] rounded text-[#5B2A1B] font-medium"
+                    className="p-1.5 hover:bg-[#F1F5F9] rounded text-[#5B2A1B] font-medium"
                   >
                     6. नशा मुक्ति
                   </Link>
@@ -285,7 +285,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenDonate }) => {
               </div>
 
               {/* CTAs in drawer */}
-              <div className="pt-3 border-t border-[#E7D7C4] space-y-2">
+              <div className="pt-3 border-t border-[#E2E8F0] space-y-2">
                 <div className="grid grid-cols-3 gap-2">
                   <Link
                     to="/tree-plantation"
@@ -297,7 +297,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenDonate }) => {
                   <Link
                     to="/membership"
                     onClick={() => setMobileMenuOpen(false)}
-                    className="py-2.5 text-xs font-semibold text-center text-[#5B2A1B] bg-[#F4EDE1] border border-[#DFB25A]/60 rounded-md"
+                    className="py-2.5 text-xs font-semibold text-center text-[#5B2A1B] bg-[#F1F5F9] border border-[#DFB25A]/60 rounded-md"
                   >
                     सदस्यता
                   </Link>

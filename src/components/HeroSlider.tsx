@@ -213,7 +213,7 @@ export const HeroSlider: React.FC<HeroSliderProps> = ({ onOpenDonate, onOpenLigh
 
   return (
     <section
-      className="relative isolate flex flex-col justify-end overflow-hidden border-b border-[#E7D7C4] select-none bg-[#1C0B06] min-h-[560px] sm:min-h-[600px] lg:min-h-[min(55.7vw,840px)]"
+      className="relative isolate flex flex-col justify-end overflow-hidden border-b border-[#E2E8F0] select-none bg-[#1C0B06] min-h-[560px] sm:min-h-[600px] lg:min-h-[min(55.7vw,840px)]"
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
       onTouchStart={handleTouchStart}
@@ -297,7 +297,7 @@ export const HeroSlider: React.FC<HeroSliderProps> = ({ onOpenDonate, onOpenLigh
 
                 <Link
                   to={current.secondaryCta.to}
-                  className="px-5 sm:px-6 py-2.5 sm:py-3 bg-[#FAF7F2]/95 hover:bg-white text-[#3E1B10] font-semibold text-sm sm:text-base rounded-md transition-all border border-[#DFB25A]/50 backdrop-blur-md cursor-pointer inline-flex items-center justify-center shadow-lg"
+                  className="px-5 sm:px-6 py-2.5 sm:py-3 bg-[#F8FAFC]/95 hover:bg-white text-[#3E1B10] font-semibold text-sm sm:text-base rounded-md transition-all border border-[#DFB25A]/50 backdrop-blur-md cursor-pointer inline-flex items-center justify-center shadow-lg"
                 >
                   <span>{current.secondaryCta.label}</span>
                   <ArrowRight className="w-4 h-4 ml-2 text-[#5B2A1B]" />
@@ -348,7 +348,7 @@ export const HeroSlider: React.FC<HeroSliderProps> = ({ onOpenDonate, onOpenLigh
 
                 <Link
                   to={current.secondaryCta.to}
-                  className="px-5 py-2.5 sm:px-6 sm:py-3 bg-[#FAF7F2]/95 hover:bg-white text-[#3E1B10] font-semibold text-xs sm:text-sm rounded-md transition-all border border-[#DFB25A]/40 backdrop-blur-md cursor-pointer inline-flex items-center justify-center shadow-lg"
+                  className="px-5 py-2.5 sm:px-6 sm:py-3 bg-[#F8FAFC]/95 hover:bg-white text-[#3E1B10] font-semibold text-xs sm:text-sm rounded-md transition-all border border-[#DFB25A]/40 backdrop-blur-md cursor-pointer inline-flex items-center justify-center shadow-lg"
                 >
                   <span>{current.secondaryCta.label}</span>
                   <ArrowRight className="w-3.5 h-3.5 ml-1.5 text-[#5B2A1B]" />

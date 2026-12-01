@@ -164,7 +164,7 @@ export const SocialProofToast: React.FC<SocialProofToastProps> = ({ suspended = 
       <div
         onMouseEnter={() => setIsHovered(true)}
         onMouseLeave={() => setIsHovered(false)}
-        className={`pointer-events-auto relative inline-flex items-center gap-3 max-w-[calc(100vw-24px)] sm:max-w-[390px] rounded-lg bg-[#FFFDF9]/95 backdrop-blur-md border border-[#DFB25A]/55 pl-3 pr-8 py-2.5 shadow-[0_10px_28px_-6px_rgba(62,27,16,0.22)] transition-all duration-300 ${
+        className={`pointer-events-auto relative inline-flex items-center gap-3 max-w-[calc(100vw-24px)] sm:max-w-[390px] rounded-lg bg-white/95 backdrop-blur-md border border-[#DFB25A]/55 pl-3 pr-8 py-2.5 shadow-[0_10px_28px_-6px_rgba(62,27,16,0.22)] transition-all duration-300 ${
           isVisible
             ? 'translate-y-0 opacity-100 ease-out'
             : 'translate-y-[140%] opacity-0 ease-in pointer-events-none'
@@ -177,7 +177,7 @@ export const SocialProofToast: React.FC<SocialProofToastProps> = ({ suspended = 
             <span className="relative w-3 h-3 rounded-full bg-[#265B33] shadow-sm shadow-[#265B33]/40" />
           </div>
         ) : (
-          <div className="relative shrink-0 w-10 h-10 sm:w-11 sm:h-11 rounded-full overflow-hidden border border-[#DFB25A]/70 shadow-xs bg-[#FAF7F2]">
+          <div className="relative shrink-0 w-10 h-10 sm:w-11 sm:h-11 rounded-full overflow-hidden border border-[#DFB25A]/70 shadow-xs bg-[#F8FAFC]">
             <img
               src={item.avatarSrc}
               alt={item.name || ''}
@@ -229,7 +229,7 @@ export const SocialProofToast: React.FC<SocialProofToastProps> = ({ suspended = 
           type="button"
           onClick={() => setIsDismissed(true)}
           aria-label="सूचना बंद करें"
-          className="absolute top-1.5 right-1.5 p-0.5 rounded text-[#793A27]/60 hover:text-[#5B2A1B] hover:bg-[#F3EADA] transition-colors cursor-pointer"
+          className="absolute top-1.5 right-1.5 p-0.5 rounded text-[#793A27]/60 hover:text-[#5B2A1B] hover:bg-[#F1F5F9] transition-colors cursor-pointer"
         >
           <X className="w-3 h-3" />
         </button>

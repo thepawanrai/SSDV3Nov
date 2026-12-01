@@ -132,7 +132,7 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14 space-y-16 font-sans text-[#2D2421]">
       {/* 1. CAMPAIGN HERO (Warm Sandalwood Cream with Eco Green Accents) */}
-      <section className="bg-gradient-to-br from-[#FFFDF9] via-[#FAF7F2] to-[#F3EADA] text-[#5B2A1B] rounded-3xl p-6 sm:p-12 lg:p-16 border border-[#E7D7C4] shadow-sm relative overflow-hidden">
+      <section className="bg-gradient-to-br from-white via-[#F8FAFC] to-[#F1F5F9] text-[#5B2A1B] rounded-3xl p-6 sm:p-12 lg:p-16 border border-[#E2E8F0] shadow-sm relative overflow-hidden">
         {/* Subtle decorative background watermark */}
         <div className="absolute right-0 top-0 bottom-0 w-1/2 opacity-5 pointer-events-none flex items-center justify-end pr-8">
           <TreeDeciduous className="w-96 h-96 text-[#265B33]" />
@@ -158,7 +158,7 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
           </p>
 
           {/* Event Key Facts Card */}
-          <div className="p-4 sm:p-5 bg-[#FFFDF9] rounded-2xl border border-[#E7D7C4] text-xs sm:text-sm text-[#3E2B23] space-y-2.5 shadow-2xs">
+          <div className="p-4 sm:p-5 bg-white rounded-2xl border border-[#E2E8F0] text-xs sm:text-sm text-[#3E2B23] space-y-2.5 shadow-2xs">
             <div className="flex items-center space-x-2.5">
               <Calendar className="w-4 h-4 text-[#793A27] flex-shrink-0" />
               <span>
@@ -192,7 +192,7 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
               href={siteConfig.treeCampaign.externalUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="px-5 py-3.5 bg-[#FFFDF9] hover:bg-[#F3EADA] text-[#5B2A1B] font-semibold text-xs sm:text-sm rounded-xl transition-colors border border-[#E7D7C4] inline-flex items-center space-x-1.5"
+              className="px-5 py-3.5 bg-white hover:bg-[#F1F5F9] text-[#5B2A1B] font-semibold text-xs sm:text-sm rounded-xl transition-colors border border-[#E2E8F0] inline-flex items-center space-x-1.5"
             >
               <span>अभियान पोर्टल देखें</span>
               <ExternalLink className="w-3.5 h-3.5 text-[#793A27]" />
@@ -216,7 +216,7 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          <div className="bg-[#FFFDF9] p-6 sm:p-8 rounded-2xl border border-[#E7D7C4] shadow-xs space-y-3 hover:shadow-md transition-shadow">
+          <div className="bg-white p-6 sm:p-8 rounded-2xl border border-[#E2E8F0] shadow-xs space-y-3 hover:shadow-md transition-shadow">
             <div className="w-12 h-12 rounded-xl bg-[#EAF5EC] border border-[#265B33]/30 text-[#265B33] flex items-center justify-center font-bold text-2xl">
               🌱
             </div>
@@ -228,7 +228,7 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
             </p>
           </div>
 
-          <div className="bg-[#FFFDF9] p-6 sm:p-8 rounded-2xl border border-[#E7D7C4] shadow-xs space-y-3 hover:shadow-md transition-shadow">
+          <div className="bg-white p-6 sm:p-8 rounded-2xl border border-[#E2E8F0] shadow-xs space-y-3 hover:shadow-md transition-shadow">
             <div className="w-12 h-12 rounded-xl bg-[#EAF5EC] border border-[#265B33]/30 text-[#265B33] flex items-center justify-center font-bold text-2xl">
               🌿
             </div>
@@ -240,7 +240,7 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
             </p>
           </div>
 
-          <div className="bg-[#FFFDF9] p-6 sm:p-8 rounded-2xl border border-[#E7D7C4] shadow-xs space-y-3 hover:shadow-md transition-shadow">
+          <div className="bg-white p-6 sm:p-8 rounded-2xl border border-[#E2E8F0] shadow-xs space-y-3 hover:shadow-md transition-shadow">
             <div className="w-12 h-12 rounded-xl bg-[#EAF5EC] border border-[#265B33]/30 text-[#265B33] flex items-center justify-center font-bold text-2xl">
               🌳
             </div>
@@ -255,7 +255,7 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
       </section>
 
       {/* 3. DEDICATION OCCASIONS (व्यक्तिगत समर्पण संकल्प) */}
-      <section className="bg-[#FAF7F2] rounded-3xl p-6 sm:p-10 border border-[#E7D7C4] space-y-8">
+      <section className="bg-[#F8FAFC] rounded-3xl p-6 sm:p-10 border border-[#E2E8F0] space-y-8">
         <div className="text-center max-w-3xl mx-auto space-y-2">
           <span className="inline-block text-xs font-bold uppercase tracking-widest text-[#793A27] mb-2 sm:mb-2.5">
             व्यक्तिगत समर्पण
@@ -280,7 +280,7 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
                 className={`p-3 rounded-xl border text-center transition-all cursor-pointer flex flex-col items-center justify-center space-y-1.5 ${
                   isSelected
                     ? 'bg-[#5B2A1B] text-[#FAF7F2] border-[#5B2A1B] shadow-md scale-102 font-bold'
-                    : 'bg-[#FFFDF9] text-[#5B2A1B] border-[#E7D7C4] hover:border-[#793A27] hover:bg-[#F4EDE1]'
+                    : 'bg-white text-[#5B2A1B] border-[#E2E8F0] hover:border-[#793A27] hover:bg-[#F1F5F9]'
                 }`}
               >
                 <span className="text-xl">{occ.icon}</span>
@@ -291,7 +291,7 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
         </div>
 
         {/* Optional Name Dedication */}
-        <div className="max-w-md mx-auto bg-[#FFFDF9] p-4 rounded-xl border border-[#E7D7C4] space-y-2">
+        <div className="max-w-md mx-auto bg-white p-4 rounded-xl border border-[#E2E8F0] space-y-2">
           <label className="block text-xs font-bold text-[#5B2A1B]">
             किसके नाम समर्पित करना चाहते हैं? (वैकल्पिक)
           </label>
@@ -300,7 +300,7 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
             value={dedicatedTo}
             onChange={(e) => setDedicatedTo(e.target.value)}
             placeholder="उदा. पूज्य माता-पिता / स्वर्गीय दादा जी / पुत्र का नाम"
-            className="w-full p-2.5 bg-[#FAF7F2] border border-[#E7D7C4] rounded-lg text-sm text-[#5B2A1B] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
+            className="w-full p-2.5 bg-[#F8FAFC] border border-[#E2E8F0] rounded-lg text-sm text-[#5B2A1B] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
           />
           {dedicatedTo && (
             <p className="text-[11px] text-[#265B33] font-semibold">
@@ -347,8 +347,8 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
                 onClick={() => setSelectedTrees(tier.count)}
                 className={`relative rounded-2xl p-5 border-2 transition-all cursor-pointer flex flex-col justify-between space-y-4 ${
                   isSelected
-                    ? 'bg-[#FFFDF9] border-[#5B2A1B] shadow-xl scale-103 ring-2 ring-[#DFB25A]/40'
-                    : 'bg-[#FFFDF9] border-[#E7D7C4] hover:border-[#793A27] hover:shadow-md'
+                    ? 'bg-white border-[#5B2A1B] shadow-xl scale-103 ring-2 ring-[#DFB25A]/40'
+                    : 'bg-white border-[#E2E8F0] hover:border-[#793A27] hover:shadow-md'
                 }`}
               >
                 {tier.popular && (
@@ -359,7 +359,7 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
 
                 <div className="space-y-2">
                   {!tier.popular && (
-                    <span className="text-[11px] font-bold text-[#793A27] bg-[#F4EDE1] border border-[#DFB25A]/50 px-2 py-0.5 rounded inline-block">
+                    <span className="text-[11px] font-bold text-[#793A27] bg-[#F1F5F9] border border-[#DFB25A]/50 px-2 py-0.5 rounded inline-block">
                       {tier.badge}
                     </span>
                   )}
@@ -374,12 +374,12 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
                   </p>
                 </div>
 
-                <div className="pt-3 border-t border-[#E7D7C4]">
+                <div className="pt-3 border-t border-[#E2E8F0]">
                   <div
                     className={`w-full py-2 text-center text-xs font-bold rounded-lg transition-colors ${
                       isSelected
                         ? 'bg-[#5B2A1B] text-[#FAF7F2]'
-                        : 'bg-[#FAF7F2] text-[#5B2A1B] border border-[#E7D7C4]'
+                        : 'bg-[#F8FAFC] text-[#5B2A1B] border border-[#E2E8F0]'
                     }`}
                   >
                     {isSelected ? '✓ चयनित संकल्प' : 'यह सेवा चुनें'}
@@ -391,7 +391,7 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
         </div>
 
         {/* Custom Quantity Interactive Counter */}
-        <div className="bg-[#FFFDF9] p-6 rounded-2xl border border-[#E7D7C4] shadow-xs max-w-lg mx-auto text-center space-y-4">
+        <div className="bg-white p-6 rounded-2xl border border-[#E2E8F0] shadow-xs max-w-lg mx-auto text-center space-y-4">
           <span className="text-xs font-bold text-[#793A27] uppercase tracking-wider">
             अधिक संख्या में वृक्ष सेवा करना चाहते हैं?
           </span>
@@ -403,7 +403,7 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
             <button
               type="button"
               onClick={() => setSelectedTrees(Math.max(1, selectedTrees - 1))}
-              className="w-10 h-10 rounded-full bg-[#FAF7F2] border border-[#E7D7C4] text-[#5B2A1B] font-bold text-xl flex items-center justify-center hover:bg-[#5B2A1B] hover:text-[#FAF7F2] transition-colors cursor-pointer"
+              className="w-10 h-10 rounded-full bg-[#F8FAFC] border border-[#E2E8F0] text-[#5B2A1B] font-bold text-xl flex items-center justify-center hover:bg-[#5B2A1B] hover:text-[#FAF7F2] transition-colors cursor-pointer"
             >
               -
             </button>
@@ -416,13 +416,13 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
             <button
               type="button"
               onClick={() => setSelectedTrees(selectedTrees + 1)}
-              className="w-10 h-10 rounded-full bg-[#FAF7F2] border border-[#E7D7C4] text-[#5B2A1B] font-bold text-xl flex items-center justify-center hover:bg-[#5B2A1B] hover:text-[#FAF7F2] transition-colors cursor-pointer"
+              className="w-10 h-10 rounded-full bg-[#F8FAFC] border border-[#E2E8F0] text-[#5B2A1B] font-bold text-xl flex items-center justify-center hover:bg-[#5B2A1B] hover:text-[#FAF7F2] transition-colors cursor-pointer"
             >
               +
             </button>
           </div>
 
-          <div className="p-3 bg-[#FAF7F2] rounded-xl border border-[#E7D7C4] flex items-center justify-between text-xs">
+          <div className="p-3 bg-[#F8FAFC] rounded-xl border border-[#E2E8F0] flex items-center justify-between text-xs">
             <span className="text-[#6E5046] font-medium">कुल निर्धारित योगदान:</span>
             <strong className="font-serif text-xl font-bold text-[#265B33]">
               ₹{currentAmount.toLocaleString('en-IN')}
@@ -432,8 +432,8 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
       </section>
 
       {/* 5. OFFICIAL BANK & UPI DETAILS */}
-      <section className="bg-[#FFFDF9] rounded-3xl p-6 sm:p-10 border border-[#E7D7C4] shadow-sm space-y-6">
-        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-[#E7D7C4] pb-4">
+      <section className="bg-white rounded-3xl p-6 sm:p-10 border border-[#E2E8F0] shadow-sm space-y-6">
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-[#E2E8F0] pb-4">
           <div>
             <span className="inline-block text-xs font-bold uppercase tracking-widest text-[#265B33] mb-2">
               चरण 1: सुरक्षित सेवा समर्पण
@@ -451,7 +451,7 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
         {/* Bank & UPI Interactive Rows */}
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-4">
           {/* Account Details Card */}
-          <div className="p-5 bg-[#FAF7F2] rounded-2xl border border-[#E7D7C4] space-y-2 text-xs">
+          <div className="p-5 bg-[#F8FAFC] rounded-2xl border border-[#E2E8F0] space-y-2 text-xs">
             <span className="text-[#793A27]/80 block">खाताधारक का नाम:</span>
             <strong className="text-sm sm:text-base text-[#5B2A1B] block">
               {siteConfig.payment.accountHolder}
@@ -467,7 +467,7 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
           </div>
 
           {/* Copy Account Number Box */}
-          <div className="p-5 bg-[#FFFDF9] rounded-2xl border border-[#E7D7C4] flex flex-col justify-between space-y-3">
+          <div className="p-5 bg-white rounded-2xl border border-[#E2E8F0] flex flex-col justify-between space-y-3">
             <div>
               <span className="text-xs text-[#793A27]/80 block font-medium">खाता संख्या (A/C No):</span>
               <span className="font-mono text-lg font-bold text-[#5B2A1B]">
@@ -477,7 +477,7 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
             <button
               type="button"
               onClick={() => handleCopy(siteConfig.payment.accountNumber, 'acc')}
-              className="w-full py-2 bg-[#FAF7F2] hover:bg-[#F3EADA] border border-[#E7D7C4] rounded-lg text-xs font-bold text-[#5B2A1B] transition-colors cursor-pointer flex items-center justify-center space-x-1.5"
+              className="w-full py-2 bg-[#F8FAFC] hover:bg-[#F1F5F9] border border-[#E2E8F0] rounded-lg text-xs font-bold text-[#5B2A1B] transition-colors cursor-pointer flex items-center justify-center space-x-1.5"
             >
               {copiedField === 'acc' ? (
                 <>
@@ -507,7 +507,7 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
             <button
               type="button"
               onClick={() => handleCopy(siteConfig.payment.ifsc, 'ifsc')}
-              className="w-full py-2 bg-[#FFFDF9] hover:bg-[#FAF7F2] border border-[#265B33]/30 rounded-lg text-xs font-bold text-[#265B33] transition-colors cursor-pointer flex items-center justify-center space-x-1.5 shadow-2xs"
+              className="w-full py-2 bg-white hover:bg-[#F8FAFC] border border-[#265B33]/30 rounded-lg text-xs font-bold text-[#265B33] transition-colors cursor-pointer flex items-center justify-center space-x-1.5 shadow-2xs"
             >
               {copiedField === 'ifsc' ? (
                 <>
@@ -524,8 +524,8 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
           </div>
 
           {/* Official Dynamic UPI QR Scan Card */}
-          <div className="p-5 bg-[#FAF7F2] rounded-2xl border border-[#E7D7C4] flex flex-col items-center text-center justify-between space-y-2.5">
-            <div className="inline-flex items-center space-x-1.5 px-2.5 py-0.5 bg-[#F4EDE1] border border-[#DFB25A]/50 text-[#793A27] rounded-full text-xs font-bold">
+          <div className="p-5 bg-[#F8FAFC] rounded-2xl border border-[#E2E8F0] flex flex-col items-center text-center justify-between space-y-2.5">
+            <div className="inline-flex items-center space-x-1.5 px-2.5 py-0.5 bg-[#F1F5F9] border border-[#DFB25A]/50 text-[#793A27] rounded-full text-xs font-bold">
               <QrCode className="w-3.5 h-3.5 text-[#793A27]" />
               <span>स्कैन कर भुगतान करें ({selectedTrees} वृक्ष सेवा)</span>
             </div>
@@ -542,7 +542,7 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
               <button
                 type="button"
                 onClick={() => handleCopy(siteConfig.payment.upiId, 'upi')}
-                className="px-2 py-0.5 bg-[#FFFDF9] border border-[#E7D7C4] rounded text-[10px] font-semibold text-[#5B2A1B] hover:bg-[#F3EADA] cursor-pointer"
+                className="px-2 py-0.5 bg-white border border-[#E2E8F0] rounded text-[10px] font-semibold text-[#5B2A1B] hover:bg-[#F1F5F9] cursor-pointer"
               >
                 {copiedField === 'upi' ? 'कॉपी हुआ!' : 'कॉपी'}
               </button>
@@ -553,13 +553,13 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
           </div>
         </div>
 
-        <p className="text-xs text-[#793A27]/80 italic bg-[#FAF7F2] p-3 rounded-lg border border-[#E7D7C4]">
+        <p className="text-xs text-[#793A27]/80 italic bg-[#F8FAFC] p-3 rounded-lg border border-[#E2E8F0]">
           * <strong className="text-[#3E2B23]">पारदर्शिता सूचना:</strong> {siteConfig.payment.disclaimer}
         </p>
       </section>
 
       {/* 6. PAYMENT CONFIRMATION FORM (Web3Forms Endpoint) */}
-      <section className="bg-[#FFFDF9] rounded-3xl p-6 sm:p-10 border border-[#E7D7C4] shadow-xs space-y-6">
+      <section className="bg-white rounded-3xl p-6 sm:p-10 border border-[#E2E8F0] shadow-xs space-y-6">
         <div>
           <span className="inline-block text-xs font-bold uppercase tracking-widest text-[#793A27] mb-2">
             चरण 2: पावती एवं रसीद
@@ -583,7 +583,7 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
             <p className="text-xs sm:text-sm text-[#194023] max-w-lg mx-auto">
               सत्य सनातन धाम की सेवा टीम आपके द्वारा प्रेषित UTR (<code className="font-mono font-bold">{utrNumber}</code>) का बैंक खाते से मिलान कर पुष्टि करेगी और आपके व्हाट्सएप नंबर ({mobile}) पर पावती साझा करेगी।
             </p>
-            <div className="p-4 bg-[#FFFDF9] rounded-xl max-w-md mx-auto text-left text-xs space-y-1.5 border border-[#E7D7C4]">
+            <div className="p-4 bg-white rounded-xl max-w-md mx-auto text-left text-xs space-y-1.5 border border-[#E2E8F0]">
               <p><strong>सेवाधारी:</strong> {fullName}</p>
               <p><strong>वृक्ष संख्या:</strong> {selectedTrees} वृक्ष</p>
               <p><strong>योगदान राशि:</strong> ₹{currentAmount.toLocaleString('en-IN')}</p>
@@ -598,7 +598,7 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
             </button>
           </div>
         ) : (
-          <form onSubmit={handleFormSubmit} className="space-y-4 bg-[#FAF7F2] p-6 sm:p-8 rounded-2xl border border-[#E7D7C4]">
+          <form onSubmit={handleFormSubmit} className="space-y-4 bg-[#F8FAFC] p-6 sm:p-8 rounded-2xl border border-[#E2E8F0]">
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
                 <label className="block text-xs font-bold text-[#5B2A1B] mb-1">
@@ -610,7 +610,7 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
                   value={fullName}
                   onChange={(e) => setFullName(e.target.value)}
                   placeholder="उदा. रमेश चंद्र"
-                  className="w-full p-2.5 bg-[#FFFDF9] border border-[#E7D7C4] rounded-lg text-sm text-[#5B2A1B] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
+                  className="w-full p-2.5 bg-white border border-[#E2E8F0] rounded-lg text-sm text-[#5B2A1B] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
                 />
               </div>
 
@@ -624,7 +624,7 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
                   value={mobile}
                   onChange={(e) => setMobile(e.target.value)}
                   placeholder="+91 98765 43210"
-                  className="w-full p-2.5 bg-[#FFFDF9] border border-[#E7D7C4] rounded-lg text-sm text-[#5B2A1B] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
+                  className="w-full p-2.5 bg-white border border-[#E2E8F0] rounded-lg text-sm text-[#5B2A1B] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
                 />
               </div>
             </div>
@@ -639,7 +639,7 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="ramesh@example.com"
-                  className="w-full p-2.5 bg-[#FFFDF9] border border-[#E7D7C4] rounded-lg text-sm text-[#5B2A1B] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
+                  className="w-full p-2.5 bg-white border border-[#E2E8F0] rounded-lg text-sm text-[#5B2A1B] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
                 />
               </div>
 
@@ -653,7 +653,7 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
                   required
                   value={selectedTrees}
                   onChange={(e) => setSelectedTrees(Math.max(1, parseInt(e.target.value) || 1))}
-                  className="w-full p-2.5 bg-[#FFFDF9] border border-[#E7D7C4] rounded-lg text-sm font-bold text-[#5B2A1B] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
+                  className="w-full p-2.5 bg-white border border-[#E2E8F0] rounded-lg text-sm font-bold text-[#5B2A1B] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
                 />
               </div>
 
@@ -666,7 +666,7 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
                   required
                   readOnly
                   value={currentAmount}
-                  className="w-full p-2.5 bg-[#F3EADA] border border-[#E7D7C4] rounded-lg text-sm font-bold text-[#265B33]"
+                  className="w-full p-2.5 bg-[#F1F5F9] border border-[#E2E8F0] rounded-lg text-sm font-bold text-[#265B33]"
                 />
               </div>
             </div>
@@ -679,7 +679,7 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
                 <select
                   value={paymentMethod}
                   onChange={(e) => setPaymentMethod(e.target.value)}
-                  className="w-full p-2.5 bg-[#FFFDF9] border border-[#E7D7C4] rounded-lg text-xs text-[#5B2A1B]"
+                  className="w-full p-2.5 bg-white border border-[#E2E8F0] rounded-lg text-xs text-[#5B2A1B]"
                 >
                   <option value="UPI">UPI (GPay / PhonePe / Paytm / BHIM)</option>
                   <option value="NEFT/IMPS">NEFT / Net Banking / IMPS</option>
@@ -696,7 +696,7 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
                   required
                   value={paymentDate}
                   onChange={(e) => setPaymentDate(e.target.value)}
-                  className="w-full p-2.5 bg-[#FFFDF9] border border-[#E7D7C4] rounded-lg text-xs text-[#5B2A1B]"
+                  className="w-full p-2.5 bg-white border border-[#E2E8F0] rounded-lg text-xs text-[#5B2A1B]"
                 />
               </div>
 
@@ -710,7 +710,7 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
                   value={utrNumber}
                   onChange={(e) => setUtrNumber(e.target.value)}
                   placeholder="12-अंकों का UTR नंबर"
-                  className="w-full p-2.5 bg-[#FFFDF9] border border-[#E7D7C4] rounded-lg text-xs font-mono text-[#5B2A1B]"
+                  className="w-full p-2.5 bg-white border border-[#E2E8F0] rounded-lg text-xs font-mono text-[#5B2A1B]"
                 />
               </div>
             </div>
@@ -723,7 +723,7 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
                 <select
                   value={selectedOccasion}
                   onChange={(e) => setSelectedOccasion(e.target.value)}
-                  className="w-full p-2.5 bg-[#FFFDF9] border border-[#E7D7C4] rounded-lg text-xs text-[#5B2A1B]"
+                  className="w-full p-2.5 bg-white border border-[#E2E8F0] rounded-lg text-xs text-[#5B2A1B]"
                 >
                   {siteConfig.treeCampaign.dedicationOccasions.map((o) => (
                     <option key={o.id} value={o.label}>
@@ -742,7 +742,7 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
                   value={dedicatedTo}
                   onChange={(e) => setDedicatedTo(e.target.value)}
                   placeholder="उदा. पूज्य माता-पिता"
-                  className="w-full p-2.5 bg-[#FFFDF9] border border-[#E7D7C4] rounded-lg text-xs text-[#5B2A1B]"
+                  className="w-full p-2.5 bg-white border border-[#E2E8F0] rounded-lg text-xs text-[#5B2A1B]"
                 />
               </div>
 
@@ -755,7 +755,7 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
                   value={city}
                   onChange={(e) => setCity(e.target.value)}
                   placeholder="उदा. लखनऊ / हमीरपुर"
-                  className="w-full p-2.5 bg-[#FFFDF9] border border-[#E7D7C4] rounded-lg text-xs text-[#5B2A1B]"
+                  className="w-full p-2.5 bg-white border border-[#E2E8F0] rounded-lg text-xs text-[#5B2A1B]"
                 />
               </div>
             </div>
@@ -773,7 +773,7 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
       </section>
 
       {/* 7. PROGRESS TRACKER & PHASES */}
-      <section className="bg-[#FFFDF9] rounded-3xl p-6 sm:p-10 border border-[#E7D7C4] shadow-xs space-y-6">
+      <section className="bg-white rounded-3xl p-6 sm:p-10 border border-[#E2E8F0] shadow-xs space-y-6">
         <div className="text-center max-w-3xl mx-auto space-y-2">
           <span className="inline-block text-xs font-bold uppercase tracking-widest text-[#265B33] mb-2 sm:mb-2.5">
             अभियान लक्ष्य
@@ -787,7 +787,7 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-5 max-w-4xl mx-auto">
-          <div className="bg-[#FFFDF9] p-5 rounded-2xl border border-[#E7D7C4] text-center space-y-1.5 shadow-xs">
+          <div className="bg-white p-5 rounded-2xl border border-[#E2E8F0] text-center space-y-1.5 shadow-xs">
             <span className="text-xs uppercase font-bold text-[#793A27]">प्रथम चरण लक्ष्य</span>
             <div className="font-serif text-2xl sm:text-3xl font-bold text-[#5B2A1B]">
               1,100 वृक्ष
@@ -807,7 +807,7 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
             </p>
           </div>
 
-          <div className="bg-[#FAF7F2] p-5 rounded-2xl border border-[#E7D7C4] text-center space-y-1.5 shadow-xs">
+          <div className="bg-[#F8FAFC] p-5 rounded-2xl border border-[#E2E8F0] text-center space-y-1.5 shadow-xs">
             <span className="text-xs uppercase font-bold text-[#3E2B23]">अखंड महासंकल्प</span>
             <div className="font-serif text-2xl sm:text-3xl font-bold text-[#5B2A1B]">
               11,000 वृक्ष
@@ -837,7 +837,7 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
           {siteConfig.treeCampaign.realDonors.map((donor, idx) => (
             <div
               key={idx}
-              className="bg-[#FFFDF9] p-5 rounded-2xl border border-[#E7D7C4] shadow-xs flex flex-col justify-between space-y-3"
+              className="bg-white p-5 rounded-2xl border border-[#E2E8F0] shadow-xs flex flex-col justify-between space-y-3"
             >
               <div className="flex items-center space-x-3">
                 <div
@@ -852,7 +852,7 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
                 </div>
               </div>
 
-              <div className="space-y-1 text-xs pt-1 border-t border-[#E7D7C4]">
+              <div className="space-y-1 text-xs pt-1 border-t border-[#E2E8F0]">
                 <div className="flex items-center justify-between">
                   <span className="text-[#793A27]/80 font-medium">योगदान:</span>
                   <span className="font-bold text-[#265B33]">
@@ -869,7 +869,7 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
       </section>
 
       {/* 9. SATELLITE SITE VIEW & LOCATION MAPPING */}
-      <section className="bg-[#FFFDF9] rounded-3xl p-6 sm:p-10 border border-[#E7D7C4] shadow-xs space-y-6">
+      <section className="bg-white rounded-3xl p-6 sm:p-10 border border-[#E2E8F0] shadow-xs space-y-6">
         <div className="max-w-3xl space-y-2">
           <span className="inline-block text-xs uppercase tracking-widest text-[#265B33] font-semibold mb-2">
             साइट एवं क्षेत्र सीमांकन
@@ -883,7 +883,7 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
         </div>
 
         <div
-          className="relative rounded-2xl overflow-hidden border-2 border-[#E7D7C4] shadow-md group cursor-pointer"
+          className="relative rounded-2xl overflow-hidden border-2 border-[#E2E8F0] shadow-md group cursor-pointer"
           onClick={() =>
             onOpenLightbox(
               '/Satelight Image of Satya Sanatan Dham.png',
@@ -910,7 +910,7 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
                 पीला सीमांकन: 11,000 वृक्षारोपण क्षेत्र • नारंगी सीमांकन: मंदिर निर्माण क्षेत्र
               </p>
             </div>
-            <span className="px-3.5 py-1.5 bg-[#FFFDF9]/20 hover:bg-[#FFFDF9]/30 rounded-lg text-xs font-semibold backdrop-blur-xs">
+            <span className="px-3.5 py-1.5 bg-white/20 hover:bg-white/30 rounded-lg text-xs font-semibold backdrop-blur-xs">
               चित्र बड़ा करके देखें 🔍
             </span>
           </div>
@@ -918,7 +918,7 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
       </section>
 
       {/* 9B. TREE PLANTATION CAMPAIGN PHOTO GALLERY */}
-      <section className="bg-[#FFFDF9] rounded-3xl p-6 sm:p-10 border border-[#E7D7C4] shadow-xs space-y-8">
+      <section className="bg-white rounded-3xl p-6 sm:p-10 border border-[#E2E8F0] shadow-xs space-y-8">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
           <div>
             <div className="inline-flex items-center space-x-2 text-xs font-bold uppercase tracking-widest text-[#265B33] mb-2">
@@ -934,7 +934,7 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
           </div>
           <Link
             to="/gallery"
-            className="px-4 py-2 bg-[#FAF7F2] hover:bg-[#F3EADA] text-[#5B2A1B] border border-[#E7D7C4] rounded-lg text-xs font-bold inline-flex items-center space-x-1 self-start md:self-auto cursor-pointer"
+            className="px-4 py-2 bg-[#F8FAFC] hover:bg-[#F1F5F9] text-[#5B2A1B] border border-[#E2E8F0] rounded-lg text-xs font-bold inline-flex items-center space-x-1 self-start md:self-auto cursor-pointer"
           >
             <span>सम्पूर्ण चित्र दीर्घा देखें</span>
             <ArrowRight className="w-3.5 h-3.5" />
@@ -947,7 +947,7 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
             .map((item) => (
               <div
                 key={item.id}
-                className="group relative rounded-xl overflow-hidden border border-[#E7D7C4] bg-[#F3EADA] cursor-pointer shadow-2xs hover:shadow-md transition-all duration-300"
+                className="group relative rounded-xl overflow-hidden border border-[#E2E8F0] bg-[#F1F5F9] cursor-pointer shadow-2xs hover:shadow-md transition-all duration-300"
                 onClick={() =>
                   onOpenLightbox(
                     item.assetUrl,
@@ -965,7 +965,7 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
                     loading="lazy"
                   />
                 </div>
-                <div className="p-2.5 bg-[#FFFDF9] space-y-1">
+                <div className="p-2.5 bg-white space-y-1">
                   <h4 className="font-serif font-bold text-xs text-[#5B2A1B] line-clamp-1 group-hover:text-[#793A27] transition-colors">
                     {item.title}
                   </h4>
@@ -974,7 +974,7 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
                   </p>
                 </div>
                 <div className="absolute inset-0 bg-[#1C0B06]/35 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center pointer-events-none">
-                  <span className="px-2.5 py-1 bg-[#FFFDF9]/95 text-[#5B2A1B] text-[11px] font-bold rounded shadow-xs">
+                  <span className="px-2.5 py-1 bg-white/95 text-[#5B2A1B] text-[11px] font-bold rounded shadow-xs">
                     बड़ा करें 🔍
                   </span>
                 </div>
@@ -1003,12 +1003,12 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
             return (
               <div
                 key={idx}
-                className="bg-[#FFFDF9] rounded-2xl border border-[#E7D7C4] overflow-hidden shadow-xs"
+                className="bg-white rounded-2xl border border-[#E2E8F0] overflow-hidden shadow-xs"
               >
                 <button
                   type="button"
                   onClick={() => setOpenFaq(isOpen ? null : idx)}
-                  className="w-full p-4 sm:p-5 text-left flex items-center justify-between font-serif font-bold text-sm sm:text-base text-[#5B2A1B] cursor-pointer hover:bg-[#FAF7F2] transition-colors"
+                  className="w-full p-4 sm:p-5 text-left flex items-center justify-between font-serif font-bold text-sm sm:text-base text-[#5B2A1B] cursor-pointer hover:bg-[#F8FAFC] transition-colors"
                 >
                   <span>{faq.q}</span>
                   <ChevronDown
@@ -1018,7 +1018,7 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
                   />
                 </button>
                 {isOpen && (
-                  <div className="p-4 sm:p-5 pt-0 text-xs sm:text-sm text-[#3E2B23] leading-relaxed border-t border-[#E7D7C4] bg-[#FAF7F2]">
+                  <div className="p-4 sm:p-5 pt-0 text-xs sm:text-sm text-[#3E2B23] leading-relaxed border-t border-[#E2E8F0] bg-[#F8FAFC]">
                     {faq.a}
                   </div>
                 )}
@@ -1029,7 +1029,7 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
       </section>
 
       {/* 11. SOCIAL SHARE & HELPLINE BAR */}
-      <div className="bg-[#FAF7F2] p-5 sm:p-6 rounded-2xl border border-[#E7D7C4] flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
+      <div className="bg-[#F8FAFC] p-5 sm:p-6 rounded-2xl border border-[#E2E8F0] flex flex-col sm:flex-row items-center justify-between gap-4 text-xs">
         <div className="flex items-center space-x-3 text-[#6E5046]">
           <Phone className="w-4 h-4 text-[#265B33]" />
           <span>

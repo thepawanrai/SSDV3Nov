@@ -72,19 +72,19 @@ export const LanguageSelector: React.FC<LanguageSelectorProps> = ({ variant = 'h
             xmlns="http://www.w3.org/2000/svg"
             aria-hidden="true"
           >
-            <rect x="1" y="1" width="15" height="13" rx="2" fill="#5B2A1B" stroke="#DFB25A" strokeWidth="1.2" />
-            <path d="M3 14L1 18V14H3Z" fill="#5B2A1B" stroke="#DFB25A" strokeWidth="1.2" strokeLinejoin="round" />
+            <rect x="1" y="1" width="15" height="13" rx="2" fill="#481E13" stroke="#DFB25A" strokeWidth="1.2" />
+            <path d="M3 14L1 18V14H3Z" fill="#481E13" stroke="#DFB25A" strokeWidth="1.2" strokeLinejoin="round" />
             <text x="8.5" y="10.5" textAnchor="middle" fill="#DFB25A" fontSize="9" fontWeight="800" fontFamily="Inter, sans-serif">A</text>
 
-            <rect x="11" y="7" width="16" height="13" rx="2" fill="#3E1B10" stroke="#DFB25A" strokeWidth="1.3" />
-            <path d="M25 20L27 23V20H25Z" fill="#3E1B10" stroke="#DFB25A" strokeWidth="1.3" strokeLinejoin="round" />
-            <text x="19" y="17" textAnchor="middle" fill="#FAF7F2" fontSize="10" fontWeight="bold" fontFamily="'Noto Sans Devanagari', sans-serif">क</text>
+            <rect x="11" y="7" width="16" height="13" rx="2" fill="#481E13" stroke="#DFB25A" strokeWidth="1.3" />
+            <path d="M25 20L27 23V20H25Z" fill="#481E13" stroke="#DFB25A" strokeWidth="1.3" strokeLinejoin="round" />
+            <text x="19" y="17" textAnchor="middle" fill="#DFB25A" fontSize="10" fontWeight="bold" fontFamily="'Noto Sans Devanagari', sans-serif">क</text>
           </svg>
         </button>
       ) : variant === 'circular' ? (
         <div className="flex items-center group relative">
           {/* Tooltip / Label */}
-          <div className="hidden sm:flex items-center space-x-1.5 mr-2.5 px-3 py-1.5 rounded-full text-xs font-serif font-medium shadow-md transition-all duration-300 pointer-events-none bg-[#FFFDF9] text-[#5B2A1B] border border-[#DFB25A]/60 opacity-0 group-hover:opacity-100 translate-x-2 group-hover:translate-x-0 whitespace-nowrap">
+          <div className="hidden sm:flex items-center space-x-1.5 mr-2.5 px-3 py-1.5 rounded-full text-xs font-serif font-medium shadow-md transition-all duration-300 pointer-events-none bg-white text-[#5B2A1B] border border-[#DFB25A]/60 opacity-0 group-hover:opacity-100 translate-x-2 group-hover:translate-x-0 whitespace-nowrap">
             <span>भाषा: {currentLanguage.name} (बदलें)</span>
           </div>
 
@@ -103,13 +103,13 @@ export const LanguageSelector: React.FC<LanguageSelectorProps> = ({ variant = 'h
               xmlns="http://www.w3.org/2000/svg"
               aria-hidden="true"
             >
-              <rect x="1" y="1" width="15" height="13" rx="2" fill="#5B2A1B" stroke="#DFB25A" strokeWidth="1.2" />
-              <path d="M3 14L1 18V14H3Z" fill="#5B2A1B" stroke="#DFB25A" strokeWidth="1.2" strokeLinejoin="round" />
+              <rect x="1" y="1" width="15" height="13" rx="2" fill="#481E13" stroke="#DFB25A" strokeWidth="1.2" />
+              <path d="M3 14L1 18V14H3Z" fill="#481E13" stroke="#DFB25A" strokeWidth="1.2" strokeLinejoin="round" />
               <text x="8.5" y="10.5" textAnchor="middle" fill="#DFB25A" fontSize="9" fontWeight="800" fontFamily="Inter, sans-serif">A</text>
 
-              <rect x="11" y="7" width="16" height="13" rx="2" fill="#3E1B10" stroke="#DFB25A" strokeWidth="1.3" />
-              <path d="M25 20L27 23V20H25Z" fill="#3E1B10" stroke="#DFB25A" strokeWidth="1.3" strokeLinejoin="round" />
-              <text x="19" y="17" textAnchor="middle" fill="#FAF7F2" fontSize="10" fontWeight="bold" fontFamily="'Noto Sans Devanagari', sans-serif">क</text>
+              <rect x="11" y="7" width="16" height="13" rx="2" fill="#481E13" stroke="#DFB25A" strokeWidth="1.3" />
+              <path d="M25 20L27 23V20H25Z" fill="#481E13" stroke="#DFB25A" strokeWidth="1.3" strokeLinejoin="round" />
+              <text x="19" y="17" textAnchor="middle" fill="#DFB25A" fontSize="10" fontWeight="bold" fontFamily="'Noto Sans Devanagari', sans-serif">क</text>
             </svg>
           </button>
         </div>
@@ -117,7 +117,7 @@ export const LanguageSelector: React.FC<LanguageSelectorProps> = ({ variant = 'h
         <button
           type="button"
           onClick={() => setIsSelectorOpen(true)}
-          className="flex items-center space-x-1 px-2.5 py-1.5 rounded-md border border-[#E7D7C4] bg-[#FAF7F2] hover:bg-[#FFFDF9] text-[#5B2A1B] text-xs font-semibold shadow-2xs transition-all active:scale-95 cursor-pointer"
+          className="flex items-center space-x-1 px-2.5 py-1.5 rounded-md border border-[#E2E8F0] bg-[#F8FAFC] hover:bg-white text-[#5B2A1B] text-xs font-semibold shadow-2xs transition-all active:scale-95 cursor-pointer"
           aria-label="भाषा चुनें (Select Language)"
           title="अपनी क्षेत्रीय भाषा चुनें"
         >
@@ -128,7 +128,7 @@ export const LanguageSelector: React.FC<LanguageSelectorProps> = ({ variant = 'h
         <button
           type="button"
           onClick={() => setIsSelectorOpen(true)}
-          className="w-full flex items-center justify-between p-3 rounded-xl border border-[#E7D7C4] bg-[#FAF7F2] text-[#2D2421] hover:shadow-xs transition-all cursor-pointer"
+          className="w-full flex items-center justify-between p-3 rounded-xl border border-[#E2E8F0] bg-[#F8FAFC] text-[#2D2421] hover:shadow-xs transition-all cursor-pointer"
         >
           <div className="flex items-center space-x-3">
             <div className="w-8 h-8 rounded-full bg-[#5B2A1B] text-[#DFB25A] flex items-center justify-center shadow-2xs">
@@ -144,7 +144,7 @@ export const LanguageSelector: React.FC<LanguageSelectorProps> = ({ variant = 'h
               </p>
             </div>
           </div>
-          <span className="text-[11px] font-bold text-[#5B2A1B] bg-[#FFFDF9] px-2 py-1 rounded border border-[#E7D7C4]">
+          <span className="text-[11px] font-bold text-[#5B2A1B] bg-white px-2 py-1 rounded border border-[#E2E8F0]">
             भाषा बदलें →
           </span>
         </button>
@@ -152,7 +152,7 @@ export const LanguageSelector: React.FC<LanguageSelectorProps> = ({ variant = 'h
         <button
           type="button"
           onClick={() => setIsSelectorOpen(true)}
-          className="inline-flex items-center space-x-1.5 px-3 py-1.5 rounded-md border border-[#E7D7C4] bg-[#FFFDF9] hover:bg-[#FAF7F2] text-[#3E2B23] hover:text-[#5B2A1B] text-xs sm:text-sm font-medium transition-all shadow-2xs hover:shadow-xs cursor-pointer group focus:outline-none focus:ring-2 focus:ring-[#DFB25A]/50"
+          className="inline-flex items-center space-x-1.5 px-3 py-1.5 rounded-md border border-[#E2E8F0] bg-white hover:bg-[#F8FAFC] text-[#3E2B23] hover:text-[#5B2A1B] text-xs sm:text-sm font-medium transition-all shadow-2xs hover:shadow-xs cursor-pointer group focus:outline-none focus:ring-2 focus:ring-[#DFB25A]/50"
           aria-label="वेबसाइट की भाषा चुनें"
           title="वेबसाइट की भाषा बदलें (Select Language)"
         >
@@ -168,7 +168,7 @@ export const LanguageSelector: React.FC<LanguageSelectorProps> = ({ variant = 'h
           <div className="fixed inset-0 z-[100] flex items-center justify-center p-4 sm:p-6 bg-[#1C0B06]/60 backdrop-blur-xs animate-in fade-in duration-200">
             <div
               ref={modalRef}
-              className="w-full max-w-2xl bg-[#FAF7F2] rounded-2xl shadow-2xl border-2 border-[#DFB25A]/60 overflow-hidden flex flex-col max-h-[90vh] animate-in zoom-in-95 duration-200"
+              className="w-full max-w-2xl bg-[#F8FAFC] rounded-2xl shadow-2xl border-2 border-[#DFB25A]/60 overflow-hidden flex flex-col max-h-[90vh] animate-in zoom-in-95 duration-200"
               role="dialog"
               aria-modal="true"
               aria-labelledby="language-modal-title"
@@ -195,7 +195,7 @@ export const LanguageSelector: React.FC<LanguageSelectorProps> = ({ variant = 'h
               </div>
 
               {/* Search Bar */}
-              <div className="p-3 sm:p-4 bg-[#F3EADA] border-b border-[#E7D7C4]">
+              <div className="p-3 sm:p-4 bg-[#F1F5F9] border-b border-[#E2E8F0]">
                 <div className="relative">
                   <Search className="w-4 h-4 absolute left-3.5 top-3 text-[#793A27]" />
                   <input
@@ -204,7 +204,7 @@ export const LanguageSelector: React.FC<LanguageSelectorProps> = ({ variant = 'h
                     value={searchQuery}
                     onChange={(e) => setSearchQuery(e.target.value)}
                     placeholder="भाषा या राज्य का नाम लिखें (Search by language or state)..."
-                    className="w-full pl-9 pr-4 py-2 bg-[#FFFDF9] rounded-lg border border-[#E7D7C4] text-xs sm:text-sm text-[#2D2421] placeholder:text-[#793A27]/60 focus:outline-none focus:ring-2 focus:ring-[#5B2A1B] focus:border-[#5B2A1B]"
+                    className="w-full pl-9 pr-4 py-2 bg-white rounded-lg border border-[#E2E8F0] text-xs sm:text-sm text-[#2D2421] placeholder:text-[#793A27]/60 focus:outline-none focus:ring-2 focus:ring-[#5B2A1B] focus:border-[#5B2A1B]"
                   />
                 </div>
               </div>
@@ -221,8 +221,8 @@ export const LanguageSelector: React.FC<LanguageSelectorProps> = ({ variant = 'h
                         onClick={() => handleSelectLanguage(lang.code)}
                         className={`text-left p-3 rounded-xl border transition-all cursor-pointer relative group flex flex-col justify-between ${
                           isSelected
-                            ? 'bg-[#F4EDE1] border-[#5B2A1B] ring-2 ring-[#DFB25A]/40 shadow-xs'
-                            : 'bg-[#FFFDF9] hover:bg-[#F3EADA]/60 border-[#E7D7C4] hover:border-[#DFB25A]'
+                            ? 'bg-[#F1F5F9] border-[#5B2A1B] ring-2 ring-[#DFB25A]/40 shadow-xs'
+                            : 'bg-white hover:bg-[#F1F5F9]/60 border-[#E2E8F0] hover:border-[#DFB25A]'
                         }`}
                       >
                         <div className="flex items-start justify-between w-full mb-1">
@@ -245,7 +245,7 @@ export const LanguageSelector: React.FC<LanguageSelectorProps> = ({ variant = 'h
                           )}
                         </div>
 
-                        <div className="pt-2 border-t border-[#E7D7C4] flex items-center justify-between text-[11px] text-[#793A27]">
+                        <div className="pt-2 border-t border-[#E2E8F0] flex items-center justify-between text-[11px] text-[#793A27]">
                           <span className="truncate max-w-[130px]">{lang.region}</span>
                           <span className="text-[10px] text-[#B34909] font-serif font-semibold">
                             {lang.greeting.split('/')[0]}
@@ -264,7 +264,7 @@ export const LanguageSelector: React.FC<LanguageSelectorProps> = ({ variant = 'h
               </div>
 
               {/* Modal Footer */}
-              <div className="p-3 sm:p-4 bg-[#F3EADA] border-t border-[#E7D7C4] flex flex-wrap items-center justify-between gap-2 text-xs">
+              <div className="p-3 sm:p-4 bg-[#F1F5F9] border-t border-[#E2E8F0] flex flex-wrap items-center justify-between gap-2 text-xs">
                 <div className="text-[#3E2B23]">
                   <span>
                     वर्तमान भाषा: <strong className="text-[#5B2A1B]">{currentLanguage.name}</strong>

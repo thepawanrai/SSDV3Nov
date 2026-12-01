@@ -62,7 +62,7 @@ export const MandirNirmanAbhiyanView: React.FC<MandirNirmanAbhiyanViewProps> = (
   return (
     <div className="space-y-12 sm:space-y-16 pb-16 font-sans text-[#2D2421]">
       {/* 1. HERO SECTION */}
-      <section className="relative bg-gradient-to-b from-[#FFFDF9] via-[#FAF7F2] to-[#F3EADA] text-[#5B2A1B] py-14 sm:py-20 border-b border-[#E7D7C4] overflow-hidden">
+      <section className="relative bg-gradient-to-b from-white via-[#F8FAFC] to-[#F1F5F9] text-[#5B2A1B] py-14 sm:py-20 border-b border-[#E2E8F0] overflow-hidden">
         <div className="absolute inset-0 opacity-10 pointer-events-none">
           <img
             src="/images/temple/temple-main-hero.jpg"
@@ -70,10 +70,10 @@ export const MandirNirmanAbhiyanView: React.FC<MandirNirmanAbhiyanViewProps> = (
             className="w-full h-full object-cover"
           />
         </div>
-        <div className="absolute inset-0 bg-gradient-to-b from-[#FFFDF9]/90 via-[#FAF7F2]/85 to-[#F3EADA]/95 pointer-events-none" />
+        <div className="absolute inset-0 bg-gradient-to-b from-white/90 via-[#F8FAFC]/85 to-[#F1F5F9]/95 pointer-events-none" />
 
         <div className="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-5">
-          <div className="inline-flex items-center space-x-2 px-3.5 py-1 rounded-md bg-[#F3EADA] border border-[#DFB25A]/50 text-xs font-bold text-[#793A27] tracking-wider uppercase">
+          <div className="inline-flex items-center space-x-2 px-3.5 py-1 rounded-md bg-[#F1F5F9] border border-[#DFB25A]/50 text-xs font-bold text-[#793A27] tracking-wider uppercase">
             <span>महाअभियान • प्रकल्प 3</span>
           </div>
 
@@ -100,7 +100,7 @@ export const MandirNirmanAbhiyanView: React.FC<MandirNirmanAbhiyanViewProps> = (
             </button>
             <Link
               to="/temple"
-              className="px-6 py-3 bg-[#FAF7F2] hover:bg-[#F3EADA] text-[#5B2A1B] font-semibold text-sm rounded-md transition-all border border-[#E7D7C4]"
+              className="px-6 py-3 bg-[#F8FAFC] hover:bg-[#F1F5F9] text-[#5B2A1B] font-semibold text-sm rounded-md transition-all border border-[#E2E8F0]"
             >
               मंदिर वास्तु व मास्टरप्लान देखें
             </Link>
@@ -111,22 +111,22 @@ export const MandirNirmanAbhiyanView: React.FC<MandirNirmanAbhiyanViewProps> = (
       {/* 2. STATS STRIP */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-          <div className="p-5 bg-[#FFFDF9] rounded-xl border border-[#E7D7C4] text-center shadow-xs">
+          <div className="p-5 bg-white rounded-xl border border-[#E2E8F0] text-center shadow-xs">
             <span className="text-2xl sm:text-3xl font-serif font-bold text-[#5B2A1B]">25,000</span>
             <p className="text-xs font-semibold text-[#793A27] mt-1">वर्ग फीट विस्तीर्ण संकुल</p>
             <p className="text-[11px] text-[#793A27]/80 mt-0.5">100' x 250' भूखंड आयाम</p>
           </div>
-          <div className="p-5 bg-[#FFFDF9] rounded-xl border border-[#E7D7C4] text-center shadow-xs">
+          <div className="p-5 bg-white rounded-xl border border-[#E2E8F0] text-center shadow-xs">
             <span className="text-2xl sm:text-3xl font-serif font-bold text-[#5B2A1B]">बंसी पहाड़पुर</span>
             <p className="text-xs font-semibold text-[#793A27] mt-1">लाल बलुआ पत्थर</p>
             <p className="text-[11px] text-[#793A27]/80 mt-0.5">हजारों वर्षों तक अमिट स्थापत्य</p>
           </div>
-          <div className="p-5 bg-[#FFFDF9] rounded-xl border border-[#E7D7C4] text-center shadow-xs">
+          <div className="p-5 bg-white rounded-xl border border-[#E2E8F0] text-center shadow-xs">
             <span className="text-2xl sm:text-3xl font-serif font-bold text-[#5B2A1B]">नागर शैली</span>
             <p className="text-xs font-semibold text-[#793A27] mt-1">परंपरागत उत्तर भारतीय शिखर</p>
             <p className="text-[11px] text-[#793A27]/80 mt-0.5">वैदिक वास्तु शास्त्रानुसार निर्माण</p>
           </div>
-          <div className="p-5 bg-[#FFFDF9] rounded-xl border border-[#E7D7C4] text-center shadow-xs">
+          <div className="p-5 bg-white rounded-xl border border-[#E2E8F0] text-center shadow-xs">
             <span className="text-2xl sm:text-3xl font-serif font-bold text-[#5B2A1B]">अष्टकोणीय</span>
             <p className="text-xs font-semibold text-[#793A27] mt-1">नक्षत्र फव्वारा व दीप स्तंभ</p>
             <p className="text-[11px] text-[#793A27]/80 mt-0.5">दिव्य प्रांगण एवं परिक्रमा पथ</p>
@@ -140,36 +140,36 @@ export const MandirNirmanAbhiyanView: React.FC<MandirNirmanAbhiyanViewProps> = (
           मंदिर स्थापत्य एवं वास्तविक रूपरेखा
         </h2>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          <div className="rounded-xl overflow-hidden border border-[#E7D7C4] shadow-xs group bg-[#F3EADA]">
+          <div className="rounded-xl overflow-hidden border border-[#E2E8F0] shadow-xs group bg-[#F1F5F9]">
             <img
               src="/images/temple/temple-main-hero.jpg"
               alt="मुख्य मंदिर सम्मुख दर्शन"
               className="w-full aspect-[16/9] object-cover object-top group-hover:scale-105 transition-transform duration-500 cursor-pointer"
               onClick={() => onOpenLightbox && onOpenLightbox('/images/temple/temple-main-hero.jpg', 'मुख्य मंदिर सम्मुख दर्शन', 'श्री श्री राधा कृष्ण बिहारी जी मंदिर')}
             />
-            <div className="p-3 text-center text-xs font-semibold text-[#5B2A1B] bg-[#FFFDF9]">
+            <div className="p-3 text-center text-xs font-semibold text-[#5B2A1B] bg-white">
               मुख्य मंदिर सम्मुख शिखर दर्शन
             </div>
           </div>
-          <div className="rounded-xl overflow-hidden border border-[#E7D7C4] shadow-xs group bg-[#F3EADA]">
+          <div className="rounded-xl overflow-hidden border border-[#E2E8F0] shadow-xs group bg-[#F1F5F9]">
             <img
               src="/2.png"
               alt="परिसर एवं उद्यान विहंगम दृश्य"
               className="w-full h-60 object-cover group-hover:scale-105 transition-transform duration-500 cursor-pointer"
               onClick={() => onOpenLightbox && onOpenLightbox('/2.png', 'परिसर एवं उद्यान विहंगम दृश्य', '25,000 वर्ग फीट संकुल')}
             />
-            <div className="p-3 text-center text-xs font-semibold text-[#5B2A1B] bg-[#FFFDF9]">
+            <div className="p-3 text-center text-xs font-semibold text-[#5B2A1B] bg-white">
               परिसर एवं उद्यान विहंगम रूप
             </div>
           </div>
-          <div className="rounded-xl overflow-hidden border border-[#E7D7C4] shadow-xs group bg-[#F3EADA]">
+          <div className="rounded-xl overflow-hidden border border-[#E2E8F0] shadow-xs group bg-[#F1F5F9]">
             <img
               src="/Temple Masterplan.png"
               alt="मास्टरप्लान एवं वास्तु विन्यास"
               className="w-full h-60 object-cover group-hover:scale-105 transition-transform duration-500 cursor-pointer"
               onClick={() => onOpenLightbox && onOpenLightbox('/Temple Masterplan.png', 'मास्टरप्लान एवं वास्तु विन्यास', '100 x 250 फीट लेआउट')}
             />
-            <div className="p-3 text-center text-xs font-semibold text-[#5B2A1B] bg-[#FFFDF9]">
+            <div className="p-3 text-center text-xs font-semibold text-[#5B2A1B] bg-white">
               मास्टरप्लान एवं वास्तु विन्यास
             </div>
           </div>
@@ -196,13 +196,13 @@ export const MandirNirmanAbhiyanView: React.FC<MandirNirmanAbhiyanViewProps> = (
               key={tier.id}
               className={`rounded-2xl p-6 flex flex-col justify-between border transition-all ${
                 tier.popular
-                  ? 'bg-[#FFFDF9] border-[#5B2A1B] shadow-md ring-2 ring-[#DFB25A]/40'
-                  : 'bg-[#FFFDF9] border-[#E7D7C4] shadow-xs hover:shadow-md'
+                  ? 'bg-white border-[#5B2A1B] shadow-md ring-2 ring-[#DFB25A]/40'
+                  : 'bg-white border-[#E2E8F0] shadow-xs hover:shadow-md'
               }`}
             >
               <div className="space-y-3">
                 {tier.popular && (
-                  <span className="inline-block px-2.5 py-0.5 rounded bg-[#F3EADA] border border-[#DFB25A]/50 text-[#793A27] text-[11px] font-bold uppercase tracking-wide">
+                  <span className="inline-block px-2.5 py-0.5 rounded bg-[#F1F5F9] border border-[#DFB25A]/50 text-[#793A27] text-[11px] font-bold uppercase tracking-wide">
                     सर्वाधिक समर्पित सेवा
                   </span>
                 )}
@@ -231,31 +231,31 @@ export const MandirNirmanAbhiyanView: React.FC<MandirNirmanAbhiyanViewProps> = (
 
       {/* 5. DIRECT BANK TRANSFER & CONTACT */}
       <section className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="bg-[#FAF7F2] rounded-2xl p-6 sm:p-8 border border-[#E7D7C4] space-y-4">
+        <div className="bg-[#F8FAFC] rounded-2xl p-6 sm:p-8 border border-[#E2E8F0] space-y-4">
           <div className="flex items-center space-x-2 text-[#5B2A1B] font-serif font-bold text-lg">
             <ShieldCheck className="w-5 h-5 text-[#265B33]" />
             <span>अधिकृत संस्था बैंक खाता विवरण (Official Trust Account)</span>
           </div>
           <div className="flex flex-col md:flex-row gap-4 items-center">
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs flex-1 w-full">
-              <div className="p-3 bg-[#FFFDF9] rounded-lg border border-[#E7D7C4]">
+              <div className="p-3 bg-white rounded-lg border border-[#E2E8F0]">
                 <span className="text-[#793A27]/80 block">खाता धारक (Account Name):</span>
                 <strong className="text-[#5B2A1B] text-sm">{siteConfig.payment.accountHolder}</strong>
               </div>
-              <div className="p-3 bg-[#FFFDF9] rounded-lg border border-[#E7D7C4]">
+              <div className="p-3 bg-white rounded-lg border border-[#E2E8F0]">
                 <span className="text-[#793A27]/80 block">बैंक (Bank):</span>
                 <strong className="text-[#5B2A1B] text-sm">{siteConfig.payment.bank}</strong>
               </div>
-              <div className="p-3 bg-[#FFFDF9] rounded-lg border border-[#E7D7C4]">
+              <div className="p-3 bg-white rounded-lg border border-[#E2E8F0]">
                 <span className="text-[#793A27]/80 block">खाता संख्या (Account Number):</span>
                 <strong className="text-[#5B2A1B] text-sm font-mono">{siteConfig.payment.accountNumber}</strong>
               </div>
-              <div className="p-3 bg-[#FFFDF9] rounded-lg border border-[#E7D7C4]">
+              <div className="p-3 bg-white rounded-lg border border-[#E2E8F0]">
                 <span className="text-[#793A27]/80 block">IFSC कोड:</span>
                 <strong className="text-[#5B2A1B] text-sm font-mono">{siteConfig.payment.ifsc}</strong>
               </div>
             </div>
-            <div className="p-3 bg-[#FFFDF9] rounded-xl border border-[#E7D7C4] text-center flex-shrink-0 shadow-2xs space-y-2 max-w-[230px]">
+            <div className="p-3 bg-white rounded-xl border border-[#E2E8F0] text-center flex-shrink-0 shadow-2xs space-y-2 max-w-[230px]">
               <div className="flex flex-wrap justify-center gap-1">
                 {mandirTiers.map((t) => (
                   <button
@@ -265,7 +265,7 @@ export const MandirNirmanAbhiyanView: React.FC<MandirNirmanAbhiyanViewProps> = (
                     className={`px-1.5 py-0.5 text-[10px] font-bold rounded cursor-pointer transition-colors ${
                       selectedQrAmount === t.amount
                         ? 'bg-[#5B2A1B] text-[#FAF7F2]'
-                        : 'bg-[#FAF7F2] text-[#5B2A1B] border border-[#E7D7C4] hover:bg-[#F3EADA]'
+                        : 'bg-[#F8FAFC] text-[#5B2A1B] border border-[#E2E8F0] hover:bg-[#F1F5F9]'
                     }`}
                   >
                     ₹{t.amount.toLocaleString('en-IN')}

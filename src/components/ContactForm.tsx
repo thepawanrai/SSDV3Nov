@@ -30,7 +30,7 @@ export default function ContactForm() {
   };
 
   return (
-    <form onSubmit={onSubmit} className="space-y-4 max-w-lg mx-auto bg-[#FFFDF9] p-6 rounded-xl border border-[#E7D7C4] shadow-xs">
+    <form onSubmit={onSubmit} className="space-y-4 max-w-lg mx-auto bg-white p-6 rounded-xl border border-[#E2E8F0] shadow-xs">
       <div>
         <label className="block text-xs font-bold text-[#3E2B23] mb-1">नाम (Name) *</label>
         <input
@@ -38,7 +38,7 @@ export default function ContactForm() {
           name="name"
           required
           placeholder="आपका नाम"
-          className="w-full p-2.5 bg-[#FAF7F2] border border-[#E7D7C4] rounded-md text-sm text-[#2D2421] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
+          className="w-full p-2.5 bg-[#F8FAFC] border border-[#E2E8F0] rounded-md text-sm text-[#2D2421] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
         />
       </div>
 
@@ -49,7 +49,7 @@ export default function ContactForm() {
           name="email"
           required
           placeholder="your@email.com"
-          className="w-full p-2.5 bg-[#FAF7F2] border border-[#E7D7C4] rounded-md text-sm text-[#2D2421] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
+          className="w-full p-2.5 bg-[#F8FAFC] border border-[#E2E8F0] rounded-md text-sm text-[#2D2421] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
         />
       </div>
 
@@ -60,7 +60,7 @@ export default function ContactForm() {
           required
           rows={4}
           placeholder="अपना संदेश यहाँ लिखें..."
-          className="w-full p-2.5 bg-[#FAF7F2] border border-[#E7D7C4] rounded-md text-sm text-[#2D2421] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
+          className="w-full p-2.5 bg-[#F8FAFC] border border-[#E2E8F0] rounded-md text-sm text-[#2D2421] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
         ></textarea>
       </div>
 

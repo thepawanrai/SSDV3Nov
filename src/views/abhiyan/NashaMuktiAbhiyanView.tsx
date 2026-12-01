@@ -58,9 +58,9 @@ export const NashaMuktiAbhiyanView: React.FC<NashaMuktiAbhiyanViewProps> = ({ on
   return (
     <div className="space-y-12 sm:space-y-16 pb-16 font-sans text-[#2D2421]">
       {/* 1. HERO SECTION */}
-      <section className="relative bg-gradient-to-b from-[#FFFDF9] via-[#FAF7F2] to-[#F3EADA] text-[#5B2A1B] py-14 sm:py-20 border-b border-[#E7D7C4] overflow-hidden">
+      <section className="relative bg-gradient-to-b from-white via-[#F8FAFC] to-[#F1F5F9] text-[#5B2A1B] py-14 sm:py-20 border-b border-[#E2E8F0] overflow-hidden">
         <div className="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-5">
-          <div className="inline-flex items-center space-x-2 px-3.5 py-1 rounded-md bg-[#F3EADA] border border-[#DFB25A]/50 text-xs font-bold text-[#793A27] tracking-wider uppercase">
+          <div className="inline-flex items-center space-x-2 px-3.5 py-1 rounded-md bg-[#F1F5F9] border border-[#DFB25A]/50 text-xs font-bold text-[#793A27] tracking-wider uppercase">
             <span>महाअभियान • प्रकल्प 6</span>
           </div>
 
@@ -87,7 +87,7 @@ export const NashaMuktiAbhiyanView: React.FC<NashaMuktiAbhiyanViewProps> = ({ on
             </button>
             <Link
               to="/mahabhiyan"
-              className="px-6 py-3 bg-[#FAF7F2] hover:bg-[#F3EADA] text-[#5B2A1B] font-semibold text-sm rounded-md transition-all border border-[#E7D7C4]"
+              className="px-6 py-3 bg-[#F8FAFC] hover:bg-[#F1F5F9] text-[#5B2A1B] font-semibold text-sm rounded-md transition-all border border-[#E2E8F0]"
             >
               ← सभी 6 महाअभियान देखें
             </Link>
@@ -98,22 +98,22 @@ export const NashaMuktiAbhiyanView: React.FC<NashaMuktiAbhiyanViewProps> = ({ on
       {/* 2. STATS & KEY PILLARS */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-          <div className="p-5 bg-[#FFFDF9] rounded-xl border border-[#E7D7C4] text-center shadow-xs">
+          <div className="p-5 bg-white rounded-xl border border-[#E2E8F0] text-center shadow-xs">
             <span className="text-2xl sm:text-3xl font-serif font-bold text-[#5B2A1B]">ग्राम पंचायत स्तर</span>
             <p className="text-xs font-semibold text-[#793A27] mt-1">प्रत्यक्ष संपर्क शिविर</p>
             <p className="text-[11px] text-[#793A27]/80 mt-0.5">गाँव-गाँव में चौपाल व गोष्ठी</p>
           </div>
-          <div className="p-5 bg-[#FFFDF9] rounded-xl border border-[#E7D7C4] text-center shadow-xs">
+          <div className="p-5 bg-white rounded-xl border border-[#E2E8F0] text-center shadow-xs">
             <span className="text-2xl sm:text-3xl font-serif font-bold text-[#265B33]">योग व प्राणायाम</span>
             <p className="text-xs font-semibold text-[#793A27] mt-1">मानसिक शक्ति संवर्धन</p>
             <p className="text-[11px] text-[#793A27]/80 mt-0.5">इच्छाशक्ति को सुदृढ़ बनाना</p>
           </div>
-          <div className="p-5 bg-[#FFFDF9] rounded-xl border border-[#E7D7C4] text-center shadow-xs">
+          <div className="p-5 bg-white rounded-xl border border-[#E2E8F0] text-center shadow-xs">
             <span className="text-2xl sm:text-3xl font-serif font-bold text-[#5B2A1B]">गोपनीय परामर्श</span>
             <p className="text-xs font-semibold text-[#793A27] mt-1">निःशुल्क काउंसलिंग</p>
             <p className="text-[11px] text-[#793A27]/80 mt-0.5">पीड़ित युवाओं को नई दिशा</p>
           </div>
-          <div className="p-5 bg-[#FFFDF9] rounded-xl border border-[#E7D7C4] text-center shadow-xs">
+          <div className="p-5 bg-white rounded-xl border border-[#E2E8F0] text-center shadow-xs">
             <span className="text-2xl sm:text-3xl font-serif font-bold text-[#265B33]">पारिवारिक शांति</span>
             <p className="text-xs font-semibold text-[#793A27] mt-1">गृह क्लेश निवारण</p>
             <p className="text-[11px] text-[#793A27]/80 mt-0.5">माताओं-बहनों के चेहरे पर मुस्कान</p>
@@ -123,12 +123,12 @@ export const NashaMuktiAbhiyanView: React.FC<NashaMuktiAbhiyanViewProps> = ({ on
 
       {/* 3. APPROACH & METHODOLOGY */}
       <section className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
-        <div className="bg-[#FAF7F2] p-6 sm:p-8 rounded-2xl border border-[#E7D7C4] shadow-xs space-y-4">
+        <div className="bg-[#F8FAFC] p-6 sm:p-8 rounded-2xl border border-[#E2E8F0] shadow-xs space-y-4">
           <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#5B2A1B]">
             अभियान की कार्यप्रणाली एवं त्रि-सूत्रीय रणनीति
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4 pt-2">
-            <div className="p-4 bg-[#FFFDF9] rounded-xl border border-[#E7D7C4] space-y-2">
+            <div className="p-4 bg-white rounded-xl border border-[#E2E8F0] space-y-2">
               <span className="w-7 h-7 rounded-full bg-[#5B2A1B] text-[#FAF7F2] flex items-center justify-center font-bold text-xs">
                 1
               </span>
@@ -137,7 +137,7 @@ export const NashaMuktiAbhiyanView: React.FC<NashaMuktiAbhiyanViewProps> = ({ on
                 गाँव की चौपालों, विद्यालयों एवं मंदिरों में नशा के घातक दुष्प्रभावों पर दृश्य-श्रव्य प्रदर्शन एवं सामूहिक नशामुक्ति संकल्प।
               </p>
             </div>
-            <div className="p-4 bg-[#FFFDF9] rounded-xl border border-[#E7D7C4] space-y-2">
+            <div className="p-4 bg-white rounded-xl border border-[#E2E8F0] space-y-2">
               <span className="w-7 h-7 rounded-full bg-[#5B2A1B] text-[#FAF7F2] flex items-center justify-center font-bold text-xs">
                 2
               </span>
@@ -146,7 +146,7 @@ export const NashaMuktiAbhiyanView: React.FC<NashaMuktiAbhiyanViewProps> = ({ on
                 देसी औषधियों (अजवाइन, सौंफ, तुलसी, अदरक आदि) और भस्त्रिका/कपालभाति प्राणायाम के माध्यम से व्यसन की तीव्र तलब को शांत करना।
               </p>
             </div>
-            <div className="p-4 bg-[#FFFDF9] rounded-xl border border-[#E7D7C4] space-y-2">
+            <div className="p-4 bg-white rounded-xl border border-[#E2E8F0] space-y-2">
               <span className="w-7 h-7 rounded-full bg-[#5B2A1B] text-[#FAF7F2] flex items-center justify-center font-bold text-xs">
                 3
               </span>
@@ -179,13 +179,13 @@ export const NashaMuktiAbhiyanView: React.FC<NashaMuktiAbhiyanViewProps> = ({ on
               key={tier.id}
               className={`rounded-2xl p-6 flex flex-col justify-between border transition-all ${
                 tier.popular
-                  ? 'bg-[#FFFDF9] border-[#5B2A1B] shadow-md ring-2 ring-[#DFB25A]/40'
-                  : 'bg-[#FFFDF9] border-[#E7D7C4] shadow-xs hover:shadow-md'
+                  ? 'bg-white border-[#5B2A1B] shadow-md ring-2 ring-[#DFB25A]/40'
+                  : 'bg-white border-[#E2E8F0] shadow-xs hover:shadow-md'
               }`}
             >
               <div className="space-y-3">
                 {tier.popular && (
-                  <span className="inline-block px-2.5 py-0.5 rounded bg-[#F3EADA] border border-[#DFB25A]/50 text-[#793A27] text-[11px] font-bold uppercase tracking-wide">
+                  <span className="inline-block px-2.5 py-0.5 rounded bg-[#F1F5F9] border border-[#DFB25A]/50 text-[#793A27] text-[11px] font-bold uppercase tracking-wide">
                     सर्वाधिक समर्थित शिविर
                   </span>
                 )}
@@ -214,31 +214,31 @@ export const NashaMuktiAbhiyanView: React.FC<NashaMuktiAbhiyanViewProps> = ({ on
 
       {/* 5. DIRECT BANK TRANSFER & CONTACT */}
       <section className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="bg-[#FAF7F2] rounded-2xl p-6 sm:p-8 border border-[#E7D7C4] space-y-4">
+        <div className="bg-[#F8FAFC] rounded-2xl p-6 sm:p-8 border border-[#E2E8F0] space-y-4">
           <div className="flex items-center space-x-2 text-[#5B2A1B] font-serif font-bold text-lg">
             <ShieldCheck className="w-5 h-5 text-[#265B33]" />
             <span>अधिकृत संस्था बैंक खाता विवरण (Official Trust Account)</span>
           </div>
           <div className="flex flex-col md:flex-row gap-4 items-center">
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs flex-1 w-full">
-              <div className="p-3 bg-[#FFFDF9] rounded-lg border border-[#E7D7C4]">
+              <div className="p-3 bg-white rounded-lg border border-[#E2E8F0]">
                 <span className="text-[#793A27]/80 block">खाता धारक (Account Name):</span>
                 <strong className="text-[#5B2A1B] text-sm">{siteConfig.payment.accountHolder}</strong>
               </div>
-              <div className="p-3 bg-[#FFFDF9] rounded-lg border border-[#E7D7C4]">
+              <div className="p-3 bg-white rounded-lg border border-[#E2E8F0]">
                 <span className="text-[#793A27]/80 block">बैंक (Bank):</span>
                 <strong className="text-[#5B2A1B] text-sm">{siteConfig.payment.bank}</strong>
               </div>
-              <div className="p-3 bg-[#FFFDF9] rounded-lg border border-[#E7D7C4]">
+              <div className="p-3 bg-white rounded-lg border border-[#E2E8F0]">
                 <span className="text-[#793A27]/80 block">खाता संख्या (Account Number):</span>
                 <strong className="text-[#5B2A1B] text-sm font-mono">{siteConfig.payment.accountNumber}</strong>
               </div>
-              <div className="p-3 bg-[#FFFDF9] rounded-lg border border-[#E7D7C4]">
+              <div className="p-3 bg-white rounded-lg border border-[#E2E8F0]">
                 <span className="text-[#793A27]/80 block">IFSC कोड:</span>
                 <strong className="text-[#5B2A1B] text-sm font-mono">{siteConfig.payment.ifsc}</strong>
               </div>
             </div>
-            <div className="p-3 bg-[#FFFDF9] rounded-xl border border-[#E7D7C4] text-center flex-shrink-0 shadow-2xs space-y-2 max-w-[230px]">
+            <div className="p-3 bg-white rounded-xl border border-[#E2E8F0] text-center flex-shrink-0 shadow-2xs space-y-2 max-w-[230px]">
               <div className="flex flex-wrap justify-center gap-1">
                 {nashaTiers.map((t) => (
                   <button
@@ -248,7 +248,7 @@ export const NashaMuktiAbhiyanView: React.FC<NashaMuktiAbhiyanViewProps> = ({ on
                     className={`px-1.5 py-0.5 text-[10px] font-bold rounded cursor-pointer transition-colors ${
                       selectedQrAmount === t.amount
                         ? 'bg-[#5B2A1B] text-[#FAF7F2]'
-                        : 'bg-[#FAF7F2] text-[#5B2A1B] border border-[#E7D7C4] hover:bg-[#F3EADA]'
+                        : 'bg-[#F8FAFC] text-[#5B2A1B] border border-[#E2E8F0] hover:bg-[#F1F5F9]'
                     }`}
                   >
                     ₹{t.amount.toLocaleString('en-IN')}

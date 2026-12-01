@@ -47,7 +47,7 @@ export const GalleryView: React.FC<GalleryViewProps> = ({ onOpenLightbox }) => {
             className={`px-4 py-2 text-xs font-bold rounded-md transition-colors cursor-pointer ${
               selectedCat === c.id
                 ? 'bg-[#5B2A1B] text-[#FAF7F2] shadow-xs'
-                : 'bg-[#FFFDF9] text-[#3E2B23] border border-[#E7D7C4] hover:bg-[#F3EADA]'
+                : 'bg-white text-[#3E2B23] border border-[#E2E8F0] hover:bg-[#F1F5F9]'
             }`}
           >
             {c.label}
@@ -63,10 +63,10 @@ export const GalleryView: React.FC<GalleryViewProps> = ({ onOpenLightbox }) => {
           return (
             <div
               key={item.id}
-              className="bg-[#FFFDF9] rounded-xl border border-[#E7D7C4] overflow-hidden shadow-xs hover:shadow-md transition-all group flex flex-col justify-between"
+              className="bg-white rounded-xl border border-[#E2E8F0] overflow-hidden shadow-xs hover:shadow-md transition-all group flex flex-col justify-between"
             >
               <div
-                className="relative h-60 sm:h-64 overflow-hidden bg-[#F3EADA] cursor-pointer"
+                className="relative h-60 sm:h-64 overflow-hidden bg-[#F1F5F9] cursor-pointer"
                 onClick={() =>
                   onOpenLightbox(mainSrc, item.title, item.title, item.description)
                 }
@@ -76,7 +76,7 @@ export const GalleryView: React.FC<GalleryViewProps> = ({ onOpenLightbox }) => {
                   alt={item.title}
                   className={`w-full h-full ${
                     item.category === 'plan' || item.category === 'satellite'
-                      ? 'object-contain bg-[#FAF7F2] p-2'
+                      ? 'object-contain bg-[#F8FAFC] p-2'
                       : 'object-cover object-top'
                   } group-hover:scale-105 transition-transform duration-300`}
                   onError={(e) => {
@@ -84,15 +84,15 @@ export const GalleryView: React.FC<GalleryViewProps> = ({ onOpenLightbox }) => {
                   }}
                 />
                 <div className="absolute inset-0 bg-[#1C0B06]/45 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-                  <div className="p-2.5 bg-[#FFFDF9]/95 rounded-full text-[#5B2A1B] shadow-md transform scale-90 group-hover:scale-100 transition-transform">
+                  <div className="p-2.5 bg-white/95 rounded-full text-[#5B2A1B] shadow-md transform scale-90 group-hover:scale-100 transition-transform">
                     <ZoomIn className="w-5 h-5" />
                   </div>
                 </div>
               </div>
 
-              <div className="p-4 space-y-1.5 border-t border-[#E7D7C4]">
+              <div className="p-4 space-y-1.5 border-t border-[#E2E8F0]">
                 <div className="flex items-center justify-between">
-                  <span className="text-[10px] font-bold text-[#793A27] uppercase tracking-wider bg-[#F4EDE1] border border-[#DFB25A]/50 px-2 py-0.5 rounded">
+                  <span className="text-[10px] font-bold text-[#793A27] uppercase tracking-wider bg-[#F1F5F9] border border-[#DFB25A]/50 px-2 py-0.5 rounded">
                     {item.categoryHindi}
                   </span>
                   <span className="text-[10px] text-[#793A27]/60 font-sans">अधिकृत चित्रण</span>

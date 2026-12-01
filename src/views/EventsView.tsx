@@ -29,7 +29,7 @@ export const EventsView: React.FC<EventsViewProps> = ({ onNavigate, onOpenDonate
           आगामी प्रमुख कार्यक्रम (Upcoming Event)
         </h3>
 
-        <div className="bg-[#FFFDF9] rounded-2xl border border-[#E7D7C4] p-6 sm:p-8 shadow-xs grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+        <div className="bg-white rounded-2xl border border-[#E2E8F0] p-6 sm:p-8 shadow-xs grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
           <div className="lg:col-span-8 space-y-3">
             <div className="inline-flex items-center space-x-2 text-xs font-bold text-[#265B33] bg-[#EAF5EC] border border-[#265B33]/30 px-3 py-1 rounded">
               <Calendar className="w-3.5 h-3.5 mr-1" />
@@ -65,7 +65,7 @@ export const EventsView: React.FC<EventsViewProps> = ({ onNavigate, onOpenDonate
             </div>
           </div>
 
-          <div className="lg:col-span-4 bg-[#FAF7F2] p-5 rounded-xl border border-[#E7D7C4] text-center space-y-2 flex flex-col justify-center">
+          <div className="lg:col-span-4 bg-[#F8FAFC] p-5 rounded-xl border border-[#E2E8F0] text-center space-y-2 flex flex-col justify-center">
             <p className="font-serif font-bold text-base text-[#5B2A1B]">
               पावन सहभागिता आमंत्रण
             </p>
@@ -77,7 +77,7 @@ export const EventsView: React.FC<EventsViewProps> = ({ onNavigate, onOpenDonate
       </div>
 
       {/* Elegant Empty State for other events (Never invent events) */}
-      <div className="bg-[#FAF7F2] rounded-xl p-8 border border-[#E7D7C4] text-center space-y-2 max-w-2xl mx-auto">
+      <div className="bg-[#F8FAFC] rounded-xl p-8 border border-[#E2E8F0] text-center space-y-2 max-w-2xl mx-auto">
         <p className="font-serif font-bold text-base text-[#5B2A1B]">
           आगामी अन्य कार्यक्रमों की जानकारी शीघ्र उपलब्ध कराई जाएगी।
         </p>

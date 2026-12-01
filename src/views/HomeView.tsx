@@ -40,7 +40,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
 
       {/* 2. TRUST & IDENTITY STRIP */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-6 sm:-mt-10 relative z-20">
-        <div className="bg-[#FFFDF9] rounded-xl shadow-md border border-[#E7D7C4] p-5 sm:p-6 grid grid-cols-2 md:grid-cols-4 gap-4 divide-y sm:divide-y-0 sm:divide-x divide-[#E7D7C4]">
+        <div className="bg-white rounded-xl shadow-md border border-[#E2E8F0] p-5 sm:p-6 grid grid-cols-2 md:grid-cols-4 gap-4 divide-y sm:divide-y-0 sm:divide-x divide-[#E2E8F0]">
           <div className="p-2 sm:p-3 text-center sm:text-left">
             <div className="text-xs uppercase text-[#793A27] font-semibold tracking-wider">
               पावन धाम
@@ -123,7 +123,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
               </Link>
               <Link
                 to="/temple"
-                className="px-5 py-2.5 bg-[#FFFDF9] text-[#5B2A1B] border border-[#E7D7C4] hover:bg-[#F3EADA] text-sm font-semibold rounded-md transition-colors cursor-pointer"
+                className="px-5 py-2.5 bg-white text-[#5B2A1B] border border-[#E2E8F0] hover:bg-[#F1F5F9] text-sm font-semibold rounded-md transition-colors cursor-pointer"
               >
                 मंदिर निर्माण व दर्शन
               </Link>
@@ -131,7 +131,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
           </div>
 
           <div className="lg:col-span-5">
-            <div className="relative rounded-2xl overflow-hidden border-4 border-[#FFFDF9] shadow-xl bg-[#F3EADA]">
+            <div className="relative rounded-2xl overflow-hidden border-4 border-white shadow-xl bg-[#F1F5F9]">
               <img
                 src="/2.png"
                 alt="मंदिर संकुल मास्टर दृश्य"
@@ -158,7 +158,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
       </section>
 
       {/* 4. OUR THREE PILLARS (सेवा • संस्कार • सनातन) */}
-      <section className="bg-[#F3EADA]/65 border-y border-[#E7D7C4] py-14 sm:py-20">
+      <section className="bg-[#F1F5F9]/65 border-y border-[#E2E8F0] py-14 sm:py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
           <div className="text-center max-w-2xl mx-auto space-y-2">
             <span className="inline-block text-xs uppercase tracking-widest text-[#793A27] font-semibold mb-2 sm:mb-2.5">
@@ -174,8 +174,8 @@ export const HomeView: React.FC<HomeViewProps> = ({
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {/* Pillar 1: सेवा */}
-            <div className="bg-[#FFFDF9] rounded-xl p-7 border border-[#E7D7C4] shadow-xs space-y-4 hover:shadow-md transition-shadow">
-              <div className="w-12 h-12 rounded-lg bg-[#F4EDE1] border border-[#DFB25A]/50 text-[#793A27] flex items-center justify-center font-serif text-2xl font-bold">
+            <div className="bg-white rounded-xl p-7 border border-[#E2E8F0] shadow-xs space-y-4 hover:shadow-md transition-shadow">
+              <div className="w-12 h-12 rounded-lg bg-[#F1F5F9] border border-[#DFB25A]/50 text-[#793A27] flex items-center justify-center font-serif text-2xl font-bold">
                 1
               </div>
               <h3 className="font-serif text-2xl font-bold text-[#5B2A1B]">सेवा (Service)</h3>
@@ -195,8 +195,8 @@ export const HomeView: React.FC<HomeViewProps> = ({
             </div>
 
             {/* Pillar 2: संस्कार */}
-            <div className="bg-[#FFFDF9] rounded-xl p-7 border border-[#E7D7C4] shadow-xs space-y-4 hover:shadow-md transition-shadow">
-              <div className="w-12 h-12 rounded-lg bg-[#F3EADA] border border-[#E7D7C4] text-[#5B2A1B] flex items-center justify-center font-serif text-2xl font-bold">
+            <div className="bg-white rounded-xl p-7 border border-[#E2E8F0] shadow-xs space-y-4 hover:shadow-md transition-shadow">
+              <div className="w-12 h-12 rounded-lg bg-[#F1F5F9] border border-[#E2E8F0] text-[#5B2A1B] flex items-center justify-center font-serif text-2xl font-bold">
                 2
               </div>
               <h3 className="font-serif text-2xl font-bold text-[#5B2A1B]">संस्कार (Values)</h3>
@@ -216,7 +216,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
             </div>
 
             {/* Pillar 3: सनातन */}
-            <div className="bg-[#FFFDF9] rounded-xl p-7 border border-[#E7D7C4] shadow-xs space-y-4 hover:shadow-md transition-shadow">
+            <div className="bg-white rounded-xl p-7 border border-[#E2E8F0] shadow-xs space-y-4 hover:shadow-md transition-shadow">
               <div className="w-12 h-12 rounded-lg bg-[#EAF5EC] border border-[#265B33]/30 text-[#265B33] flex items-center justify-center font-serif text-2xl font-bold">
                 3
               </div>
@@ -241,7 +241,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
 
       {/* 5. FEATURED CAMPAIGN: वृक्षारोपण महाअभियान (11,000 TREES) */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="bg-[#FFFDF9] text-[#5B2A1B] rounded-2xl overflow-hidden shadow-md border border-[#E7D7C4] grid grid-cols-1 lg:grid-cols-12">
+        <div className="bg-white text-[#5B2A1B] rounded-2xl overflow-hidden shadow-md border border-[#E2E8F0] grid grid-cols-1 lg:grid-cols-12">
           {/* Left Text Column */}
           <div className="lg:col-span-7 p-6 sm:p-10 lg:p-12 space-y-6 flex flex-col justify-between">
             <div className="space-y-4">
@@ -250,7 +250,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                   <TreeDeciduous className="w-4 h-4 mr-1" />
                   <span>अभियान प्रारंभ - भव्य प्रगति पर</span>
                 </div>
-                <div className="inline-flex items-center px-2.5 py-1 rounded bg-[#F4EDE1] border border-[#DFB25A]/50 text-xs font-semibold text-[#793A27]">
+                <div className="inline-flex items-center px-2.5 py-1 rounded bg-[#F1F5F9] border border-[#DFB25A]/50 text-xs font-semibold text-[#793A27]">
                   <span>₹2.36 लाख+ जनसहयोग प्राप्त</span>
                 </div>
               </div>
@@ -263,7 +263,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 11,000 वृक्षों का पावन संकल्प • प्रथम चरण: 1,100 वृक्ष (सफलतापूर्वक संचालित)
               </p>
 
-              <div className="p-3.5 bg-[#FAF7F2] rounded-lg border border-[#E7D7C4] text-xs text-[#3E2B23] space-y-1">
+              <div className="p-3.5 bg-[#F8FAFC] rounded-lg border border-[#E2E8F0] text-xs text-[#3E2B23] space-y-1">
                 <p>
                   <strong>अभियान स्थिति:</strong> <span className="text-[#265B33] font-bold">अभियान का शुभारंभ हो चुका है और यह अभूतपूर्व जनसहभागिता के साथ अत्यंत सफलतापूर्वक चल रहा है।</span>
                 </p>
@@ -292,7 +292,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                     <button
                       key={t.count}
                       onClick={() => onOpenDonate('vriksharopan-seva', t.amount)}
-                      className="p-2 bg-[#FAF7F2] hover:bg-[#F3EADA] rounded text-center transition-colors cursor-pointer border border-[#E7D7C4] hover:border-[#793A27]"
+                      className="p-2 bg-[#F8FAFC] hover:bg-[#F1F5F9] rounded text-center transition-colors cursor-pointer border border-[#E2E8F0] hover:border-[#793A27]"
                     >
                       <div className="text-xs font-medium text-[#5B2A1B]">{t.label}</div>
                       <div className="text-sm font-bold text-[#265B33]">₹{t.amount}</div>
@@ -315,7 +315,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 href={siteConfig.treeCampaign.externalUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="px-5 py-3 bg-[#FFFDF9] hover:bg-[#F3EADA] text-[#5B2A1B] font-semibold text-sm rounded-md transition-colors border border-[#E7D7C4] inline-flex items-center space-x-1.5"
+                className="px-5 py-3 bg-white hover:bg-[#F1F5F9] text-[#5B2A1B] font-semibold text-sm rounded-md transition-colors border border-[#E2E8F0] inline-flex items-center space-x-1.5"
               >
                 <span>अभियान वेबसाइट</span>
                 <ExternalLink className="w-4 h-4 text-[#793A27]" />
@@ -324,8 +324,8 @@ export const HomeView: React.FC<HomeViewProps> = ({
           </div>
 
           {/* Right Visual Column (Satellite Map with Yellow Outline) */}
-          <div className="lg:col-span-5 bg-[#FAF7F2] border-t lg:border-t-0 lg:border-l border-[#E7D7C4] p-4 sm:p-6 flex flex-col justify-center">
-            <div className="relative rounded-xl overflow-hidden border border-[#E7D7C4] shadow-md group">
+          <div className="lg:col-span-5 bg-[#F8FAFC] border-t lg:border-t-0 lg:border-l border-[#E2E8F0] p-4 sm:p-6 flex flex-col justify-center">
+            <div className="relative rounded-xl overflow-hidden border border-[#E2E8F0] shadow-md group">
               <img
                 src="/Satelight Image of Satya Sanatan Dham.png"
                 alt="वृक्षारोपण एवं मंदिर निर्माण क्षेत्र - उपग्रह मानचित्र"
@@ -356,7 +356,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
 
       {/* 5.5. SATYA SANATAN DHAM 6 MAHABHIYANS SHOWCASE */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
-        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-[#E7D7C4] pb-4">
+        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-[#E2E8F0] pb-4">
           <div>
             <span className="inline-block text-xs uppercase tracking-widest text-[#793A27] font-semibold mb-2">
               युगांतकारी प्रकल्प
@@ -380,7 +380,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {/* 1. वृक्षारोपण */}
-          <div className="bg-[#FFFDF9] rounded-2xl p-6 border border-[#E7D7C4] shadow-xs hover:shadow-md transition-all flex flex-col justify-between space-y-4">
+          <div className="bg-white rounded-2xl p-6 border border-[#E2E8F0] shadow-xs hover:shadow-md transition-all flex flex-col justify-between space-y-4">
             <div className="space-y-2.5">
               <span className="inline-block px-2.5 py-0.5 rounded bg-[#EAF5EC] border border-[#265B33]/30 text-[#265B33] text-[11px] font-bold">
                 अभियान 1 • पर्यावरण
@@ -392,7 +392,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 11,000 वृक्षों का पावन महासंकल्प। प्रति वृक्ष ₹1,001 में 5 वर्षों का संपूर्ण पोषण एवं संरक्षण।
               </p>
             </div>
-            <div className="pt-2 flex items-center justify-between border-t border-[#E7D7C4]">
+            <div className="pt-2 flex items-center justify-between border-t border-[#E2E8F0]">
               <Link to="/tree-plantation" className="text-xs font-bold text-[#793A27] hover:underline inline-flex items-center">
                 <span>विस्तृत पृष्ठ</span>
                 <ArrowRight className="w-3.5 h-3.5 ml-1" />
@@ -407,9 +407,9 @@ export const HomeView: React.FC<HomeViewProps> = ({
           </div>
 
           {/* 2. गौ सेवा */}
-          <div className="bg-[#FFFDF9] rounded-2xl p-6 border border-[#E7D7C4] shadow-xs hover:shadow-md transition-all flex flex-col justify-between space-y-4">
+          <div className="bg-white rounded-2xl p-6 border border-[#E2E8F0] shadow-xs hover:shadow-md transition-all flex flex-col justify-between space-y-4">
             <div className="space-y-2.5">
-              <span className="inline-block px-2.5 py-0.5 rounded bg-[#F4EDE1] border border-[#DFB25A]/50 text-[#793A27] text-[11px] font-bold">
+              <span className="inline-block px-2.5 py-0.5 rounded bg-[#F1F5F9] border border-[#DFB25A]/50 text-[#793A27] text-[11px] font-bold">
                 अभियान 2 • गोवंश
               </span>
               <h3 className="font-serif text-xl font-bold text-[#5B2A1B]">
@@ -419,7 +419,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 निराश्रित एवं वृद्ध देशी गायों के लिए सुरभि गौशाला, नित्य हरा चारा एवं 24 घंटे चिकित्सा सेवा।
               </p>
             </div>
-            <div className="pt-2 flex items-center justify-between border-t border-[#E7D7C4]">
+            <div className="pt-2 flex items-center justify-between border-t border-[#E2E8F0]">
               <Link to="/mahabhiyan/gau-seva" className="text-xs font-bold text-[#793A27] hover:underline inline-flex items-center">
                 <span>विस्तृत पृष्ठ</span>
                 <ArrowRight className="w-3.5 h-3.5 ml-1" />
@@ -434,9 +434,9 @@ export const HomeView: React.FC<HomeViewProps> = ({
           </div>
 
           {/* 3. मंदिर निर्माण */}
-          <div className="bg-[#FFFDF9] rounded-2xl p-6 border border-[#E7D7C4] shadow-xs hover:shadow-md transition-all flex flex-col justify-between space-y-4">
+          <div className="bg-white rounded-2xl p-6 border border-[#E2E8F0] shadow-xs hover:shadow-md transition-all flex flex-col justify-between space-y-4">
             <div className="space-y-2.5">
-              <span className="inline-block px-2.5 py-0.5 rounded bg-[#F4EDE1] border border-[#DFB25A]/50 text-[#793A27] text-[11px] font-bold">
+              <span className="inline-block px-2.5 py-0.5 rounded bg-[#F1F5F9] border border-[#DFB25A]/50 text-[#793A27] text-[11px] font-bold">
                 अभियान 3 • धर्म धाम
               </span>
               <h3 className="font-serif text-xl font-bold text-[#5B2A1B]">
@@ -446,7 +446,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 25,000 वर्ग फीट बंसी पहाड़पुर सैंडस्टोन नागर शैली श्री श्री राधा कृष्ण बिहारी जी मंदिर संकुल निर्माण।
               </p>
             </div>
-            <div className="pt-2 flex items-center justify-between border-t border-[#E7D7C4]">
+            <div className="pt-2 flex items-center justify-between border-t border-[#E2E8F0]">
               <Link to="/mahabhiyan/mandir-nirman" className="text-xs font-bold text-[#793A27] hover:underline inline-flex items-center">
                 <span>विस्तृत पृष्ठ</span>
                 <ArrowRight className="w-3.5 h-3.5 ml-1" />
@@ -461,9 +461,9 @@ export const HomeView: React.FC<HomeViewProps> = ({
           </div>
 
           {/* 4. अन्नदान */}
-          <div className="bg-[#FFFDF9] rounded-2xl p-6 border border-[#E7D7C4] shadow-xs hover:shadow-md transition-all flex flex-col justify-between space-y-4">
+          <div className="bg-white rounded-2xl p-6 border border-[#E2E8F0] shadow-xs hover:shadow-md transition-all flex flex-col justify-between space-y-4">
             <div className="space-y-2.5">
-              <span className="inline-block px-2.5 py-0.5 rounded bg-[#F3EADA] border border-[#E7D7C4] text-[#5B2A1B] text-[11px] font-bold">
+              <span className="inline-block px-2.5 py-0.5 rounded bg-[#F1F5F9] border border-[#E2E8F0] text-[#5B2A1B] text-[11px] font-bold">
                 अभियान 4 • प्रसादम
               </span>
               <h3 className="font-serif text-xl font-bold text-[#5B2A1B]">
@@ -473,7 +473,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 "अन्नं परब्रह्म" - तीर्थयात्रियों, साधु-संतों एवं निर्धनों हेतु नित्य अक्षय पात्र महाप्रसादम भंडारा।
               </p>
             </div>
-            <div className="pt-2 flex items-center justify-between border-t border-[#E7D7C4]">
+            <div className="pt-2 flex items-center justify-between border-t border-[#E2E8F0]">
               <Link to="/mahabhiyan/annadaan" className="text-xs font-bold text-[#793A27] hover:underline inline-flex items-center">
                 <span>विस्तृत पृष्ठ</span>
                 <ArrowRight className="w-3.5 h-3.5 ml-1" />
@@ -488,7 +488,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
           </div>
 
           {/* 5. गुरुकुल */}
-          <div className="bg-[#FFFDF9] rounded-2xl p-6 border border-[#E7D7C4] shadow-xs hover:shadow-md transition-all flex flex-col justify-between space-y-4">
+          <div className="bg-white rounded-2xl p-6 border border-[#E2E8F0] shadow-xs hover:shadow-md transition-all flex flex-col justify-between space-y-4">
             <div className="space-y-2.5">
               <span className="inline-block px-2.5 py-0.5 rounded bg-[#EAF5EC] border border-[#265B33]/30 text-[#265B33] text-[11px] font-bold">
                 अभियान 5 • शिक्षा
@@ -500,7 +500,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 ग्रामीण बच्चों को निःशुल्क वेद, संस्कृत, आधुनिक गणित, विज्ञान एवं कंप्यूटर की आवासीय शिक्षा।
               </p>
             </div>
-            <div className="pt-2 flex items-center justify-between border-t border-[#E7D7C4]">
+            <div className="pt-2 flex items-center justify-between border-t border-[#E2E8F0]">
               <Link to="/mahabhiyan/gurukul" className="text-xs font-bold text-[#793A27] hover:underline inline-flex items-center">
                 <span>विस्तृत पृष्ठ</span>
                 <ArrowRight className="w-3.5 h-3.5 ml-1" />
@@ -515,9 +515,9 @@ export const HomeView: React.FC<HomeViewProps> = ({
           </div>
 
           {/* 6. नशा मुक्ति */}
-          <div className="bg-[#FFFDF9] rounded-2xl p-6 border border-[#E7D7C4] shadow-xs hover:shadow-md transition-all flex flex-col justify-between space-y-4">
+          <div className="bg-white rounded-2xl p-6 border border-[#E2E8F0] shadow-xs hover:shadow-md transition-all flex flex-col justify-between space-y-4">
             <div className="space-y-2.5">
-              <span className="inline-block px-2.5 py-0.5 rounded bg-[#F3EADA] border border-[#E7D7C4] text-[#5B2A1B] text-[11px] font-bold">
+              <span className="inline-block px-2.5 py-0.5 rounded bg-[#F1F5F9] border border-[#E2E8F0] text-[#5B2A1B] text-[11px] font-bold">
                 अभियान 6 • समाज सुधार
               </span>
               <h3 className="font-serif text-xl font-bold text-[#5B2A1B]">
@@ -527,7 +527,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 गाँव-गाँव में चौपाल, नशामुक्त संकल्प शिविर, आयुर्वेदिक उपचार एवं युवाओं का खेलकूद से जुड़ाव।
               </p>
             </div>
-            <div className="pt-2 flex items-center justify-between border-t border-[#E7D7C4]">
+            <div className="pt-2 flex items-center justify-between border-t border-[#E2E8F0]">
               <Link to="/mahabhiyan/nasha-mukti" className="text-xs font-bold text-[#793A27] hover:underline inline-flex items-center">
                 <span>विस्तृत पृष्ठ</span>
                 <ArrowRight className="w-3.5 h-3.5 ml-1" />
@@ -545,7 +545,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
 
       {/* 6. FEATURED SEVA GRID (VERIFIED SEVA PRICING) */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
-        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-[#E7D7C4] pb-4">
+        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 border-b border-[#E2E8F0] pb-4">
           <div>
             <span className="inline-block text-xs uppercase tracking-widest text-[#793A27] font-semibold mb-2">
               पावन सेवाएँ
@@ -572,11 +572,11 @@ export const HomeView: React.FC<HomeViewProps> = ({
           {featuredSevas.map((seva) => (
             <div
               key={seva.id}
-              className="bg-[#FFFDF9] rounded-xl border border-[#E7D7C4] shadow-xs hover:shadow-md transition-all flex flex-col justify-between overflow-hidden group"
+              className="bg-white rounded-xl border border-[#E2E8F0] shadow-xs hover:shadow-md transition-all flex flex-col justify-between overflow-hidden group"
             >
               <div className="p-5 space-y-3">
                 <div className="flex items-center justify-between">
-                  <span className="text-[11px] font-semibold text-[#793A27] bg-[#F4EDE1] border border-[#DFB25A]/50 px-2 py-0.5 rounded">
+                  <span className="text-[11px] font-semibold text-[#793A27] bg-[#F1F5F9] border border-[#DFB25A]/50 px-2 py-0.5 rounded">
                     {seva.categoryHindi}
                   </span>
                   {seva.amountDisplay && (
@@ -594,15 +594,15 @@ export const HomeView: React.FC<HomeViewProps> = ({
                   {seva.description}
                 </p>
 
-                <div className="text-[11px] text-[#793A27]/80 pt-1 border-t border-[#E7D7C4]">
+                <div className="text-[11px] text-[#793A27]/80 pt-1 border-t border-[#E2E8F0]">
                   <strong>उद्देश्य:</strong> {seva.purpose}
                 </div>
               </div>
 
-              <div className="p-4 bg-[#FAF7F2] border-t border-[#E7D7C4] flex items-center space-x-2">
+              <div className="p-4 bg-[#F8FAFC] border-t border-[#E2E8F0] flex items-center space-x-2">
                 <Link
                   to={`/seva/${seva.id}`}
-                  className="flex-1 py-2 bg-[#FFFDF9] hover:bg-[#F3EADA] text-[#5B2A1B] text-xs font-semibold rounded border border-[#E7D7C4] transition-colors cursor-pointer inline-flex items-center justify-center space-x-1"
+                  className="flex-1 py-2 bg-white hover:bg-[#F1F5F9] text-[#5B2A1B] text-xs font-semibold rounded border border-[#E2E8F0] transition-colors cursor-pointer inline-flex items-center justify-center space-x-1"
                 >
                   <span>विस्तृत पृष्ठ</span>
                 </Link>
@@ -619,7 +619,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
       </section>
 
       {/* 7. TEMPLE ARCHITECTURE & MASTERPLAN HIGHLIGHT */}
-      <section className="bg-[#F3EADA]/45 border-y border-[#E7D7C4] py-14 sm:py-20">
+      <section className="bg-[#F1F5F9]/45 border-y border-[#E2E8F0] py-14 sm:py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
           <div className="text-center max-w-2xl mx-auto space-y-2">
             <span className="inline-block text-xs uppercase tracking-widest text-[#793A27] font-semibold mb-2 sm:mb-3">
@@ -636,7 +636,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
             {/* Visual 1: Temple Front Architecture */}
             <div className="space-y-3">
-              <div className="rounded-xl overflow-hidden border border-[#E7D7C4] shadow-md bg-[#F3EADA] group">
+              <div className="rounded-xl overflow-hidden border border-[#E2E8F0] shadow-md bg-[#F1F5F9] group">
                 <img
                   src="/images/temple/temple-main-hero.jpg"
                   alt="श्री श्री राधा कृष्ण बिहारी जी मंदिर अग्र दृश्य"
@@ -664,11 +664,11 @@ export const HomeView: React.FC<HomeViewProps> = ({
 
             {/* Visual 2: CAD Masterplan */}
             <div className="space-y-3">
-              <div className="rounded-xl overflow-hidden border border-[#E7D7C4] shadow-md bg-[#F3EADA] group">
+              <div className="rounded-xl overflow-hidden border border-[#E2E8F0] shadow-md bg-[#F1F5F9] group">
                 <img
                   src="/Temple Masterplan.png"
                   alt="आधिकारिक मूल वास्तु मास्टरप्लान"
-                  className="w-full h-72 sm:h-80 object-contain bg-[#FFFDF9] cursor-pointer group-hover:scale-102 transition-transform duration-300"
+                  className="w-full h-72 sm:h-80 object-contain bg-white cursor-pointer group-hover:scale-102 transition-transform duration-300"
                   onClick={() =>
                     onOpenLightbox(
                       '/Temple Masterplan.png',
@@ -694,7 +694,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
           {/* 4 Additional Original Views Grid */}
           <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-2">
             <div
-              className="group cursor-pointer rounded-lg overflow-hidden border border-[#E7D7C4] shadow-xs bg-[#FAF7F2]"
+              className="group cursor-pointer rounded-lg overflow-hidden border border-[#E2E8F0] shadow-xs bg-[#F8FAFC]"
               onClick={() =>
                 onOpenLightbox(
                   '/images/temple/temple-main-2.png',
@@ -707,17 +707,17 @@ export const HomeView: React.FC<HomeViewProps> = ({
               <img
                 src="/images/temple/temple-main-2.png"
                 alt="विहंगम दृश्य (View 2)"
-                className="w-full h-28 sm:h-36 object-contain bg-[#FAF7F2] p-1 group-hover:scale-105 transition-transform duration-300"
+                className="w-full h-28 sm:h-36 object-contain bg-[#F8FAFC] p-1 group-hover:scale-105 transition-transform duration-300"
                 onError={(e) => {
                   (e.target as HTMLImageElement).src = '/2.png';
                 }}
               />
-              <div className="p-2 bg-[#FFFDF9] text-[11px] font-semibold text-[#5B2A1B] text-center border-t border-[#E7D7C4]">
+              <div className="p-2 bg-white text-[11px] font-semibold text-[#5B2A1B] text-center border-t border-[#E2E8F0]">
                 विहंगम वास्तु कोण (View 2)
               </div>
             </div>
             <div
-              className="group cursor-pointer rounded-lg overflow-hidden border border-[#E7D7C4] shadow-xs bg-[#FAF7F2]"
+              className="group cursor-pointer rounded-lg overflow-hidden border border-[#E2E8F0] shadow-xs bg-[#F8FAFC]"
               onClick={() =>
                 onOpenLightbox(
                   '/images/temple/temple-main-3.png',
@@ -730,17 +730,17 @@ export const HomeView: React.FC<HomeViewProps> = ({
               <img
                 src="/images/temple/temple-main-3.png"
                 alt="पुष्प वाटिका (View 3)"
-                className="w-full h-28 sm:h-36 object-contain bg-[#FAF7F2] p-1 group-hover:scale-105 transition-transform duration-300"
+                className="w-full h-28 sm:h-36 object-contain bg-[#F8FAFC] p-1 group-hover:scale-105 transition-transform duration-300"
                 onError={(e) => {
                   (e.target as HTMLImageElement).src = '/3.png';
                 }}
               />
-              <div className="p-2 bg-[#FFFDF9] text-[11px] font-semibold text-[#5B2A1B] text-center border-t border-[#E7D7C4]">
+              <div className="p-2 bg-white text-[11px] font-semibold text-[#5B2A1B] text-center border-t border-[#E2E8F0]">
                 परिक्रमा व वाटिका (View 3)
               </div>
             </div>
             <div
-              className="group cursor-pointer rounded-lg overflow-hidden border border-[#E7D7C4] shadow-xs bg-[#FAF7F2]"
+              className="group cursor-pointer rounded-lg overflow-hidden border border-[#E2E8F0] shadow-xs bg-[#F8FAFC]"
               onClick={() =>
                 onOpenLightbox(
                   '/images/temple/temple-main-4.png',
@@ -753,17 +753,17 @@ export const HomeView: React.FC<HomeViewProps> = ({
               <img
                 src="/images/temple/temple-main-4.png"
                 alt="नक्काशीदार जाली (View 4)"
-                className="w-full h-28 sm:h-36 object-contain bg-[#FAF7F2] p-1 group-hover:scale-105 transition-transform duration-300"
+                className="w-full h-28 sm:h-36 object-contain bg-[#F8FAFC] p-1 group-hover:scale-105 transition-transform duration-300"
                 onError={(e) => {
                   (e.target as HTMLImageElement).src = '/4.png';
                 }}
               />
-              <div className="p-2 bg-[#FFFDF9] text-[11px] font-semibold text-[#5B2A1B] text-center border-t border-[#E7D7C4]">
+              <div className="p-2 bg-white text-[11px] font-semibold text-[#5B2A1B] text-center border-t border-[#E2E8F0]">
                 पत्थर नक्काशी व जाली (View 4)
               </div>
             </div>
             <div
-              className="group cursor-pointer rounded-lg overflow-hidden border border-[#E7D7C4] shadow-xs bg-[#FAF7F2]"
+              className="group cursor-pointer rounded-lg overflow-hidden border border-[#E2E8F0] shadow-xs bg-[#F8FAFC]"
               onClick={() =>
                 onOpenLightbox(
                   '/images/temple/temple-main-5.png',
@@ -776,12 +776,12 @@ export const HomeView: React.FC<HomeViewProps> = ({
               <img
                 src="/images/temple/temple-main-5.png"
                 alt="जलकुंड प्रांगण (View 5)"
-                className="w-full h-28 sm:h-36 object-contain bg-[#FAF7F2] p-1 group-hover:scale-105 transition-transform duration-300"
+                className="w-full h-28 sm:h-36 object-contain bg-[#F8FAFC] p-1 group-hover:scale-105 transition-transform duration-300"
                 onError={(e) => {
                   (e.target as HTMLImageElement).src = '/5.png';
                 }}
               />
-              <div className="p-2 bg-[#FFFDF9] text-[11px] font-semibold text-[#5B2A1B] text-center border-t border-[#E7D7C4]">
+              <div className="p-2 bg-white text-[11px] font-semibold text-[#5B2A1B] text-center border-t border-[#E2E8F0]">
                 जलकुंड व प्रांगण (View 5)
               </div>
             </div>
@@ -803,7 +803,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {/* Gau Seva Card */}
-          <div className="bg-[#FFFDF9] rounded-2xl p-6 sm:p-8 border border-[#E7D7C4] shadow-xs flex flex-col justify-between space-y-6">
+          <div className="bg-white rounded-2xl p-6 sm:p-8 border border-[#E2E8F0] shadow-xs flex flex-col justify-between space-y-6">
             <div className="space-y-3">
               <span className="inline-block text-xs uppercase font-bold text-[#793A27] tracking-wider mb-2">
                 सुरभि संरक्षण
@@ -815,15 +815,15 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 सत्य सनातन धाम में गोमाता को साक्षात कामधेनु मानकर नित्य सेवा, हरा चारा, सुपाच्य पौष्टिक आहार और औषधीय चिकित्सा की सुव्यवस्था की गई है।
               </p>
               <div className="space-y-2 pt-2 text-xs font-sans">
-                <div className="flex items-center justify-between p-2.5 bg-[#FAF7F2] rounded border border-[#E7D7C4]">
+                <div className="flex items-center justify-between p-2.5 bg-[#F8FAFC] rounded border border-[#E2E8F0]">
                   <span>गोमाता का हरा चारा (1 दिन):</span>
                   <span className="font-bold text-[#5B2A1B]">₹3,100</span>
                 </div>
-                <div className="flex items-center justify-between p-2.5 bg-[#FAF7F2] rounded border border-[#E7D7C4]">
+                <div className="flex items-center justify-between p-2.5 bg-[#F8FAFC] rounded border border-[#E2E8F0]">
                   <span>गोमाता का एक दिन का संपूर्ण भोजन:</span>
                   <span className="font-bold text-[#5B2A1B]">₹5,100</span>
                 </div>
-                <div className="flex items-center justify-between p-2.5 bg-[#FAF7F2] rounded border border-[#E7D7C4]">
+                <div className="flex items-center justify-between p-2.5 bg-[#F8FAFC] rounded border border-[#E2E8F0]">
                   <span>गोमाता का औषधि उपचार (1 माह):</span>
                   <span className="font-bold text-[#5B2A1B]">₹11,000</span>
                 </div>
@@ -846,7 +846,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
           </div>
 
           {/* Gurukul Card */}
-          <div className="bg-[#FAF7F2] rounded-2xl p-6 sm:p-8 border border-[#E7D7C4] shadow-xs flex flex-col justify-between space-y-6">
+          <div className="bg-[#F8FAFC] rounded-2xl p-6 sm:p-8 border border-[#E2E8F0] shadow-xs flex flex-col justify-between space-y-6">
             <div className="space-y-3">
               <span className="inline-block text-xs uppercase font-bold text-[#265B33] tracking-wider mb-2">
                 संस्कार संवर्धन
@@ -892,7 +892,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
 
       {/* 9. SITE & SATELLITE STORY */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="bg-[#FFFDF9] rounded-2xl border border-[#E7D7C4] p-6 sm:p-10 shadow-xs space-y-6">
+        <div className="bg-white rounded-2xl border border-[#E2E8F0] p-6 sm:p-10 shadow-xs space-y-6">
           <div className="max-w-3xl space-y-2">
             <span className="inline-block text-xs uppercase tracking-widest text-[#793A27] font-semibold mb-2">
               साइट एवं क्षेत्र
@@ -907,7 +907,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div
-              className="relative rounded-xl overflow-hidden border border-[#E7D7C4] group cursor-pointer"
+              className="relative rounded-xl overflow-hidden border border-[#E2E8F0] group cursor-pointer"
               onClick={() =>
                 onOpenLightbox(
                   '/Satelight Image of Satya Sanatan Dham.png',
@@ -933,7 +933,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
             </div>
 
             <div
-              className="relative rounded-xl overflow-hidden border border-[#E7D7C4] group cursor-pointer"
+              className="relative rounded-xl overflow-hidden border border-[#E2E8F0] group cursor-pointer"
               onClick={() =>
                 onOpenLightbox(
                   '/Temple Masterplan.png',
@@ -962,7 +962,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
 
       {/* 10. GALLERY PREVIEW */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
-        <div className="flex items-center justify-between border-b border-[#E7D7C4] pb-3">
+        <div className="flex items-center justify-between border-b border-[#E2E8F0] pb-3">
           <div>
             <span className="inline-block text-xs uppercase tracking-widest text-[#793A27] font-semibold mb-2">
               चित्र दीर्घा
@@ -994,7 +994,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                     item.description
                   )
                 }
-                className="group relative rounded-xl overflow-hidden border border-[#E7D7C4] shadow-xs cursor-pointer bg-[#F3EADA] h-48 sm:h-56"
+                className="group relative rounded-xl overflow-hidden border border-[#E2E8F0] shadow-xs cursor-pointer bg-[#F1F5F9] h-48 sm:h-56"
               >
                 <img
                   src={imgSrc}
@@ -1036,7 +1036,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
             return (
               <div
                 key={idx}
-                className="bg-[#FFFDF9] rounded-lg border border-[#E7D7C4] overflow-hidden shadow-xs transition-colors"
+                className="bg-white rounded-lg border border-[#E2E8F0] overflow-hidden shadow-xs transition-colors"
               >
                 <button
                   type="button"
@@ -1051,7 +1051,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                   />
                 </button>
                 {isOpen && (
-                  <div className="px-4 pb-4 sm:px-5 sm:pb-5 text-xs sm:text-sm text-[#3E2B23] leading-relaxed font-sans border-t border-[#E7D7C4] pt-3 bg-[#FAF7F2]/80">
+                  <div className="px-4 pb-4 sm:px-5 sm:pb-5 text-xs sm:text-sm text-[#3E2B23] leading-relaxed font-sans border-t border-[#E2E8F0] pt-3 bg-[#F8FAFC]/80">
                     {faq.a}
                   </div>
                 )}
@@ -1063,7 +1063,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
 
       {/* 12. LOCATION & CONTACT MAP SUMMARY */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="bg-[#FFFDF9] rounded-2xl p-6 sm:p-10 border border-[#E7D7C4] shadow-xs grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+        <div className="bg-white rounded-2xl p-6 sm:p-10 border border-[#E2E8F0] shadow-xs grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
           <div className="space-y-3">
             <span className="inline-block text-xs uppercase tracking-widest text-[#793A27] font-semibold mb-2">
               भौगोलिक स्थिति
@@ -1074,7 +1074,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
             <p className="text-xs sm:text-sm text-[#3E2B23] leading-relaxed font-sans">
               उत्तर प्रदेश के बुंदेलखंड अंचल अंतर्गत हमीरपुर जिले की मौदहा तहसील के ग्राम पासुन में यह पावन स्थल स्थित है। यहाँ दर्शनार्थी एवं सेवाभावी भक्त सुगमता से पहुंच सकते हैं।
             </p>
-            <div className="p-3.5 bg-[#FAF7F2] rounded-lg border border-[#E7D7C4] space-y-1.5 text-xs text-[#3E2B23]">
+            <div className="p-3.5 bg-[#F8FAFC] rounded-lg border border-[#E2E8F0] space-y-1.5 text-xs text-[#3E2B23]">
               <p>
                 <strong>पता (Address):</strong> {siteConfig.address.hindiFull}
               </p>
@@ -1093,7 +1093,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
             </Link>
           </div>
 
-          <div className="bg-[#FAF7F2] p-5 rounded-xl border border-[#E7D7C4] space-y-3">
+          <div className="bg-[#F8FAFC] p-5 rounded-xl border border-[#E2E8F0] space-y-3">
             <h4 className="font-serif font-bold text-base text-[#5B2A1B]">
               समीपवर्ती यात्रा मार्ग
             </h4>
@@ -1117,7 +1117,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 </span>
               </li>
             </ul>
-            <div className="p-3 bg-[#FFFDF9] rounded border border-[#E7D7C4] text-[11px] text-[#793A27]/80">
+            <div className="p-3 bg-white rounded border border-[#E2E8F0] text-[11px] text-[#793A27]/80">
               * यात्रा से पूर्व धाम कार्यालय में संपर्क कर व्यवस्था व दर्शन समय की जानकारी प्राप्त की जा सकती है।
             </div>
           </div>

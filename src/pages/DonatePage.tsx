@@ -113,7 +113,7 @@ export const DonatePage: React.FC = () => {
         {/* Left Column: Bank Account Credentials */}
         <div className="lg:col-span-5 space-y-6">
           {/* Seva selector */}
-          <div className="bg-[#FFFDF9] p-5 rounded-2xl border border-[#E7D7C4] shadow-xs space-y-4">
+          <div className="bg-white p-5 rounded-2xl border border-[#E2E8F0] shadow-xs space-y-4">
             <h3 className="font-serif font-bold text-base text-[#5B2A1B]">
               1. सेवा एवं राशि चयन
             </h3>
@@ -131,7 +131,7 @@ export const DonatePage: React.FC = () => {
                     setAmount(sel.amount.toString());
                   }
                 }}
-                className="w-full p-2.5 bg-[#FAF7F2] border border-[#E7D7C4] rounded-md text-xs sm:text-sm text-[#2D2421] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
+                className="w-full p-2.5 bg-[#F8FAFC] border border-[#E2E8F0] rounded-md text-xs sm:text-sm text-[#2D2421] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
               >
                 {sevasData.map((s) => (
                   <option key={s.id} value={s.id}>
@@ -151,7 +151,7 @@ export const DonatePage: React.FC = () => {
                   type="number"
                   value={amount}
                   onChange={(e) => setAmount(e.target.value)}
-                  className="w-full pl-8 pr-3 py-2 bg-[#FAF7F2] border border-[#E7D7C4] rounded-md text-sm font-bold text-[#5B2A1B] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
+                  className="w-full pl-8 pr-3 py-2 bg-[#F8FAFC] border border-[#E2E8F0] rounded-md text-sm font-bold text-[#5B2A1B] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
                 />
               </div>
 
@@ -165,7 +165,7 @@ export const DonatePage: React.FC = () => {
                     className={`px-2 py-1 text-[11px] font-semibold rounded transition-colors cursor-pointer ${
                       amount === preset
                         ? 'bg-[#5B2A1B] text-[#FAF7F2]'
-                        : 'bg-[#FAF7F2] text-[#3E2B23] border border-[#E7D7C4] hover:bg-[#F3EADA]'
+                        : 'bg-[#F8FAFC] text-[#3E2B23] border border-[#E2E8F0] hover:bg-[#F1F5F9]'
                     }`}
                   >
                     ₹{Number(preset).toLocaleString('en-IN')}
@@ -175,7 +175,7 @@ export const DonatePage: React.FC = () => {
             </div>
 
             {currentSevaObj && (
-              <div className="p-3 bg-[#FAF7F2] rounded border border-[#E7D7C4] text-xs text-[#6E5046]">
+              <div className="p-3 bg-[#F8FAFC] rounded border border-[#E2E8F0] text-xs text-[#6E5046]">
                 <p><strong className="text-[#5B2A1B]">प्रयोजन:</strong> {currentSevaObj.purpose}</p>
                 <Link
                   to={`/seva/${currentSevaObj.id}`}
@@ -188,7 +188,7 @@ export const DonatePage: React.FC = () => {
           </div>
 
           {/* Official Bank Account Details */}
-          <div className="bg-[#FFFDF9] p-5 rounded-2xl border border-[#E7D7C4] shadow-xs space-y-4">
+          <div className="bg-white p-5 rounded-2xl border border-[#E2E8F0] shadow-xs space-y-4">
             <div className="flex items-center space-x-2 text-[#265B33]">
               <ShieldCheck className="w-5 h-5 text-[#265B33]" />
               <h3 className="font-serif font-bold text-base text-[#5B2A1B]">
@@ -206,7 +206,7 @@ export const DonatePage: React.FC = () => {
                   {siteConfig.payment.role}
                 </span>
               </div>
-              <div className="pt-1 border-t border-[#E7D7C4] space-y-1 text-[#3E2B23]">
+              <div className="pt-1 border-t border-[#E2E8F0] space-y-1 text-[#3E2B23]">
                 <p>
                   <strong className="text-[#5B2A1B]">बैंक (Bank):</strong> <span className="font-semibold text-[#5B2A1B]">{siteConfig.payment.bank}</span>
                 </p>
@@ -218,7 +218,7 @@ export const DonatePage: React.FC = () => {
 
             {/* Account & IFSC Copy Boxes */}
             <div className="space-y-2 pt-1 text-xs font-mono">
-              <div className="p-2.5 bg-[#FAF7F2] rounded border border-[#E7D7C4] flex items-center justify-between">
+              <div className="p-2.5 bg-[#F8FAFC] rounded border border-[#E2E8F0] flex items-center justify-between">
                 <div>
                   <span className="text-[10px] text-[#793A27]/80 block font-sans">खाता संख्या:</span>
                   <span className="font-bold text-sm text-[#5B2A1B]">{siteConfig.payment.accountNumber}</span>
@@ -226,13 +226,13 @@ export const DonatePage: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => handleCopy(siteConfig.payment.accountNumber, 'acc')}
-                  className="px-2.5 py-1 bg-[#FFFDF9] hover:bg-[#F3EADA] border border-[#E7D7C4] rounded text-[11px] font-sans font-semibold text-[#5B2A1B] cursor-pointer"
+                  className="px-2.5 py-1 bg-white hover:bg-[#F1F5F9] border border-[#E2E8F0] rounded text-[11px] font-sans font-semibold text-[#5B2A1B] cursor-pointer"
                 >
                   {copiedField === 'acc' ? 'कॉपी हुआ!' : 'कॉपी'}
                 </button>
               </div>
 
-              <div className="p-2.5 bg-[#FAF7F2] rounded border border-[#E7D7C4] flex items-center justify-between">
+              <div className="p-2.5 bg-[#F8FAFC] rounded border border-[#E2E8F0] flex items-center justify-between">
                 <div>
                   <span className="text-[10px] text-[#793A27]/80 block font-sans">IFSC:</span>
                   <span className="font-bold text-sm text-[#5B2A1B]">{siteConfig.payment.ifsc}</span>
@@ -240,18 +240,18 @@ export const DonatePage: React.FC = () => {
                 <button
                   type="button"
                   onClick={() => handleCopy(siteConfig.payment.ifsc, 'ifsc')}
-                  className="px-2.5 py-1 bg-[#FFFDF9] hover:bg-[#F3EADA] border border-[#E7D7C4] rounded text-[11px] font-sans font-semibold text-[#5B2A1B] cursor-pointer"
+                  className="px-2.5 py-1 bg-white hover:bg-[#F1F5F9] border border-[#E2E8F0] rounded text-[11px] font-sans font-semibold text-[#5B2A1B] cursor-pointer"
                 >
                   {copiedField === 'ifsc' ? 'कॉपी हुआ!' : 'कॉपी'}
                 </button>
               </div>
 
-              <div className="p-3.5 bg-[#FAF7F2] rounded-xl border border-[#E7D7C4] text-center space-y-2.5 font-sans">
+              <div className="p-3.5 bg-[#F8FAFC] rounded-xl border border-[#E2E8F0] text-center space-y-2.5 font-sans">
                 <div className="flex items-center justify-center space-x-1.5 text-xs font-bold text-[#5B2A1B]">
                   <QrCode className="w-4 h-4 text-[#793A27]" />
                   <span>स्कैन करके भुगतान करें (आधिकारिक UPI QR)</span>
                 </div>
-                <div className="inline-block p-2.5 bg-white rounded-xl border border-[#E7D7C4] shadow-xs">
+                <div className="inline-block p-2.5 bg-white rounded-xl border border-[#E2E8F0] shadow-xs">
                   <DynamicUpiQr
                     amount={amount}
                     sevaName={currentSevaObj?.englishName || selectedSeva}
@@ -277,7 +277,7 @@ export const DonatePage: React.FC = () => {
         </div>
 
         {/* Right Column: Payment Confirmation Form */}
-        <div className="lg:col-span-7 bg-[#FFFDF9] p-6 sm:p-8 rounded-2xl border border-[#E7D7C4] shadow-xs">
+        <div className="lg:col-span-7 bg-white p-6 sm:p-8 rounded-2xl border border-[#E2E8F0] shadow-xs">
           {submitted ? (
             <div className="py-12 text-center space-y-4">
               <div className="w-16 h-16 bg-[#EAF5EC] text-[#265B33] border border-[#265B33]/30 rounded-full mx-auto flex items-center justify-center">
@@ -289,7 +289,7 @@ export const DonatePage: React.FC = () => {
               <p className="text-xs sm:text-sm text-[#6E5046] max-w-md mx-auto leading-relaxed">
                 हमारी टीम आपके द्वारा प्रेषित विवरण एवं यूटीआर की पुष्टि करेगी।
               </p>
-              <div className="p-4 bg-[#FAF7F2] rounded-lg max-w-md mx-auto text-left text-xs space-y-1 border border-[#E7D7C4]">
+              <div className="p-4 bg-[#F8FAFC] rounded-lg max-w-md mx-auto text-left text-xs space-y-1 border border-[#E2E8F0]">
                 <p><strong>सेवा:</strong> {currentSevaObj?.hindiName}</p>
                 <p><strong>राशि:</strong> ₹{amount}</p>
                 <p><strong>UTR / ID:</strong> <code className="font-mono text-[#793A27] font-bold">{utrNumber}</code></p>
@@ -326,7 +326,7 @@ export const DonatePage: React.FC = () => {
                     value={fullName}
                     onChange={(e) => setFullName(e.target.value)}
                     placeholder="उदा. विजय नारायण"
-                    className="w-full p-2.5 bg-[#FAF7F2] border border-[#E7D7C4] rounded-md text-sm text-[#2D2421] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
+                    className="w-full p-2.5 bg-[#F8FAFC] border border-[#E2E8F0] rounded-md text-sm text-[#2D2421] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
                   />
                 </div>
 
@@ -340,7 +340,7 @@ export const DonatePage: React.FC = () => {
                     value={mobile}
                     onChange={(e) => setMobile(e.target.value)}
                     placeholder="+91 98765 43210"
-                    className="w-full p-2.5 bg-[#FAF7F2] border border-[#E7D7C4] rounded-md text-sm text-[#2D2421] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
+                    className="w-full p-2.5 bg-[#F8FAFC] border border-[#E2E8F0] rounded-md text-sm text-[#2D2421] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
                   />
                 </div>
               </div>
@@ -355,7 +355,7 @@ export const DonatePage: React.FC = () => {
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     placeholder="vijay@example.com"
-                    className="w-full p-2.5 bg-[#FAF7F2] border border-[#E7D7C4] rounded-md text-sm text-[#2D2421] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
+                    className="w-full p-2.5 bg-[#F8FAFC] border border-[#E2E8F0] rounded-md text-sm text-[#2D2421] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
                   />
                 </div>
 
@@ -368,7 +368,7 @@ export const DonatePage: React.FC = () => {
                     required
                     value={amount}
                     onChange={(e) => setAmount(e.target.value)}
-                    className="w-full p-2.5 bg-[#FAF7F2] border border-[#E7D7C4] rounded-md text-sm font-bold text-[#5B2A1B] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
+                    className="w-full p-2.5 bg-[#F8FAFC] border border-[#E2E8F0] rounded-md text-sm font-bold text-[#5B2A1B] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
                   />
                 </div>
               </div>
@@ -381,7 +381,7 @@ export const DonatePage: React.FC = () => {
                   <select
                     value={paymentMethod}
                     onChange={(e) => setPaymentMethod(e.target.value)}
-                    className="w-full p-2 bg-[#FAF7F2] border border-[#E7D7C4] rounded text-xs text-[#2D2421]"
+                    className="w-full p-2 bg-[#F8FAFC] border border-[#E2E8F0] rounded text-xs text-[#2D2421]"
                   >
                     <option value="UPI">UPI (Google Pay / PhonePe / Paytm)</option>
                     <option value="NEFT/IMPS">NEFT / Net Banking / IMPS</option>
@@ -398,7 +398,7 @@ export const DonatePage: React.FC = () => {
                     required
                     value={paymentDate}
                     onChange={(e) => setPaymentDate(e.target.value)}
-                    className="w-full p-2 bg-[#FAF7F2] border border-[#E7D7C4] rounded text-xs text-[#2D2421]"
+                    className="w-full p-2 bg-[#F8FAFC] border border-[#E2E8F0] rounded text-xs text-[#2D2421]"
                   />
                 </div>
 
@@ -412,7 +412,7 @@ export const DonatePage: React.FC = () => {
                     value={utrNumber}
                     onChange={(e) => setUtrNumber(e.target.value)}
                     placeholder="उदा. 429384729104"
-                    className="w-full p-2 bg-[#FAF7F2] border border-[#E7D7C4] rounded text-xs font-mono text-[#2D2421]"
+                    className="w-full p-2 bg-[#F8FAFC] border border-[#E2E8F0] rounded text-xs font-mono text-[#2D2421]"
                   />
                 </div>
               </div>
@@ -427,7 +427,7 @@ export const DonatePage: React.FC = () => {
                     value={dedicatedTo}
                     onChange={(e) => setDedicatedTo(e.target.value)}
                     placeholder="उदा. पूज्य माता-पिता"
-                    className="w-full p-2 bg-[#FAF7F2] border border-[#E7D7C4] rounded text-xs text-[#2D2421]"
+                    className="w-full p-2 bg-[#F8FAFC] border border-[#E2E8F0] rounded text-xs text-[#2D2421]"
                   />
                 </div>
 
@@ -440,7 +440,7 @@ export const DonatePage: React.FC = () => {
                     value={occasion}
                     onChange={(e) => setOccasion(e.target.value)}
                     placeholder="उदा. जन्मदिन / वर्षगांठ"
-                    className="w-full p-2 bg-[#FAF7F2] border border-[#E7D7C4] rounded text-xs text-[#2D2421]"
+                    className="w-full p-2 bg-[#F8FAFC] border border-[#E2E8F0] rounded text-xs text-[#2D2421]"
                   />
                 </div>
 
@@ -453,7 +453,7 @@ export const DonatePage: React.FC = () => {
                     value={city}
                     onChange={(e) => setCity(e.target.value)}
                     placeholder="उदा. हमीरपुर / लखनऊ"
-                    className="w-full p-2 bg-[#FAF7F2] border border-[#E7D7C4] rounded text-xs text-[#2D2421]"
+                    className="w-full p-2 bg-[#F8FAFC] border border-[#E2E8F0] rounded text-xs text-[#2D2421]"
                   />
                 </div>
               </div>

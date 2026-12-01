@@ -24,7 +24,7 @@ export const CampaignsView: React.FC<CampaignsViewProps> = ({ onNavigate, onOpen
       </div>
 
       {/* Featured Current Campaign: Tree Plantation */}
-      <div className="bg-[#FFFDF9] text-[#5B2A1B] rounded-2xl overflow-hidden shadow-sm border border-[#E7D7C4] grid grid-cols-1 lg:grid-cols-12">
+      <div className="bg-white text-[#5B2A1B] rounded-2xl overflow-hidden shadow-sm border border-[#E2E8F0] grid grid-cols-1 lg:grid-cols-12">
         <div className="lg:col-span-7 p-6 sm:p-10 space-y-5 flex flex-col justify-between">
           <div className="space-y-4">
             <div className="inline-flex items-center space-x-2 px-3 py-1 rounded bg-[#EAF5EC] border border-[#265B33]/30 text-[#265B33] text-xs font-bold uppercase tracking-wider">
@@ -40,7 +40,7 @@ export const CampaignsView: React.FC<CampaignsViewProps> = ({ onNavigate, onOpen
               11,000 वृक्षों का संकल्प • प्रथम चरण: 1,100 वृक्ष
             </p>
 
-            <div className="p-3 bg-[#FAF7F2] rounded-lg border border-[#E7D7C4] text-xs text-[#3E2B23] space-y-1">
+            <div className="p-3 bg-[#F8FAFC] rounded-lg border border-[#E2E8F0] text-xs text-[#3E2B23] space-y-1">
               <p><strong>दिनांक:</strong> {siteConfig.treeCampaign.date} (शरद नवरात्रि)</p>
               <p><strong>पावन अवसर:</strong> {siteConfig.treeCampaign.occasion}</p>
               <p><strong>स्थान:</strong> {siteConfig.treeCampaign.location}</p>
@@ -61,7 +61,7 @@ export const CampaignsView: React.FC<CampaignsViewProps> = ({ onNavigate, onOpen
             </button>
             <button
               onClick={() => onOpenDonate('vriksharopan-seva', 1001)}
-              className="px-5 py-2.5 bg-[#FAF7F2] text-[#5B2A1B] hover:bg-[#F3EADA] font-bold text-xs sm:text-sm rounded border border-[#E7D7C4] transition-colors cursor-pointer"
+              className="px-5 py-2.5 bg-[#F8FAFC] text-[#5B2A1B] hover:bg-[#F1F5F9] font-bold text-xs sm:text-sm rounded border border-[#E2E8F0] transition-colors cursor-pointer"
             >
               वृक्ष सेवा करें (₹1,001)
             </button>
@@ -69,7 +69,7 @@ export const CampaignsView: React.FC<CampaignsViewProps> = ({ onNavigate, onOpen
               href={siteConfig.treeCampaign.externalUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="px-4 py-2.5 bg-[#FAF7F2] hover:bg-[#F3EADA] text-[#793A27] text-xs font-semibold rounded border border-[#E7D7C4] inline-flex items-center space-x-1"
+              className="px-4 py-2.5 bg-[#F8FAFC] hover:bg-[#F1F5F9] text-[#793A27] text-xs font-semibold rounded border border-[#E2E8F0] inline-flex items-center space-x-1"
             >
               <span>विस्तृत पोर्टल</span>
               <ExternalLink className="w-3.5 h-3.5" />
@@ -77,11 +77,11 @@ export const CampaignsView: React.FC<CampaignsViewProps> = ({ onNavigate, onOpen
           </div>
         </div>
 
-        <div className="lg:col-span-5 bg-[#FAF7F2] p-4 sm:p-6 flex flex-col justify-center border-t lg:border-t-0 lg:border-l border-[#E7D7C4]">
+        <div className="lg:col-span-5 bg-[#F8FAFC] p-4 sm:p-6 flex flex-col justify-center border-t lg:border-t-0 lg:border-l border-[#E2E8F0]">
           <img
             src="/Satelight Image of Satya Sanatan Dham.png"
             alt="वृक्षारोपण क्षेत्र"
-            className="w-full h-72 object-cover rounded-xl border border-[#E7D7C4]"
+            className="w-full h-72 object-cover rounded-xl border border-[#E2E8F0]"
             onError={(e) => {
               (e.target as HTMLImageElement).src =
                 '/assets/satellite-site.jpg';
@@ -96,8 +96,8 @@ export const CampaignsView: React.FC<CampaignsViewProps> = ({ onNavigate, onOpen
           आगामी सेवा अभियान (Upcoming Initiatives)
         </h3>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-          <div className="bg-[#FFFDF9] p-6 rounded-xl border border-[#E7D7C4] shadow-xs space-y-3">
-            <span className="text-xs font-semibold text-[#793A27] bg-[#F4EDE1] border border-[#DFB25A]/50 px-2.5 py-0.5 rounded">
+          <div className="bg-white p-6 rounded-xl border border-[#E2E8F0] shadow-xs space-y-3">
+            <span className="text-xs font-semibold text-[#793A27] bg-[#F1F5F9] border border-[#DFB25A]/50 px-2.5 py-0.5 rounded">
               मंदिर निर्माण अभियान
             </span>
             <h4 className="font-serif font-bold text-lg text-[#5B2A1B]">
@@ -115,7 +115,7 @@ export const CampaignsView: React.FC<CampaignsViewProps> = ({ onNavigate, onOpen
             </button>
           </div>
 
-          <div className="bg-[#FFFDF9] p-6 rounded-xl border border-[#E7D7C4] shadow-xs space-y-3">
+          <div className="bg-white p-6 rounded-xl border border-[#E2E8F0] shadow-xs space-y-3">
             <span className="text-xs font-semibold text-[#265B33] bg-[#EAF5EC] border border-[#265B33]/30 px-2.5 py-0.5 rounded">
               गौशाला विस्तार
             </span>

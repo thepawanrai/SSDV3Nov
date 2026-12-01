@@ -27,7 +27,7 @@ export const MahabhiyanView: React.FC<MahabhiyanViewProps> = ({
   return (
     <div className="space-y-16 sm:space-y-24 pb-20 font-sans text-[#2D2421]">
       {/* 1. MASTER HERO SECTION */}
-      <section className="relative bg-gradient-to-b from-[#FFFDF9] via-[#FAF7F2] to-[#F3EADA] text-[#5B2A1B] py-16 sm:py-24 border-b border-[#E7D7C4] overflow-hidden">
+      <section className="relative bg-gradient-to-b from-white via-[#F8FAFC] to-[#F1F5F9] text-[#5B2A1B] py-16 sm:py-24 border-b border-[#E2E8F0] overflow-hidden">
         <div className="absolute inset-0 opacity-[0.06] pointer-events-none">
           <img
             src="/images/temple/temple-main-hero.jpg"
@@ -37,7 +37,7 @@ export const MahabhiyanView: React.FC<MahabhiyanViewProps> = ({
         </div>
 
         <div className="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-5">
-          <div className="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full bg-[#F4EDE1] border border-[#DFB25A]/50 text-xs font-bold text-[#793A27] tracking-wider uppercase mb-3">
+          <div className="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full bg-[#F1F5F9] border border-[#DFB25A]/50 text-xs font-bold text-[#793A27] tracking-wider uppercase mb-3">
             <span>🚩 सत्य सनातन धाम के 6 पावन महाप्रकल्प</span>
           </div>
 
@@ -59,37 +59,37 @@ export const MahabhiyanView: React.FC<MahabhiyanViewProps> = ({
           <div className="pt-4 flex flex-wrap items-center justify-center gap-2 max-w-4xl mx-auto text-xs font-semibold">
             <a
               href="#vriksharopan"
-              className="px-3 py-1.5 bg-[#FFFDF9] hover:bg-[#5B2A1B] text-[#5B2A1B] hover:text-[#FAF7F2] rounded-md transition-colors border border-[#E7D7C4] shadow-2xs"
+              className="px-3 py-1.5 bg-white hover:bg-[#5B2A1B] text-[#5B2A1B] hover:text-[#FAF7F2] rounded-md transition-colors border border-[#E2E8F0] shadow-2xs"
             >
               1. वृक्षारोपण
             </a>
             <a
               href="#gau-seva"
-              className="px-3 py-1.5 bg-[#FFFDF9] hover:bg-[#5B2A1B] text-[#5B2A1B] hover:text-[#FAF7F2] rounded-md transition-colors border border-[#E7D7C4] shadow-2xs"
+              className="px-3 py-1.5 bg-white hover:bg-[#5B2A1B] text-[#5B2A1B] hover:text-[#FAF7F2] rounded-md transition-colors border border-[#E2E8F0] shadow-2xs"
             >
               2. गौ सेवा
             </a>
             <a
               href="#mandir-nirman"
-              className="px-3 py-1.5 bg-[#FFFDF9] hover:bg-[#5B2A1B] text-[#5B2A1B] hover:text-[#FAF7F2] rounded-md transition-colors border border-[#E7D7C4] shadow-2xs"
+              className="px-3 py-1.5 bg-white hover:bg-[#5B2A1B] text-[#5B2A1B] hover:text-[#FAF7F2] rounded-md transition-colors border border-[#E2E8F0] shadow-2xs"
             >
               3. मंदिर निर्माण
             </a>
             <a
               href="#annadaan"
-              className="px-3 py-1.5 bg-[#FFFDF9] hover:bg-[#5B2A1B] text-[#5B2A1B] hover:text-[#FAF7F2] rounded-md transition-colors border border-[#E7D7C4] shadow-2xs"
+              className="px-3 py-1.5 bg-white hover:bg-[#5B2A1B] text-[#5B2A1B] hover:text-[#FAF7F2] rounded-md transition-colors border border-[#E2E8F0] shadow-2xs"
             >
               4. अन्नदान
             </a>
             <a
               href="#gurukul"
-              className="px-3 py-1.5 bg-[#FFFDF9] hover:bg-[#5B2A1B] text-[#5B2A1B] hover:text-[#FAF7F2] rounded-md transition-colors border border-[#E7D7C4] shadow-2xs"
+              className="px-3 py-1.5 bg-white hover:bg-[#5B2A1B] text-[#5B2A1B] hover:text-[#FAF7F2] rounded-md transition-colors border border-[#E2E8F0] shadow-2xs"
             >
               5. गुरुकुल
             </a>
             <a
               href="#nasha-mukti"
-              className="px-3 py-1.5 bg-[#FFFDF9] hover:bg-[#5B2A1B] text-[#5B2A1B] hover:text-[#FAF7F2] rounded-md transition-colors border border-[#E7D7C4] shadow-2xs"
+              className="px-3 py-1.5 bg-white hover:bg-[#5B2A1B] text-[#5B2A1B] hover:text-[#FAF7F2] rounded-md transition-colors border border-[#E2E8F0] shadow-2xs"
             >
               6. नशा मुक्ति
             </a>
@@ -101,7 +101,7 @@ export const MahabhiyanView: React.FC<MahabhiyanViewProps> = ({
           SECTION 1: वृक्षारोपण महाअभियान
          ========================================================================= */}
       <section id="vriksharopan" className="scroll-mt-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="bg-[#FFFDF9] text-[#5B2A1B] rounded-3xl overflow-hidden shadow-sm border border-[#E7D7C4] grid grid-cols-1 lg:grid-cols-12">
+        <div className="bg-white text-[#5B2A1B] rounded-3xl overflow-hidden shadow-sm border border-[#E2E8F0] grid grid-cols-1 lg:grid-cols-12">
           <div className="lg:col-span-7 p-6 sm:p-10 lg:p-12 space-y-6 flex flex-col justify-between">
             <div className="space-y-4">
               <div className="inline-flex items-center space-x-2 px-3 py-1 rounded bg-[#EAF5EC] border border-[#265B33]/30 text-[#265B33] text-xs font-bold uppercase tracking-wider mb-2 sm:mb-3">
@@ -117,7 +117,7 @@ export const MahabhiyanView: React.FC<MahabhiyanViewProps> = ({
                 11,000 वृक्षों का संकल्प • प्रथम चरण: 1,100 वृक्ष (11 अक्टूबर 2026, शारदीय नवरात्रि)
               </p>
 
-              <div className="p-4 bg-[#FAF7F2] rounded-xl border border-[#E7D7C4] text-xs sm:text-sm text-[#3E2B23] space-y-1.5">
+              <div className="p-4 bg-[#F8FAFC] rounded-xl border border-[#E2E8F0] text-xs sm:text-sm text-[#3E2B23] space-y-1.5">
                 <p><strong>लागत विभाजन:</strong> ₹501 प्रति पौधा + ₹500 5 वर्षों का पूर्ण संरक्षण, ट्री-गार्ड एवं जल प्रबंधन = <strong className="text-[#265B33]">₹1,001 प्रति वृक्ष</strong></p>
                 <p><strong>स्थान:</strong> सत्य सनातन धाम, ग्राम – पासुन, मौदहा, हमीरपुर (उ.प्र.)</p>
                 <p><strong>प्रजाति:</strong> नीम, पीपल, बरगद, आम, जामुन, बेलपत्र, आंवला एवं औषधीय पादप</p>
@@ -140,18 +140,18 @@ export const MahabhiyanView: React.FC<MahabhiyanViewProps> = ({
               </Link>
               <button
                 onClick={() => onOpenDonate('vriksharopan-seva', 1001)}
-                className="px-6 py-3 bg-[#FAF7F2] text-[#5B2A1B] hover:bg-[#F3EADA] border border-[#E7D7C4] font-bold text-xs sm:text-sm rounded-md transition-colors cursor-pointer"
+                className="px-6 py-3 bg-[#F8FAFC] text-[#5B2A1B] hover:bg-[#F1F5F9] border border-[#E2E8F0] font-bold text-xs sm:text-sm rounded-md transition-colors cursor-pointer"
               >
                 1 वृक्ष समर्पित करें (₹1,001)
               </button>
             </div>
           </div>
 
-          <div className="lg:col-span-5 bg-[#FAF7F2] p-6 flex flex-col justify-center items-center border-t lg:border-t-0 lg:border-l border-[#E7D7C4]">
+          <div className="lg:col-span-5 bg-[#F8FAFC] p-6 flex flex-col justify-center items-center border-t lg:border-t-0 lg:border-l border-[#E2E8F0]">
             <img
               src="/Satelight Image of Satya Sanatan Dham.png"
               alt="वृक्षारोपण स्थल सेटेलाइट दृश्य"
-              className="w-full h-80 object-cover rounded-2xl border border-[#E7D7C4] shadow-md"
+              className="w-full h-80 object-cover rounded-2xl border border-[#E2E8F0] shadow-md"
               onError={(e) => {
                 (e.target as HTMLImageElement).src = '/assets/satellite-site.jpg';
               }}
@@ -167,9 +167,9 @@ export const MahabhiyanView: React.FC<MahabhiyanViewProps> = ({
           SECTION 2: गौ सेवा महाअभियान
          ========================================================================= */}
       <section id="gau-seva" className="scroll-mt-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="bg-[#FFFDF9] rounded-3xl overflow-hidden shadow-sm border border-[#E7D7C4] grid grid-cols-1 lg:grid-cols-12">
-          <div className="lg:col-span-5 bg-[#FAF7F2] p-6 flex flex-col justify-center border-b lg:border-b-0 lg:border-r border-[#E7D7C4]">
-            <div className="rounded-2xl overflow-hidden border border-[#E7D7C4] shadow-xs group">
+        <div className="bg-white rounded-3xl overflow-hidden shadow-sm border border-[#E2E8F0] grid grid-cols-1 lg:grid-cols-12">
+          <div className="lg:col-span-5 bg-[#F8FAFC] p-6 flex flex-col justify-center border-b lg:border-b-0 lg:border-r border-[#E2E8F0]">
+            <div className="rounded-2xl overflow-hidden border border-[#E2E8F0] shadow-xs group">
               <img
                 src="/2.png"
                 alt="गौ सेवा महाअभियान"
@@ -177,7 +177,7 @@ export const MahabhiyanView: React.FC<MahabhiyanViewProps> = ({
                 onClick={() => onOpenLightbox && onOpenLightbox('/2.png', 'गौ सेवा महाअभियान', 'सत्य सनातन धाम')}
               />
             </div>
-            <div className="mt-3 p-3 bg-[#FFFDF9] rounded-lg border border-[#E7D7C4] text-center">
+            <div className="mt-3 p-3 bg-white rounded-lg border border-[#E2E8F0] text-center">
               <span className="font-serif font-bold text-xs text-[#5B2A1B]">
                 "गावो विश्वस्य मातरः" - सुरभि गौशाला प्रकल्प
               </span>
@@ -186,7 +186,7 @@ export const MahabhiyanView: React.FC<MahabhiyanViewProps> = ({
 
           <div className="lg:col-span-7 p-6 sm:p-10 lg:p-12 space-y-5 flex flex-col justify-between">
             <div className="space-y-4">
-              <div className="inline-flex items-center space-x-2 px-3 py-1 rounded bg-[#F4EDE1] border border-[#DFB25A]/50 text-[#793A27] text-xs font-bold uppercase tracking-wider mb-2 sm:mb-3">
+              <div className="inline-flex items-center space-x-2 px-3 py-1 rounded bg-[#F1F5F9] border border-[#DFB25A]/50 text-[#793A27] text-xs font-bold uppercase tracking-wider mb-2 sm:mb-3">
                 <span>महाअभियान 2 • गोवंश संरक्षण व संवर्धन</span>
               </div>
 
@@ -206,15 +206,15 @@ export const MahabhiyanView: React.FC<MahabhiyanViewProps> = ({
               </p>
 
               <div className="grid grid-cols-3 gap-3 pt-2">
-                <div className="p-3 bg-[#FAF7F2] rounded-lg border border-[#E7D7C4] text-center">
+                <div className="p-3 bg-[#F8FAFC] rounded-lg border border-[#E2E8F0] text-center">
                   <span className="block font-serif font-bold text-sm text-[#5B2A1B]">₹100</span>
                   <span className="text-[10px] text-[#793A27]/80">1 दिन का चारा</span>
                 </div>
-                <div className="p-3 bg-[#FAF7F2] rounded-lg border border-[#E7D7C4] text-center">
+                <div className="p-3 bg-[#F8FAFC] rounded-lg border border-[#E2E8F0] text-center">
                   <span className="block font-serif font-bold text-sm text-[#5B2A1B]">₹2,100</span>
                   <span className="text-[10px] text-[#793A27]/80">मासिक पोषण</span>
                 </div>
-                <div className="p-3 bg-[#FAF7F2] rounded-lg border border-[#E7D7C4] text-center">
+                <div className="p-3 bg-[#F8FAFC] rounded-lg border border-[#E2E8F0] text-center">
                   <span className="block font-serif font-bold text-sm text-[#5B2A1B]">₹11,000</span>
                   <span className="text-[10px] text-[#793A27]/80">शेड निर्माण</span>
                 </div>
@@ -231,7 +231,7 @@ export const MahabhiyanView: React.FC<MahabhiyanViewProps> = ({
               </Link>
               <button
                 onClick={() => onOpenDonate('gau-mata-seva', 2100)}
-                className="px-5 py-3 bg-[#FAF7F2] hover:bg-[#F3EADA] text-[#5B2A1B] font-bold text-xs sm:text-sm rounded-md transition-colors border border-[#E7D7C4] cursor-pointer"
+                className="px-5 py-3 bg-[#F8FAFC] hover:bg-[#F1F5F9] text-[#5B2A1B] font-bold text-xs sm:text-sm rounded-md transition-colors border border-[#E2E8F0] cursor-pointer"
               >
                 गौ सेवा समर्पित करें (₹2,100)
               </button>
@@ -244,10 +244,10 @@ export const MahabhiyanView: React.FC<MahabhiyanViewProps> = ({
           SECTION 3: मंदिर निर्माण अभियान
          ========================================================================= */}
       <section id="mandir-nirman" className="scroll-mt-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="bg-[#FFFDF9] rounded-3xl overflow-hidden shadow-sm border border-[#E7D7C4] grid grid-cols-1 lg:grid-cols-12">
+        <div className="bg-white rounded-3xl overflow-hidden shadow-sm border border-[#E2E8F0] grid grid-cols-1 lg:grid-cols-12">
           <div className="lg:col-span-7 p-6 sm:p-10 lg:p-12 space-y-5 flex flex-col justify-between">
             <div className="space-y-4">
-              <div className="inline-flex items-center space-x-2 px-3 py-1 rounded bg-[#F4EDE1] border border-[#DFB25A]/50 text-[#793A27] text-xs font-bold uppercase tracking-wider mb-2 sm:mb-3">
+              <div className="inline-flex items-center space-x-2 px-3 py-1 rounded bg-[#F1F5F9] border border-[#DFB25A]/50 text-[#793A27] text-xs font-bold uppercase tracking-wider mb-2 sm:mb-3">
                 <span>महाअभियान 3 • दिव्य अधिष्ठान निर्माण</span>
               </div>
 
@@ -266,15 +266,15 @@ export const MahabhiyanView: React.FC<MahabhiyanViewProps> = ({
               </p>
 
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-2">
-                <div className="p-3 bg-[#FAF7F2] rounded-lg border border-[#E7D7C4] text-center">
+                <div className="p-3 bg-[#F8FAFC] rounded-lg border border-[#E2E8F0] text-center">
                   <span className="block font-serif font-bold text-sm text-[#5B2A1B]">₹2,100</span>
                   <span className="text-[10px] text-[#793A27]/80">1 पावन शिला</span>
                 </div>
-                <div className="p-3 bg-[#FAF7F2] rounded-lg border border-[#E7D7C4] text-center">
+                <div className="p-3 bg-[#F8FAFC] rounded-lg border border-[#E2E8F0] text-center">
                   <span className="block font-serif font-bold text-sm text-[#5B2A1B]">₹5,100</span>
                   <span className="text-[10px] text-[#793A27]/80">1 वर्ग फीट निर्माण</span>
                 </div>
-                <div className="p-3 bg-[#FAF7F2] rounded-lg border border-[#E7D7C4] text-center">
+                <div className="p-3 bg-[#F8FAFC] rounded-lg border border-[#E2E8F0] text-center">
                   <span className="block font-serif font-bold text-sm text-[#5B2A1B]">₹51,000</span>
                   <span className="text-[10px] text-[#793A27]/80">नक्काशीदार स्तंभ</span>
                 </div>
@@ -298,8 +298,8 @@ export const MahabhiyanView: React.FC<MahabhiyanViewProps> = ({
             </div>
           </div>
 
-          <div className="lg:col-span-5 bg-[#FAF7F2] p-6 flex flex-col justify-center border-t lg:border-t-0 lg:border-l border-[#E7D7C4]">
-            <div className="rounded-2xl overflow-hidden border border-[#E7D7C4] shadow-xs group">
+          <div className="lg:col-span-5 bg-[#F8FAFC] p-6 flex flex-col justify-center border-t lg:border-t-0 lg:border-l border-[#E2E8F0]">
+            <div className="rounded-2xl overflow-hidden border border-[#E2E8F0] shadow-xs group">
               <img
                 src="/images/temple/temple-main-hero.jpg"
                 alt="श्री श्री राधा कृष्ण बिहारी जी मंदिर"
@@ -307,7 +307,7 @@ export const MahabhiyanView: React.FC<MahabhiyanViewProps> = ({
                 onClick={() => onOpenLightbox && onOpenLightbox('/images/temple/temple-main-hero.jpg', 'श्री श्री राधा कृष्ण बिहारी जी मंदिर', '25,000 वर्ग फीट संकुल')}
               />
             </div>
-            <div className="mt-3 p-3 bg-[#FFFDF9] rounded-lg border border-[#E7D7C4] text-center">
+            <div className="mt-3 p-3 bg-white rounded-lg border border-[#E2E8F0] text-center">
               <span className="font-serif font-bold text-xs text-[#5B2A1B]">
                 25,000 वर्ग फीट का विस्तीर्ण संकुल • 100' x 250' भूखंड
               </span>
@@ -320,16 +320,16 @@ export const MahabhiyanView: React.FC<MahabhiyanViewProps> = ({
           SECTION 4: अन्नदान महाअभियान
          ========================================================================= */}
       <section id="annadaan" className="scroll-mt-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="bg-[#FFFDF9] rounded-3xl overflow-hidden shadow-sm border border-[#E7D7C4] grid grid-cols-1 lg:grid-cols-12">
-          <div className="lg:col-span-5 bg-[#FAF7F2] p-6 flex flex-col justify-center border-b lg:border-b-0 lg:border-r border-[#E7D7C4]">
-            <div className="p-8 bg-[#FFFDF9] rounded-2xl border border-[#E7D7C4] text-center space-y-4 shadow-2xs">
+        <div className="bg-white rounded-3xl overflow-hidden shadow-sm border border-[#E2E8F0] grid grid-cols-1 lg:grid-cols-12">
+          <div className="lg:col-span-5 bg-[#F8FAFC] p-6 flex flex-col justify-center border-b lg:border-b-0 lg:border-r border-[#E2E8F0]">
+            <div className="p-8 bg-white rounded-2xl border border-[#E2E8F0] text-center space-y-4 shadow-2xs">
               <span className="font-serif text-3xl sm:text-4xl text-[#5B2A1B] block">
                 "अन्नं परब्रह्म"
               </span>
               <p className="font-serif text-sm text-[#793A27] italic">
                 सत्य सनातन धाम का नित्य अक्षय अन्नक्षेत्र
               </p>
-              <div className="p-4 bg-[#FAF7F2] rounded-xl border border-[#E7D7C4] text-xs text-[#3E2B23] leading-relaxed text-left space-y-1">
+              <div className="p-4 bg-[#F8FAFC] rounded-xl border border-[#E2E8F0] text-xs text-[#3E2B23] leading-relaxed text-left space-y-1">
                 <p>✓ तीर्थयात्रियों व साधु-संतों को नित्य प्रसादम</p>
                 <p>✓ शुद्ध देसी घी एवं पोषक सात्विक सामग्री</p>
                 <p>✓ निर्धन व असहाय ग्रामीणों को भोजन संबल</p>
@@ -340,7 +340,7 @@ export const MahabhiyanView: React.FC<MahabhiyanViewProps> = ({
 
           <div className="lg:col-span-7 p-6 sm:p-10 lg:p-12 space-y-5 flex flex-col justify-between">
             <div className="space-y-4">
-              <div className="inline-flex items-center space-x-2 px-3 py-1 rounded bg-[#F4EDE1] border border-[#DFB25A]/50 text-[#793A27] text-xs font-bold uppercase tracking-wider mb-2 sm:mb-3">
+              <div className="inline-flex items-center space-x-2 px-3 py-1 rounded bg-[#F1F5F9] border border-[#DFB25A]/50 text-[#793A27] text-xs font-bold uppercase tracking-wider mb-2 sm:mb-3">
                 <span>महाअभियान 4 • प्रसादम एवं अक्षय भंडारा</span>
               </div>
 
@@ -359,15 +359,15 @@ export const MahabhiyanView: React.FC<MahabhiyanViewProps> = ({
               </p>
 
               <div className="grid grid-cols-3 gap-3 pt-2">
-                <div className="p-3 bg-[#FAF7F2] rounded-lg border border-[#E7D7C4] text-center">
+                <div className="p-3 bg-[#F8FAFC] rounded-lg border border-[#E2E8F0] text-center">
                   <span className="block font-serif font-bold text-sm text-[#5B2A1B]">₹501</span>
                   <span className="text-[10px] text-[#793A27]/80">11 भक्त प्रसादम</span>
                 </div>
-                <div className="p-3 bg-[#FAF7F2] rounded-lg border border-[#E7D7C4] text-center">
+                <div className="p-3 bg-[#F8FAFC] rounded-lg border border-[#E2E8F0] text-center">
                   <span className="block font-serif font-bold text-sm text-[#5B2A1B]">₹2,500</span>
                   <span className="text-[10px] text-[#793A27]/80">51 भक्त प्रसादम</span>
                 </div>
-                <div className="p-3 bg-[#FAF7F2] rounded-lg border border-[#E7D7C4] text-center">
+                <div className="p-3 bg-[#F8FAFC] rounded-lg border border-[#E2E8F0] text-center">
                   <span className="block font-serif font-bold text-sm text-[#5B2A1B]">₹11,000</span>
                   <span className="text-[10px] text-[#793A27]/80">पूर्ण दिवस भंडारा</span>
                 </div>
@@ -384,7 +384,7 @@ export const MahabhiyanView: React.FC<MahabhiyanViewProps> = ({
               </Link>
               <button
                 onClick={() => onOpenDonate('anna-daan-seva', 2500)}
-                className="px-5 py-3 bg-[#FAF7F2] hover:bg-[#F3EADA] text-[#5B2A1B] font-bold text-xs sm:text-sm rounded-md transition-colors border border-[#E7D7C4] cursor-pointer"
+                className="px-5 py-3 bg-[#F8FAFC] hover:bg-[#F1F5F9] text-[#5B2A1B] font-bold text-xs sm:text-sm rounded-md transition-colors border border-[#E2E8F0] cursor-pointer"
               >
                 अन्नदान समर्पित करें (₹2,500)
               </button>
@@ -397,7 +397,7 @@ export const MahabhiyanView: React.FC<MahabhiyanViewProps> = ({
           SECTION 5: गुरुकुल अभियान
          ========================================================================= */}
       <section id="gurukul" className="scroll-mt-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="bg-[#FFFDF9] rounded-3xl overflow-hidden shadow-sm border border-[#E7D7C4] grid grid-cols-1 lg:grid-cols-12">
+        <div className="bg-white rounded-3xl overflow-hidden shadow-sm border border-[#E2E8F0] grid grid-cols-1 lg:grid-cols-12">
           <div className="lg:col-span-7 p-6 sm:p-10 lg:p-12 space-y-5 flex flex-col justify-between">
             <div className="space-y-4">
               <div className="inline-flex items-center space-x-2 px-3 py-1 rounded bg-[#EAF5EC] border border-[#265B33]/30 text-[#265B33] text-xs font-bold uppercase tracking-wider mb-2 sm:mb-3">
@@ -421,15 +421,15 @@ export const MahabhiyanView: React.FC<MahabhiyanViewProps> = ({
               </p>
 
               <div className="grid grid-cols-3 gap-3 pt-2">
-                <div className="p-3 bg-[#FAF7F2] rounded-lg border border-[#E7D7C4] text-center">
+                <div className="p-3 bg-[#F8FAFC] rounded-lg border border-[#E2E8F0] text-center">
                   <span className="block font-serif font-bold text-sm text-[#5B2A1B]">₹1,100</span>
                   <span className="text-[10px] text-[#793A27]/80">पुस्तकें व वस्त्र</span>
                 </div>
-                <div className="p-3 bg-[#FAF7F2] rounded-lg border border-[#E7D7C4] text-center">
+                <div className="p-3 bg-[#F8FAFC] rounded-lg border border-[#E2E8F0] text-center">
                   <span className="block font-serif font-bold text-sm text-[#5B2A1B]">₹2,500</span>
                   <span className="text-[10px] text-[#793A27]/80">1 माह का शिक्षण</span>
                 </div>
-                <div className="p-3 bg-[#FAF7F2] rounded-lg border border-[#E7D7C4] text-center">
+                <div className="p-3 bg-[#F8FAFC] rounded-lg border border-[#E2E8F0] text-center">
                   <span className="block font-serif font-bold text-sm text-[#5B2A1B]">₹31,000</span>
                   <span className="text-[10px] text-[#793A27]/80">वार्षिक विद्यादान</span>
                 </div>
@@ -446,22 +446,22 @@ export const MahabhiyanView: React.FC<MahabhiyanViewProps> = ({
               </Link>
               <button
                 onClick={() => onOpenDonate('gurukul-expansion-seva', 2500)}
-                className="px-5 py-3 bg-[#FAF7F2] hover:bg-[#F3EADA] text-[#5B2A1B] font-bold text-xs sm:text-sm rounded-md transition-colors border border-[#E7D7C4] cursor-pointer"
+                className="px-5 py-3 bg-[#F8FAFC] hover:bg-[#F1F5F9] text-[#5B2A1B] font-bold text-xs sm:text-sm rounded-md transition-colors border border-[#E2E8F0] cursor-pointer"
               >
                 विद्यादान सेवा समर्पित करें (₹2,500)
               </button>
             </div>
           </div>
 
-          <div className="lg:col-span-5 bg-[#FAF7F2] p-6 flex flex-col justify-center border-t lg:border-t-0 lg:border-l border-[#E7D7C4]">
-            <div className="p-8 bg-[#FFFDF9] rounded-2xl border border-[#E7D7C4] text-center space-y-4 shadow-2xs">
+          <div className="lg:col-span-5 bg-[#F8FAFC] p-6 flex flex-col justify-center border-t lg:border-t-0 lg:border-l border-[#E2E8F0]">
+            <div className="p-8 bg-white rounded-2xl border border-[#E2E8F0] text-center space-y-4 shadow-2xs">
               <span className="font-serif text-3xl sm:text-4xl text-[#5B2A1B] block">
                 "सा विद्या या विमुक्तये"
               </span>
               <p className="font-serif text-sm text-[#793A27] italic">
                 शिक्षा जो जीवन को बंधनों से मुक्त कर चरित्र का निर्माण करे
               </p>
-              <div className="p-4 bg-[#FAF7F2] rounded-xl border border-[#E7D7C4] text-xs text-[#3E2B23] leading-relaxed text-left space-y-1">
+              <div className="p-4 bg-[#F8FAFC] rounded-xl border border-[#E2E8F0] text-xs text-[#3E2B23] leading-relaxed text-left space-y-1">
                 <p>✓ वैदिक ऋचाओं का शुद्ध उच्चारण एवं अर्थ ज्ञान</p>
                 <p>✓ आधुनिक सीबीएसई अनुरूप गणित एवं विज्ञान</p>
                 <p>✓ कंप्यूटर साक्षरता एवं डिजिटल कौशल</p>
@@ -476,16 +476,16 @@ export const MahabhiyanView: React.FC<MahabhiyanViewProps> = ({
           SECTION 6: नशा मुक्ति अभियान
          ========================================================================= */}
       <section id="nasha-mukti" className="scroll-mt-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="bg-[#FFFDF9] rounded-3xl overflow-hidden shadow-sm border border-[#E7D7C4] grid grid-cols-1 lg:grid-cols-12">
-          <div className="lg:col-span-5 bg-[#FAF7F2] p-6 flex flex-col justify-center border-b lg:border-b-0 lg:border-r border-[#E7D7C4]">
-            <div className="p-8 bg-[#FFFDF9] rounded-2xl border border-[#E7D7C4] text-center space-y-4 shadow-2xs">
+        <div className="bg-white rounded-3xl overflow-hidden shadow-sm border border-[#E2E8F0] grid grid-cols-1 lg:grid-cols-12">
+          <div className="lg:col-span-5 bg-[#F8FAFC] p-6 flex flex-col justify-center border-b lg:border-b-0 lg:border-r border-[#E2E8F0]">
+            <div className="p-8 bg-white rounded-2xl border border-[#E2E8F0] text-center space-y-4 shadow-2xs">
               <span className="font-serif text-3xl sm:text-4xl text-[#5B2A1B] block">
                 "नशा मुक्त समाज"
               </span>
               <p className="font-serif text-sm text-[#793A27] italic">
                 युवाओं की शक्ति का राष्ट्र व धर्म निर्माण में उपयोग
               </p>
-              <div className="p-4 bg-[#FAF7F2] rounded-xl border border-[#E7D7C4] text-xs text-[#3E2B23] leading-relaxed text-left space-y-1">
+              <div className="p-4 bg-[#F8FAFC] rounded-xl border border-[#E2E8F0] text-xs text-[#3E2B23] leading-relaxed text-left space-y-1">
                 <p>✓ गाँव-गाँव में चौपाल एवं नशा मुक्ति गोष्ठी</p>
                 <p>✓ आयुर्वेदिक उपचार एवं प्राणायाम से तलब नियंत्रण</p>
                 <p>✓ युवाओं को खेलकूद एवं व्यायाम से जोड़ना</p>
@@ -496,7 +496,7 @@ export const MahabhiyanView: React.FC<MahabhiyanViewProps> = ({
 
           <div className="lg:col-span-7 p-6 sm:p-10 lg:p-12 space-y-5 flex flex-col justify-between">
             <div className="space-y-4">
-              <div className="inline-flex items-center space-x-2 px-3 py-1 rounded bg-[#F4EDE1] border border-[#DFB25A]/50 text-[#793A27] text-xs font-bold uppercase tracking-wider mb-2 sm:mb-3">
+              <div className="inline-flex items-center space-x-2 px-3 py-1 rounded bg-[#F1F5F9] border border-[#DFB25A]/50 text-[#793A27] text-xs font-bold uppercase tracking-wider mb-2 sm:mb-3">
                 <span>महाअभियान 6 • समाज जागरण एवं नशा मुक्ति</span>
               </div>
 
@@ -515,15 +515,15 @@ export const MahabhiyanView: React.FC<MahabhiyanViewProps> = ({
               </p>
 
               <div className="grid grid-cols-3 gap-3 pt-2">
-                <div className="p-3 bg-[#FAF7F2] rounded-lg border border-[#E7D7C4] text-center">
+                <div className="p-3 bg-[#F8FAFC] rounded-lg border border-[#E2E8F0] text-center">
                   <span className="block font-serif font-bold text-sm text-[#5B2A1B]">₹501</span>
                   <span className="text-[10px] text-[#793A27]/80">जागरूकता पत्रक</span>
                 </div>
-                <div className="p-3 bg-[#FAF7F2] rounded-lg border border-[#E7D7C4] text-center">
+                <div className="p-3 bg-[#F8FAFC] rounded-lg border border-[#E2E8F0] text-center">
                   <span className="block font-serif font-bold text-sm text-[#5B2A1B]">₹2,100</span>
                   <span className="text-[10px] text-[#793A27]/80">1 गाँव शिविर</span>
                 </div>
-                <div className="p-3 bg-[#FAF7F2] rounded-lg border border-[#E7D7C4] text-center">
+                <div className="p-3 bg-[#F8FAFC] rounded-lg border border-[#E2E8F0] text-center">
                   <span className="block font-serif font-bold text-sm text-[#5B2A1B]">₹11,000</span>
                   <span className="text-[10px] text-[#793A27]/80">परिवार पुनर्वास</span>
                 </div>
@@ -540,7 +540,7 @@ export const MahabhiyanView: React.FC<MahabhiyanViewProps> = ({
               </Link>
               <button
                 onClick={() => onOpenDonate('nasha-mukti-counseling-camp', 2100)}
-                className="px-5 py-3 bg-[#FAF7F2] hover:bg-[#F3EADA] text-[#5B2A1B] font-bold text-xs sm:text-sm rounded-md transition-colors border border-[#E7D7C4] cursor-pointer"
+                className="px-5 py-3 bg-[#F8FAFC] hover:bg-[#F1F5F9] text-[#5B2A1B] font-bold text-xs sm:text-sm rounded-md transition-colors border border-[#E2E8F0] cursor-pointer"
               >
                 शिविर सहयोग समर्पित करें (₹2,100)
               </button>
@@ -551,8 +551,8 @@ export const MahabhiyanView: React.FC<MahabhiyanViewProps> = ({
 
       {/* 7. ALL-CAMPAIGN BANK TRANSFER & ENROLLMENT BANNER */}
       <section className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="bg-[#FFFDF9] rounded-3xl p-6 sm:p-10 border border-[#E7D7C4] shadow-sm text-center space-y-4">
-          <span className="inline-block px-3 py-1 bg-[#F4EDE1] text-[#793A27] border border-[#DFB25A]/50 text-xs font-bold uppercase rounded">
+        <div className="bg-white rounded-3xl p-6 sm:p-10 border border-[#E2E8F0] shadow-sm text-center space-y-4">
+          <span className="inline-block px-3 py-1 bg-[#F1F5F9] text-[#793A27] border border-[#DFB25A]/50 text-xs font-bold uppercase rounded">
             पारदर्शी सेवा संकल्प
           </span>
           <h3 className="font-serif text-2xl sm:text-3xl font-bold text-[#5B2A1B]">
@@ -571,7 +571,7 @@ export const MahabhiyanView: React.FC<MahabhiyanViewProps> = ({
             </Link>
             <Link
               to="/membership"
-              className="px-7 py-3.5 bg-[#FAF7F2] text-[#5B2A1B] hover:bg-[#F3EADA] font-bold text-sm rounded-md border border-[#E7D7C4] shadow-xs transition-all"
+              className="px-7 py-3.5 bg-[#F8FAFC] text-[#5B2A1B] hover:bg-[#F1F5F9] font-bold text-sm rounded-md border border-[#E2E8F0] shadow-xs transition-all"
             >
               आजीवन सदस्यता ग्रहण करें
             </Link>

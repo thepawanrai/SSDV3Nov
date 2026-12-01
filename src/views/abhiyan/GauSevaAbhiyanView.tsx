@@ -58,7 +58,7 @@ export const GauSevaAbhiyanView: React.FC<GauSevaAbhiyanViewProps> = ({ onOpenDo
   return (
     <div className="space-y-12 sm:space-y-16 pb-16 font-sans text-[#2D2421]">
       {/* 1. HERO SECTION */}
-      <section className="relative bg-gradient-to-b from-[#FFFDF9] via-[#FAF7F2] to-[#F3EADA] text-[#5B2A1B] py-14 sm:py-20 border-b border-[#E7D7C4] overflow-hidden">
+      <section className="relative bg-gradient-to-b from-white via-[#F8FAFC] to-[#F1F5F9] text-[#5B2A1B] py-14 sm:py-20 border-b border-[#E2E8F0] overflow-hidden">
         <div className="absolute inset-0 opacity-10 pointer-events-none">
           <img
             src="/2.png"
@@ -66,10 +66,10 @@ export const GauSevaAbhiyanView: React.FC<GauSevaAbhiyanViewProps> = ({ onOpenDo
             className="w-full h-full object-cover"
           />
         </div>
-        <div className="absolute inset-0 bg-gradient-to-b from-[#FFFDF9]/90 via-[#FAF7F2]/85 to-[#F3EADA]/95 pointer-events-none" />
+        <div className="absolute inset-0 bg-gradient-to-b from-white/90 via-[#F8FAFC]/85 to-[#F1F5F9]/95 pointer-events-none" />
 
         <div className="relative max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-5">
-          <div className="inline-flex items-center space-x-2 px-3.5 py-1 rounded-md bg-[#F3EADA] border border-[#DFB25A]/50 text-xs font-bold text-[#793A27] tracking-wider uppercase">
+          <div className="inline-flex items-center space-x-2 px-3.5 py-1 rounded-md bg-[#F1F5F9] border border-[#DFB25A]/50 text-xs font-bold text-[#793A27] tracking-wider uppercase">
             <span>महाअभियान • प्रकल्प 2</span>
           </div>
 
@@ -96,7 +96,7 @@ export const GauSevaAbhiyanView: React.FC<GauSevaAbhiyanViewProps> = ({ onOpenDo
             </button>
             <Link
               to="/mahabhiyan"
-              className="px-6 py-3 bg-[#FAF7F2] hover:bg-[#F3EADA] text-[#5B2A1B] font-semibold text-sm rounded-md transition-all border border-[#E7D7C4]"
+              className="px-6 py-3 bg-[#F8FAFC] hover:bg-[#F1F5F9] text-[#5B2A1B] font-semibold text-sm rounded-md transition-all border border-[#E2E8F0]"
             >
               ← सभी 6 महाअभियान देखें
             </Link>
@@ -107,22 +107,22 @@ export const GauSevaAbhiyanView: React.FC<GauSevaAbhiyanViewProps> = ({ onOpenDo
       {/* 2. STATS & KEY OBJECTIVES */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
-          <div className="p-5 bg-[#FFFDF9] rounded-xl border border-[#E7D7C4] text-center shadow-xs">
+          <div className="p-5 bg-white rounded-xl border border-[#E2E8F0] text-center shadow-xs">
             <span className="text-2xl sm:text-3xl font-serif font-bold text-[#5B2A1B]">100%</span>
             <p className="text-xs font-semibold text-[#793A27] mt-1">देशी गोवंश संरक्षण</p>
             <p className="text-[11px] text-[#793A27]/80 mt-0.5">गिर, साहीवाल व थारपारकर संवर्धन</p>
           </div>
-          <div className="p-5 bg-[#FFFDF9] rounded-xl border border-[#E7D7C4] text-center shadow-xs">
+          <div className="p-5 bg-white rounded-xl border border-[#E2E8F0] text-center shadow-xs">
             <span className="text-2xl sm:text-3xl font-serif font-bold text-[#265B33]">365 दिन</span>
             <p className="text-xs font-semibold text-[#793A27] mt-1">नित्य हरा चारा व आहार</p>
             <p className="text-[11px] text-[#793A27]/80 mt-0.5">प्राकृतिक पौष्टिक पोषण</p>
           </div>
-          <div className="p-5 bg-[#FFFDF9] rounded-xl border border-[#E7D7C4] text-center shadow-xs">
+          <div className="p-5 bg-white rounded-xl border border-[#E2E8F0] text-center shadow-xs">
             <span className="text-2xl sm:text-3xl font-serif font-bold text-[#5B2A1B]">24x7</span>
             <p className="text-xs font-semibold text-[#793A27] mt-1">चिकित्सीय देखरेख</p>
             <p className="text-[11px] text-[#793A27]/80 mt-0.5">घायल व वृद्ध गौ प्राथमिक उपचार</p>
           </div>
-          <div className="p-5 bg-[#FFFDF9] rounded-xl border border-[#E7D7C4] text-center shadow-xs">
+          <div className="p-5 bg-white rounded-xl border border-[#E2E8F0] text-center shadow-xs">
             <span className="text-2xl sm:text-3xl font-serif font-bold text-[#265B33]">पंचगव्य</span>
             <p className="text-xs font-semibold text-[#793A27] mt-1">प्राकृतिक कृषि संवर्धन</p>
             <p className="text-[11px] text-[#793A27]/80 mt-0.5">जीवामृत व जैविक खाद निर्माण</p>
@@ -132,7 +132,7 @@ export const GauSevaAbhiyanView: React.FC<GauSevaAbhiyanViewProps> = ({ onOpenDo
 
       {/* 3. DETAILED NARRATIVE & SPIRITUAL REASON */}
       <section className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
-        <div className="bg-[#FAF7F2] p-6 sm:p-8 rounded-2xl border border-[#E7D7C4] shadow-xs space-y-4">
+        <div className="bg-[#F8FAFC] p-6 sm:p-8 rounded-2xl border border-[#E2E8F0] shadow-xs space-y-4">
           <h2 className="font-serif text-2xl sm:text-3xl font-bold text-[#5B2A1B]">
             गौ सेवा महाअभियान का लक्ष्य एवं संकल्प
           </h2>
@@ -170,13 +170,13 @@ export const GauSevaAbhiyanView: React.FC<GauSevaAbhiyanViewProps> = ({ onOpenDo
               key={tier.id}
               className={`rounded-2xl p-6 flex flex-col justify-between border transition-all ${
                 tier.popular
-                  ? 'bg-[#FFFDF9] border-[#5B2A1B] shadow-md ring-2 ring-[#DFB25A]/40'
-                  : 'bg-[#FFFDF9] border-[#E7D7C4] shadow-xs hover:shadow-md'
+                  ? 'bg-white border-[#5B2A1B] shadow-md ring-2 ring-[#DFB25A]/40'
+                  : 'bg-white border-[#E2E8F0] shadow-xs hover:shadow-md'
               }`}
             >
               <div className="space-y-3">
                 {tier.popular && (
-                  <span className="inline-block px-2.5 py-0.5 rounded bg-[#F3EADA] border border-[#DFB25A]/50 text-[#793A27] text-[11px] font-bold uppercase tracking-wide">
+                  <span className="inline-block px-2.5 py-0.5 rounded bg-[#F1F5F9] border border-[#DFB25A]/50 text-[#793A27] text-[11px] font-bold uppercase tracking-wide">
                     सर्वाधिक समर्पित सेवा
                   </span>
                 )}
@@ -205,31 +205,31 @@ export const GauSevaAbhiyanView: React.FC<GauSevaAbhiyanViewProps> = ({ onOpenDo
 
       {/* 5. DIRECT BANK TRANSFER & CONTACT */}
       <section className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="bg-[#FAF7F2] rounded-2xl p-6 sm:p-8 border border-[#E7D7C4] space-y-4">
+        <div className="bg-[#F8FAFC] rounded-2xl p-6 sm:p-8 border border-[#E2E8F0] space-y-4">
           <div className="flex items-center space-x-2 text-[#5B2A1B] font-serif font-bold text-lg">
             <ShieldCheck className="w-5 h-5 text-[#265B33]" />
             <span>अधिकृत संस्था बैंक खाता विवरण (Official Trust Account)</span>
           </div>
           <div className="flex flex-col md:flex-row gap-4 items-center">
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs flex-1 w-full">
-              <div className="p-3 bg-[#FFFDF9] rounded-lg border border-[#E7D7C4]">
+              <div className="p-3 bg-white rounded-lg border border-[#E2E8F0]">
                 <span className="text-[#793A27]/80 block">खाता धारक (Account Name):</span>
                 <strong className="text-[#5B2A1B] text-sm">{siteConfig.payment.accountHolder}</strong>
               </div>
-              <div className="p-3 bg-[#FFFDF9] rounded-lg border border-[#E7D7C4]">
+              <div className="p-3 bg-white rounded-lg border border-[#E2E8F0]">
                 <span className="text-[#793A27]/80 block">बैंक (Bank):</span>
                 <strong className="text-[#5B2A1B] text-sm">{siteConfig.payment.bank}</strong>
               </div>
-              <div className="p-3 bg-[#FFFDF9] rounded-lg border border-[#E7D7C4]">
+              <div className="p-3 bg-white rounded-lg border border-[#E2E8F0]">
                 <span className="text-[#793A27]/80 block">खाता संख्या (Account Number):</span>
                 <strong className="text-[#5B2A1B] text-sm font-mono">{siteConfig.payment.accountNumber}</strong>
               </div>
-              <div className="p-3 bg-[#FFFDF9] rounded-lg border border-[#E7D7C4]">
+              <div className="p-3 bg-white rounded-lg border border-[#E2E8F0]">
                 <span className="text-[#793A27]/80 block">IFSC कोड:</span>
                 <strong className="text-[#5B2A1B] text-sm font-mono">{siteConfig.payment.ifsc}</strong>
               </div>
             </div>
-            <div className="p-3 bg-[#FFFDF9] rounded-xl border border-[#E7D7C4] text-center flex-shrink-0 shadow-2xs space-y-2 max-w-[230px]">
+            <div className="p-3 bg-white rounded-xl border border-[#E2E8F0] text-center flex-shrink-0 shadow-2xs space-y-2 max-w-[230px]">
               <div className="flex flex-wrap justify-center gap-1">
                 {gauTiers.map((t) => (
                   <button
@@ -239,7 +239,7 @@ export const GauSevaAbhiyanView: React.FC<GauSevaAbhiyanViewProps> = ({ onOpenDo
                     className={`px-1.5 py-0.5 text-[10px] font-bold rounded cursor-pointer transition-colors ${
                       selectedQrAmount === t.amount
                         ? 'bg-[#5B2A1B] text-[#FAF7F2]'
-                        : 'bg-[#FAF7F2] text-[#5B2A1B] border border-[#E7D7C4] hover:bg-[#F3EADA]'
+                        : 'bg-[#F8FAFC] text-[#5B2A1B] border border-[#E2E8F0] hover:bg-[#F1F5F9]'
                     }`}
                   >
                     ₹{t.amount.toLocaleString('en-IN')}

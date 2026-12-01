@@ -257,7 +257,7 @@ export const MembershipView: React.FC<MembershipViewProps> = () => {
   };
 
   return (
-    <div className="bg-[#FAF7F2] min-h-screen text-[#2D2421]">
+    <div className="bg-[#F8FAFC] min-h-screen text-[#2D2421]">
       {/* Hero Banner */}
       <section className="relative bg-gradient-to-b from-[#3E1B10] via-[#5B2A1B] to-[#793A27] text-white py-14 sm:py-20 px-4 sm:px-6 lg:px-8 border-b-4 border-[#DFB25A]">
         <div className="max-w-4xl mx-auto text-center relative z-10">
@@ -325,7 +325,7 @@ export const MembershipView: React.FC<MembershipViewProps> = () => {
                 )}
               </p>
 
-              <div className="mt-5 inline-block bg-[#FAF7F2] py-2 px-5 rounded-lg border border-[#E7D7C4] text-xs font-semibold text-[#5B2A1B]">
+              <div className="mt-5 inline-block bg-[#F8FAFC] py-2 px-5 rounded-lg border border-[#E2E8F0] text-xs font-semibold text-[#5B2A1B]">
                 पंजीकरण क्रमांक (Registration ID):{' '}
                 <span className="font-mono text-sm font-bold text-[#194023]">{registrationId}</span>
               </div>
@@ -341,7 +341,7 @@ export const MembershipView: React.FC<MembershipViewProps> = () => {
 
                 <Link
                   to="/"
-                  className="px-5 py-2.5 bg-[#FAF7F2] text-[#5B2A1B] border border-[#5B2A1B]/40 hover:bg-[#ECE4D6] rounded-lg font-semibold text-sm transition-all cursor-pointer"
+                  className="px-5 py-2.5 bg-[#F8FAFC] text-[#5B2A1B] border border-[#5B2A1B]/40 hover:bg-[#F1F5F9] rounded-lg font-semibold text-sm transition-all cursor-pointer"
                 >
                   मुख्य पृष्ठ पर जाएँ
                 </Link>
@@ -352,7 +352,7 @@ export const MembershipView: React.FC<MembershipViewProps> = () => {
           /* Enrollment Form */
           <div className="space-y-8">
             {/* Free Membership Guarantee Card */}
-            <div className="bg-gradient-to-r from-[#FFFDF9] via-[#FAF4E8] to-[#FFFDF9] border border-[#DFB25A]/60 rounded-xl p-5 shadow-xs flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div className="bg-gradient-to-r from-white via-[#F8FAFC] to-white border border-[#DFB25A]/60 rounded-xl p-5 shadow-xs flex flex-col sm:flex-row items-center justify-between gap-4">
               <div className="flex items-center space-x-3.5">
                 <div className="w-12 h-12 rounded-full bg-[#DFB25A]/20 border border-[#DFB25A] flex items-center justify-center flex-shrink-0 text-[#B34909]">
                   <Heart className="w-6 h-6 fill-current" />
@@ -376,11 +376,11 @@ export const MembershipView: React.FC<MembershipViewProps> = () => {
             {/* Registration Form */}
             <form
               onSubmit={handleSubmit}
-              className="bg-white rounded-2xl border border-[#E7D7C4] shadow-sm p-6 sm:p-10 space-y-8"
+              className="bg-white rounded-2xl border border-[#E2E8F0] shadow-sm p-6 sm:p-10 space-y-8"
             >
               {/* Section 1: Personal Details */}
               <div>
-                <div className="flex items-center space-x-2.5 pb-3 border-b border-[#E7D7C4]">
+                <div className="flex items-center space-x-2.5 pb-3 border-b border-[#E2E8F0]">
                   <User className="w-5 h-5 text-[#5B2A1B]" />
                   <h3 className="font-serif font-bold text-lg text-[#5B2A1B]">
                     1. व्यक्तिगत विवरण (Personal Details)
@@ -407,8 +407,8 @@ export const MembershipView: React.FC<MembershipViewProps> = () => {
                         }
                       }}
                       placeholder="उदा. राहुल शर्मा"
-                      className={`w-full px-3.5 py-2.5 text-sm rounded-lg border bg-[#FAF7F2]/60 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#5B2A1B] transition-all ${
-                        errors.fullName ? 'border-red-500' : 'border-[#E7D7C4]'
+                      className={`w-full px-3.5 py-2.5 text-sm rounded-lg border bg-[#F8FAFC]/60 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#5B2A1B] transition-all ${
+                        errors.fullName ? 'border-red-500' : 'border-[#E2E8F0]'
                       }`}
                     />
                     {errors.fullName && (
@@ -438,8 +438,8 @@ export const MembershipView: React.FC<MembershipViewProps> = () => {
                         }
                       }}
                       placeholder="उदा. श्री रामेश्वर शर्मा"
-                      className={`w-full px-3.5 py-2.5 text-sm rounded-lg border bg-[#FAF7F2]/60 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#5B2A1B] transition-all ${
-                        errors.guardianName ? 'border-red-500' : 'border-[#E7D7C4]'
+                      className={`w-full px-3.5 py-2.5 text-sm rounded-lg border bg-[#F8FAFC]/60 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#5B2A1B] transition-all ${
+                        errors.guardianName ? 'border-red-500' : 'border-[#E2E8F0]'
                       }`}
                     />
                     {errors.guardianName && (
@@ -464,7 +464,7 @@ export const MembershipView: React.FC<MembershipViewProps> = () => {
                           className={`py-2 text-xs font-semibold rounded-lg border transition-all cursor-pointer ${
                             gender === g
                               ? 'bg-[#5B2A1B] text-[#FAF7F2] border-[#5B2A1B]'
-                              : 'bg-[#FAF7F2] text-[#3E2B23] border-[#E7D7C4] hover:bg-[#EAE3D2]'
+                              : 'bg-[#F8FAFC] text-[#3E2B23] border-[#E2E8F0] hover:bg-[#F1F5F9]'
                           }`}
                         >
                           {g}
@@ -483,7 +483,7 @@ export const MembershipView: React.FC<MembershipViewProps> = () => {
                       value={dob}
                       onChange={(e) => setDob(e.target.value)}
                       placeholder="उदा. 25 वर्ष अथवा 15/08/1995"
-                      className="w-full px-3.5 py-2.5 text-sm rounded-lg border border-[#E7D7C4] bg-[#FAF7F2]/60 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#5B2A1B] transition-all"
+                      className="w-full px-3.5 py-2.5 text-sm rounded-lg border border-[#E2E8F0] bg-[#F8FAFC]/60 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#5B2A1B] transition-all"
                     />
                   </div>
 
@@ -510,8 +510,8 @@ export const MembershipView: React.FC<MembershipViewProps> = () => {
                           }
                         }}
                         placeholder="9876543210"
-                        className={`w-full pl-12 pr-3.5 py-2.5 text-sm rounded-lg border bg-[#FAF7F2]/60 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#5B2A1B] transition-all ${
-                          errors.phone ? 'border-red-500' : 'border-[#E7D7C4]'
+                        className={`w-full pl-12 pr-3.5 py-2.5 text-sm rounded-lg border bg-[#F8FAFC]/60 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#5B2A1B] transition-all ${
+                          errors.phone ? 'border-red-500' : 'border-[#E2E8F0]'
                         }`}
                       />
                     </div>
@@ -533,15 +533,15 @@ export const MembershipView: React.FC<MembershipViewProps> = () => {
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
                       placeholder="उदा. sevadaar@gmail.com"
-                      className="w-full px-3.5 py-2.5 text-sm rounded-lg border border-[#E7D7C4] bg-[#FAF7F2]/60 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#5B2A1B] transition-all"
+                      className="w-full px-3.5 py-2.5 text-sm rounded-lg border border-[#E2E8F0] bg-[#F8FAFC]/60 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#5B2A1B] transition-all"
                     />
                   </div>
                 </div>
               </div>
 
               {/* Section 2: Identity & Photo (Aadhaar Mandatory, Photo Optional) */}
-              <div className="bg-[#FAF7F2]/90 border border-[#E7D7C4] rounded-xl p-5 sm:p-6 space-y-5">
-                <div className="flex items-center space-x-2.5 pb-2 border-b border-[#E7D7C4]">
+              <div className="bg-[#F8FAFC]/90 border border-[#E2E8F0] rounded-xl p-5 sm:p-6 space-y-5">
+                <div className="flex items-center space-x-2.5 pb-2 border-b border-[#E2E8F0]">
                   <ShieldCheck className="w-5 h-5 text-[#265B33]" />
                   <div>
                     <h3 className="font-serif font-bold text-base sm:text-lg text-[#5B2A1B]">
@@ -575,7 +575,7 @@ export const MembershipView: React.FC<MembershipViewProps> = () => {
                       value={formatAadhaarDisplay(aadhaar)}
                       onChange={handleAadhaarChange}
                       placeholder="XXXX XXXX XXXX (12 अंक)"
-                      className={`w-full px-3.5 py-2.5 text-base font-mono font-semibold tracking-wider rounded-lg border bg-[#FAF7F2]/40 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#5B2A1B] transition-all ${
+                      className={`w-full px-3.5 py-2.5 text-base font-mono font-semibold tracking-wider rounded-lg border bg-[#F8FAFC]/40 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#5B2A1B] transition-all ${
                         errors.aadhaar ? 'border-red-500' : 'border-[#5B2A1B]/40'
                       }`}
                     />
@@ -594,7 +594,7 @@ export const MembershipView: React.FC<MembershipViewProps> = () => {
                   </div>
 
                   {/* Passport Photo: OPTIONAL */}
-                  <div className="bg-white p-4 rounded-xl border border-[#E7D7C4]">
+                  <div className="bg-white p-4 rounded-xl border border-[#E2E8F0]">
                     <div className="flex items-center justify-between mb-2">
                       <label className="text-xs font-bold text-[#3E1B10]">
                         पासपोर्ट साइज फोटो <span className="text-[#265B33]">(वैकल्पिक - Optional)</span>
@@ -609,7 +609,7 @@ export const MembershipView: React.FC<MembershipViewProps> = () => {
                     </p>
 
                     {photoPreview ? (
-                      <div className="flex items-center space-x-4 p-2 bg-[#FAF7F2] rounded-lg border border-[#DFB25A]/40">
+                      <div className="flex items-center space-x-4 p-2 bg-[#F8FAFC] rounded-lg border border-[#DFB25A]/40">
                         <img
                           src={photoPreview}
                           alt="Passport preview"
@@ -642,7 +642,7 @@ export const MembershipView: React.FC<MembershipViewProps> = () => {
                         />
                         <label
                           htmlFor="passport-photo-upload"
-                          className="flex flex-col items-center justify-center border-2 border-dashed border-[#DFB25A]/70 hover:border-[#5B2A1B] rounded-lg p-4 cursor-pointer bg-[#FAF7F2]/50 hover:bg-[#FAF7F2] transition-colors"
+                          className="flex flex-col items-center justify-center border-2 border-dashed border-[#DFB25A]/70 hover:border-[#5B2A1B] rounded-lg p-4 cursor-pointer bg-[#F8FAFC]/50 hover:bg-[#F8FAFC] transition-colors"
                         >
                           <Upload className="w-6 h-6 text-[#793A27] mb-1" />
                           <span className="text-xs font-semibold text-[#5B2A1B]">
@@ -660,7 +660,7 @@ export const MembershipView: React.FC<MembershipViewProps> = () => {
 
               {/* Section 3: Address Details */}
               <div>
-                <div className="flex items-center space-x-2.5 pb-3 border-b border-[#E7D7C4]">
+                <div className="flex items-center space-x-2.5 pb-3 border-b border-[#E2E8F0]">
                   <MapPin className="w-5 h-5 text-[#5B2A1B]" />
                   <h3 className="font-serif font-bold text-lg text-[#5B2A1B]">
                     3. स्थायी पता एवं स्थान (Address & Location)
@@ -676,7 +676,7 @@ export const MembershipView: React.FC<MembershipViewProps> = () => {
                     <select
                       value={stateName}
                       onChange={(e) => setStateName(e.target.value)}
-                      className="w-full px-3.5 py-2.5 text-sm rounded-lg border border-[#E7D7C4] bg-[#FAF7F2]/60 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#5B2A1B] transition-all cursor-pointer"
+                      className="w-full px-3.5 py-2.5 text-sm rounded-lg border border-[#E2E8F0] bg-[#F8FAFC]/60 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#5B2A1B] transition-all cursor-pointer"
                     >
                       {indianStates.map((st) => (
                         <option key={st} value={st}>
@@ -705,8 +705,8 @@ export const MembershipView: React.FC<MembershipViewProps> = () => {
                         }
                       }}
                       placeholder="उदा. गोरखपुर, अयोध्या, वाराणसी"
-                      className={`w-full px-3.5 py-2.5 text-sm rounded-lg border bg-[#FAF7F2]/60 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#5B2A1B] transition-all ${
-                        errors.district ? 'border-red-500' : 'border-[#E7D7C4]'
+                      className={`w-full px-3.5 py-2.5 text-sm rounded-lg border bg-[#F8FAFC]/60 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#5B2A1B] transition-all ${
+                        errors.district ? 'border-red-500' : 'border-[#E2E8F0]'
                       }`}
                     />
                     {errors.district && (
@@ -727,7 +727,7 @@ export const MembershipView: React.FC<MembershipViewProps> = () => {
                       value={tehsil}
                       onChange={(e) => setTehsil(e.target.value)}
                       placeholder="उदा. सदर"
-                      className="w-full px-3.5 py-2.5 text-sm rounded-lg border border-[#E7D7C4] bg-[#FAF7F2]/60 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#5B2A1B] transition-all"
+                      className="w-full px-3.5 py-2.5 text-sm rounded-lg border border-[#E2E8F0] bg-[#F8FAFC]/60 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#5B2A1B] transition-all"
                     />
                   </div>
 
@@ -750,8 +750,8 @@ export const MembershipView: React.FC<MembershipViewProps> = () => {
                         }
                       }}
                       placeholder="उदा. ग्राम-रामपुर, पो.-हरिहरपुर"
-                      className={`w-full px-3.5 py-2.5 text-sm rounded-lg border bg-[#FAF7F2]/60 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#5B2A1B] transition-all ${
-                        errors.address ? 'border-red-500' : 'border-[#E7D7C4]'
+                      className={`w-full px-3.5 py-2.5 text-sm rounded-lg border bg-[#F8FAFC]/60 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#5B2A1B] transition-all ${
+                        errors.address ? 'border-red-500' : 'border-[#E2E8F0]'
                       }`}
                     />
                     {errors.address && (
@@ -783,8 +783,8 @@ export const MembershipView: React.FC<MembershipViewProps> = () => {
                         }
                       }}
                       placeholder="273001"
-                      className={`w-full px-3.5 py-2.5 text-sm rounded-lg border bg-[#FAF7F2]/60 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#5B2A1B] transition-all ${
-                        errors.pincode ? 'border-red-500' : 'border-[#E7D7C4]'
+                      className={`w-full px-3.5 py-2.5 text-sm rounded-lg border bg-[#F8FAFC]/60 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#5B2A1B] transition-all ${
+                        errors.pincode ? 'border-red-500' : 'border-[#E2E8F0]'
                       }`}
                     />
                     {errors.pincode && (
@@ -799,7 +799,7 @@ export const MembershipView: React.FC<MembershipViewProps> = () => {
 
               {/* Section 4: Seva Preferences & Availability */}
               <div>
-                <div className="flex items-center space-x-2.5 pb-3 border-b border-[#E7D7C4]">
+                <div className="flex items-center space-x-2.5 pb-3 border-b border-[#E2E8F0]">
                   <Layers className="w-5 h-5 text-[#5B2A1B]" />
                   <h3 className="font-serif font-bold text-lg text-[#5B2A1B]">
                     4. सेवा प्रभाग एवं समय उपलब्धता (Seva Interest & Availability)
@@ -820,8 +820,8 @@ export const MembershipView: React.FC<MembershipViewProps> = () => {
                           onClick={() => toggleSeva(opt.label)}
                           className={`p-3 rounded-xl border text-left cursor-pointer transition-all flex items-start space-x-3 ${
                             isChecked
-                              ? 'bg-[#F4EDE1] border-[#5B2A1B] shadow-xs'
-                              : 'bg-white border-[#E7D7C4] hover:bg-[#FAF7F2]'
+                              ? 'bg-[#F1F5F9] border-[#5B2A1B] shadow-xs'
+                              : 'bg-white border-[#E2E8F0] hover:bg-[#F8FAFC]'
                           }`}
                         >
                           <input
@@ -855,7 +855,7 @@ export const MembershipView: React.FC<MembershipViewProps> = () => {
                     <select
                       value={availability}
                       onChange={(e) => setAvailability(e.target.value)}
-                      className="w-full px-3.5 py-2.5 text-sm rounded-lg border border-[#E7D7C4] bg-[#FAF7F2]/60 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#5B2A1B] transition-all cursor-pointer"
+                      className="w-full px-3.5 py-2.5 text-sm rounded-lg border border-[#E2E8F0] bg-[#F8FAFC]/60 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#5B2A1B] transition-all cursor-pointer"
                     >
                       <option value="प्रतिदिन (Daily)">प्रतिदिन (Daily)</option>
                       <option value="सप्ताहांत (शनिवार व रविवार)">सप्ताहांत (शनिवार व रविवार)</option>
@@ -874,14 +874,14 @@ export const MembershipView: React.FC<MembershipViewProps> = () => {
                       value={specialSkills}
                       onChange={(e) => setSpecialSkills(e.target.value)}
                       placeholder="उदा. ड्राइविंग, वीडियोग्राफी, संगीत, शिक्षक, वैद्य, खाना बनाना"
-                      className="w-full px-3.5 py-2.5 text-sm rounded-lg border border-[#E7D7C4] bg-[#FAF7F2]/60 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#5B2A1B] transition-all"
+                      className="w-full px-3.5 py-2.5 text-sm rounded-lg border border-[#E2E8F0] bg-[#F8FAFC]/60 focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#5B2A1B] transition-all"
                     />
                   </div>
                 </div>
               </div>
 
               {/* Section 5: Sewadaar Pledge */}
-              <div className="bg-[#FAF7F2] p-5 rounded-xl border border-[#DFB25A]/60">
+              <div className="bg-[#F8FAFC] p-5 rounded-xl border border-[#DFB25A]/60">
                 <div className="flex items-start space-x-3">
                   <input
                     type="checkbox"
@@ -936,7 +936,7 @@ export const MembershipView: React.FC<MembershipViewProps> = () => {
 
         {/* Informational Guidance Section for Sewadaars */}
         <div className="mt-14 grid grid-cols-1 md:grid-cols-3 gap-6">
-          <div className="p-6 rounded-2xl bg-white border border-[#E7D7C4] shadow-xs">
+          <div className="p-6 rounded-2xl bg-white border border-[#E2E8F0] shadow-xs">
             <div className="w-10 h-10 rounded-full bg-[#DFB25A]/20 text-[#5B2A1B] flex items-center justify-center mb-4">
               <Heart className="w-5 h-5" />
             </div>
@@ -948,7 +948,7 @@ export const MembershipView: React.FC<MembershipViewProps> = () => {
             </p>
           </div>
 
-          <div className="p-6 rounded-2xl bg-white border border-[#E7D7C4] shadow-xs">
+          <div className="p-6 rounded-2xl bg-white border border-[#E2E8F0] shadow-xs">
             <div className="w-10 h-10 rounded-full bg-[#265B33]/20 text-[#265B33] flex items-center justify-center mb-4">
               <ShieldCheck className="w-5 h-5" />
             </div>
@@ -960,7 +960,7 @@ export const MembershipView: React.FC<MembershipViewProps> = () => {
             </p>
           </div>
 
-          <div className="p-6 rounded-2xl bg-white border border-[#E7D7C4] shadow-xs">
+          <div className="p-6 rounded-2xl bg-white border border-[#E2E8F0] shadow-xs">
             <div className="w-10 h-10 rounded-full bg-[#5B2A1B]/20 text-[#5B2A1B] flex items-center justify-center mb-4">
               <BadgeCheck className="w-5 h-5" />
             </div>

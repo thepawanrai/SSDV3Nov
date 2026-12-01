@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 
-const MIN_DISPLAY_MS = 2800;
-const MAX_WAIT_MS = 4500;
+const MIN_DISPLAY_MS = 4500;
+const MAX_WAIT_MS = 6000;
 const FADE_OUT_MS = 500;
 
 export const Preloader: React.FC = () => {
@@ -65,7 +65,7 @@ export const Preloader: React.FC = () => {
     <div
       role="status"
       aria-label="सत्य सनातन धाम लोड हो रहा है"
-      className={`fixed inset-0 z-[100] bg-white flex items-center justify-center transition-opacity duration-500 ease-out ${
+      className={`fixed inset-0 z-[100] bg-[#fdfdfd] flex items-center justify-center transition-opacity duration-500 ease-out ${
         fadingOut ? 'opacity-0 pointer-events-none' : 'opacity-100'
       }`}
     >

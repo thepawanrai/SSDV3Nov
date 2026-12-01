@@ -16,16 +16,16 @@
   --color-ssd-gold-light: #F3EADA;
   --color-ssd-gold-dark: #C49033;
   
-  --color-ssd-cream: #FAF7F2;
-  --color-ssd-card: #FFFDF9;
-  --color-ssd-cream-dark: #F3EADA;
+  --color-ssd-cream: #F8FAFC;
+  --color-ssd-card: #FFFFFF;
+  --color-ssd-cream-dark: #F1F5F9;
   
   --color-ssd-forest: #265B33;
   --color-ssd-forest-dark: #194023;
   --color-ssd-forest-light: #367847;
   
   --color-ssd-earth: #2D2421;
-  --color-ssd-sand: #E7D7C4;
+  --color-ssd-sand: #E2E8F0;
 }
 
 @layer base {
@@ -37,7 +37,7 @@
   }
 
   body {
-    background-color: #FAF7F2;
+    background-color: #F8FAFC;
     color: #2D2421;
     overflow-x: clip;
     max-width: 100%;
@@ -48,9 +48,9 @@
   }
 }
 
-/* Subtle warm sandstone hairline pattern */
+/* Subtle polar slate hairline pattern */
 .border-pattern {
-  background-image: repeating-linear-gradient(45deg, #E7D7C4 0, #E7D7C4 2px, transparent 0, transparent 8px);
+  background-image: repeating-linear-gradient(45deg, #E2E8F0 0, #E2E8F0 2px, transparent 0, transparent 8px);
 }
 
 @keyframes marquee {

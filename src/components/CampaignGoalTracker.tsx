@@ -89,7 +89,7 @@ export const CAMPAIGN_GOALS: CampaignGoal[] = [
     ],
     accentGradient: 'from-[#5B2A1B] via-[#481E13] to-[#3E1B10]',
     barGradient: 'from-[#DFB25A] via-[#B34909] to-[#5B2A1B]',
-    badgeBg: 'bg-[#F4EDE1]',
+    badgeBg: 'bg-[#F1F5F9]',
     badgeText: 'text-[#5B2A1B]'
   },
   {
@@ -116,7 +116,7 @@ export const CAMPAIGN_GOALS: CampaignGoal[] = [
     ],
     accentGradient: 'from-[#793A27] via-[#5B2A1B] to-[#3E1B10]',
     barGradient: 'from-[#DFB25A] via-[#793A27] to-[#3E1B10]',
-    badgeBg: 'bg-[#F3EADA]',
+    badgeBg: 'bg-[#F1F5F9]',
     badgeText: 'text-[#5B2A1B]'
   }
 ];
@@ -190,10 +190,10 @@ export const CampaignGoalTracker: React.FC<CampaignGoalTrackerProps> = ({
 
   return (
     <div
-      className={`bg-[#FFFDF9] rounded-2xl border border-[#E7D7C4] shadow-sm overflow-hidden font-sans transition-all duration-300 ${className}`}
+      className={`bg-white rounded-2xl border border-[#E2E8F0] shadow-sm overflow-hidden font-sans transition-all duration-300 ${className}`}
     >
       {/* Top Banner / Campaign Switcher */}
-      <div className="bg-[#FAF7F2] border-b border-[#E7D7C4] px-4 py-3 sm:px-6">
+      <div className="bg-[#F8FAFC] border-b border-[#E2E8F0] px-4 py-3 sm:px-6">
         <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
           <div className="flex items-center space-x-2">
             <span className="flex h-2.5 w-2.5 relative">
@@ -218,7 +218,7 @@ export const CampaignGoalTracker: React.FC<CampaignGoalTrackerProps> = ({
                   className={`px-3 py-1.5 text-xs font-semibold rounded-lg transition-all cursor-pointer flex items-center space-x-1.5 ${
                     isActive
                       ? 'bg-[#5B2A1B] text-[#FAF7F2] shadow-xs'
-                      : 'bg-[#FFFDF9] text-[#3E2B23] hover:bg-[#F3EADA] border border-[#E7D7C4]'
+                      : 'bg-white text-[#3E2B23] hover:bg-[#F1F5F9] border border-[#E2E8F0]'
                   }`}
                 >
                   {camp.iconType === 'tree' && <TreeDeciduous className="w-3.5 h-3.5" />}
@@ -258,7 +258,7 @@ export const CampaignGoalTracker: React.FC<CampaignGoalTrackerProps> = ({
           </div>
 
           {/* Donors Count Card */}
-          <div className="flex sm:flex-col items-center sm:items-end justify-between bg-[#FAF7F2] p-3 sm:p-3.5 rounded-xl border border-[#E7D7C4] shrink-0">
+          <div className="flex sm:flex-col items-center sm:items-end justify-between bg-[#F8FAFC] p-3 sm:p-3.5 rounded-xl border border-[#E2E8F0] shrink-0">
             <div className="flex items-center space-x-2 text-[#793A27]/80 text-xs">
               <Users className="w-4 h-4 text-[#793A27]" />
               <span>समर्पित सेवाधारी</span>
@@ -276,7 +276,7 @@ export const CampaignGoalTracker: React.FC<CampaignGoalTrackerProps> = ({
         {/* 4-Stat Metric Counter Grid */}
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
           {/* 1. Raised */}
-          <div className="p-3.5 sm:p-4 rounded-xl bg-gradient-to-br from-[#FFFDF9] to-[#FAF7F2] border border-[#E7D7C4] shadow-2xs space-y-1">
+          <div className="p-3.5 sm:p-4 rounded-xl bg-gradient-to-br from-white to-[#F8FAFC] border border-[#E2E8F0] shadow-2xs space-y-1">
             <span className="text-[11px] font-medium text-[#793A27]/80 block">
               प्राप्त सहयोग (Raised)
             </span>
@@ -289,7 +289,7 @@ export const CampaignGoalTracker: React.FC<CampaignGoalTrackerProps> = ({
           </div>
 
           {/* 2. Target Goal */}
-          <div className="p-3.5 sm:p-4 rounded-xl bg-[#FAF7F2] border border-[#E7D7C4] shadow-2xs space-y-1">
+          <div className="p-3.5 sm:p-4 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] shadow-2xs space-y-1">
             <div className="flex items-center justify-between text-[11px] font-medium text-[#793A27]/80">
               <span>संकल्प लक्ष्य (Target Goal)</span>
               <Target className="w-3.5 h-3.5 text-[#793A27]" />
@@ -303,7 +303,7 @@ export const CampaignGoalTracker: React.FC<CampaignGoalTrackerProps> = ({
           </div>
 
           {/* 3. Progress Percentage */}
-          <div className="p-3.5 sm:p-4 rounded-xl bg-[#FAF7F2] border border-[#E7D7C4] shadow-2xs space-y-1">
+          <div className="p-3.5 sm:p-4 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] shadow-2xs space-y-1">
             <span className="text-[11px] font-medium text-[#793A27]/80 block">
               प्रगति (Completion)
             </span>
@@ -316,7 +316,7 @@ export const CampaignGoalTracker: React.FC<CampaignGoalTrackerProps> = ({
           </div>
 
           {/* 4. Remaining to Goal */}
-          <div className="p-3.5 sm:p-4 rounded-xl bg-[#FAF7F2] border border-[#E7D7C4] shadow-2xs space-y-1">
+          <div className="p-3.5 sm:p-4 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] shadow-2xs space-y-1">
             <div className="flex items-center justify-between text-[11px] font-medium text-[#793A27]/80">
               <span>शेष सहयोग (Needed)</span>
               <Flag className="w-3.5 h-3.5 text-[#793A27]/60" />
@@ -346,7 +346,7 @@ export const CampaignGoalTracker: React.FC<CampaignGoalTrackerProps> = ({
           {/* The Progress Bar Container */}
           <div className="relative">
             {/* Background Track */}
-            <div className="w-full h-5 sm:h-6 bg-[#F3EADA] rounded-full p-1 overflow-hidden shadow-inner border border-[#E7D7C4]">
+            <div className="w-full h-5 sm:h-6 bg-[#F1F5F9] rounded-full p-1 overflow-hidden shadow-inner border border-[#E2E8F0]">
               {/* Animated Gradient Fill Bar */}
               <div
                 className={`h-full rounded-full bg-gradient-to-r ${activeCampaign.barGradient} transition-all duration-1000 ease-out relative overflow-hidden flex items-center justify-end pr-2`}
@@ -370,7 +370,7 @@ export const CampaignGoalTracker: React.FC<CampaignGoalTrackerProps> = ({
           </div>
 
           {/* Milestone Checkpoints (25%, 50%, 75%, 100%) */}
-          <div className="grid grid-cols-4 text-center text-[10px] sm:text-xs text-[#793A27]/80 pt-1 font-medium border-t border-[#E7D7C4]">
+          <div className="grid grid-cols-4 text-center text-[10px] sm:text-xs text-[#793A27]/80 pt-1 font-medium border-t border-[#E2E8F0]">
             <div className="text-left border-l-2 border-[#265B33] pl-1.5">
               <span className="text-[#3E2B23] font-bold block">प्रारंभ</span>
               <span className="text-[9px] text-[#793A27]/80">संकल्प आरंभ</span>
@@ -391,7 +391,7 @@ export const CampaignGoalTracker: React.FC<CampaignGoalTrackerProps> = ({
         </div>
 
         {/* Motivational Impact Banner & One-Click Contribution Tiers */}
-        <div className="p-4 rounded-xl bg-[#FAF7F2] border border-[#E7D7C4] flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div className="p-4 rounded-xl bg-[#F8FAFC] border border-[#E2E8F0] flex flex-col md:flex-row md:items-center justify-between gap-4">
           <div className="space-y-1">
             <div className="flex items-center space-x-1.5 text-xs font-bold text-[#5B2A1B]">
               <span>संकल्प पूर्णता में आपका पावन सहयोग:</span>
@@ -414,7 +414,7 @@ export const CampaignGoalTracker: React.FC<CampaignGoalTrackerProps> = ({
                 className={`px-3 py-1.5 rounded-lg text-xs font-bold transition-all cursor-pointer flex items-center space-x-1 ${
                   tier.highlight
                     ? 'bg-[#5B2A1B] text-[#FAF7F2] shadow-xs hover:bg-[#3E1B10]'
-                    : 'bg-[#FFFDF9] text-[#5B2A1B] border border-[#E7D7C4] hover:bg-[#F3EADA]'
+                    : 'bg-white text-[#5B2A1B] border border-[#E2E8F0] hover:bg-[#F1F5F9]'
                 }`}
               >
                 <span>{tier.label}</span>
@@ -425,7 +425,7 @@ export const CampaignGoalTracker: React.FC<CampaignGoalTrackerProps> = ({
         </div>
 
         {/* Live Recent Contributors Ticker (Social Proof) */}
-        <div className="pt-2 border-t border-[#E7D7C4] flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-[#793A27]/80">
+        <div className="pt-2 border-t border-[#E2E8F0] flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-[#793A27]/80">
           <div className="flex items-center space-x-2">
             <span className="text-[11px] font-semibold text-[#5B2A1B] flex items-center gap-1">
               <Check className="w-3.5 h-3.5 text-[#265B33] stroke-[3]" />

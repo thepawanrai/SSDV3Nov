@@ -124,14 +124,14 @@ export const SevaDetailPage: React.FC = () => {
       </div>
 
       {/* Main Seva Banner / Header Card */}
-      <div className="bg-[#FFFDF9] rounded-2xl border border-[#E7D7C4] shadow-xs overflow-hidden grid grid-cols-1 md:grid-cols-12">
-        <div className="md:col-span-5 bg-[#FAF7F2] p-6 sm:p-8 flex flex-col justify-between border-b md:border-b-0 md:border-r border-[#E7D7C4]">
+      <div className="bg-white rounded-2xl border border-[#E2E8F0] shadow-xs overflow-hidden grid grid-cols-1 md:grid-cols-12">
+        <div className="md:col-span-5 bg-[#F8FAFC] p-6 sm:p-8 flex flex-col justify-between border-b md:border-b-0 md:border-r border-[#E2E8F0]">
           <div className="space-y-4">
-            <span className="text-xs font-bold text-[#793A27] bg-[#F4EDE1] border border-[#DFB25A]/50 px-2.5 py-1 rounded shadow-2xs inline-block">
+            <span className="text-xs font-bold text-[#793A27] bg-[#F1F5F9] border border-[#DFB25A]/50 px-2.5 py-1 rounded shadow-2xs inline-block">
               {seva.categoryHindi}
             </span>
 
-            <div className="w-20 h-20 rounded-full bg-[#FFFDF9] p-2 border border-[#E7D7C4] flex items-center justify-center shadow-xs">
+            <div className="w-20 h-20 rounded-full bg-white p-2 border border-[#E2E8F0] flex items-center justify-center shadow-xs">
               <img
                 src="/ssd-logo-transparent.png"
                 alt="Satya Sanatan Dham Crest"
@@ -152,7 +152,7 @@ export const SevaDetailPage: React.FC = () => {
             </div>
           </div>
 
-          <div className="pt-6 border-t border-[#E7D7C4] space-y-2">
+          <div className="pt-6 border-t border-[#E2E8F0] space-y-2">
             <span className="text-xs text-[#793A27]/80 block">निर्धारित सहयोग राशि:</span>
             <div className="font-serif text-2xl sm:text-3xl font-bold text-[#793A27]">
               {seva.amountDisplay || 'योगदान राशि के लिए संपर्क करें'}
@@ -177,7 +177,7 @@ export const SevaDetailPage: React.FC = () => {
               </p>
             </div>
 
-            <div className="p-4 bg-[#FAF7F2] rounded-xl border border-[#E7D7C4] space-y-1.5">
+            <div className="p-4 bg-[#F8FAFC] rounded-xl border border-[#E2E8F0] space-y-1.5">
               <h3 className="font-bold text-xs uppercase tracking-wider text-[#793A27]">
                 यह सेवा किसमें सहायक होगी? (Purpose)
               </h3>
@@ -187,11 +187,11 @@ export const SevaDetailPage: React.FC = () => {
             </div>
 
             <div className="grid grid-cols-2 gap-3 text-xs pt-1">
-              <div className="p-3 bg-[#FFFDF9] rounded border border-[#E7D7C4]">
+              <div className="p-3 bg-white rounded border border-[#E2E8F0]">
                 <span className="text-[#793A27]/80 block text-[11px]">आयोजन केंद्र:</span>
                 <strong className="text-[#5B2A1B]">सत्य सनातन धाम</strong>
               </div>
-              <div className="p-3 bg-[#FFFDF9] rounded border border-[#E7D7C4]">
+              <div className="p-3 bg-white rounded border border-[#E2E8F0]">
                 <span className="text-[#793A27]/80 block text-[11px]">स्थान:</span>
                 <strong className="text-[#5B2A1B]">पासुन, मौदहा (हमीरपुर)</strong>
               </div>
@@ -199,7 +199,7 @@ export const SevaDetailPage: React.FC = () => {
           </div>
 
           {/* Social Share & Direct WhatsApp CTAs */}
-          <div className="pt-4 border-t border-[#E7D7C4] flex flex-wrap items-center justify-between gap-3">
+          <div className="pt-4 border-t border-[#E2E8F0] flex flex-wrap items-center justify-between gap-3">
             <a
               href={whatsappDirectQuery}
               target="_blank"
@@ -214,7 +214,7 @@ export const SevaDetailPage: React.FC = () => {
               href={whatsappShareUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="px-3.5 py-2 bg-[#FFFDF9] border border-[#E7D7C4] text-[#5B2A1B] text-xs font-semibold rounded hover:bg-[#F3EADA] flex items-center space-x-1"
+              className="px-3.5 py-2 bg-white border border-[#E2E8F0] text-[#5B2A1B] text-xs font-semibold rounded hover:bg-[#F1F5F9] flex items-center space-x-1"
             >
               <Share2 className="w-3.5 h-3.5 text-[#793A27]" />
               <span>सेवा साझा करें</span>
@@ -224,7 +224,7 @@ export const SevaDetailPage: React.FC = () => {
       </div>
 
       {/* Step 1 & Step 2 Contribution & Payment Section */}
-      <div className="bg-[#FFFDF9] rounded-2xl p-6 sm:p-10 border border-[#E7D7C4] shadow-xs space-y-8">
+      <div className="bg-white rounded-2xl p-6 sm:p-10 border border-[#E2E8F0] shadow-xs space-y-8">
         <div>
           <span className="inline-block text-xs font-bold uppercase tracking-wider text-[#793A27] mb-2 sm:mb-2.5">
             सेवा समर्पण प्रक्रिया
@@ -238,7 +238,7 @@ export const SevaDetailPage: React.FC = () => {
         </div>
 
         {/* Step 1: Bank & UPI Credentials */}
-        <div className="bg-[#FAF7F2] p-5 sm:p-6 rounded-xl border border-[#E7D7C4] space-y-4">
+        <div className="bg-[#F8FAFC] p-5 sm:p-6 rounded-xl border border-[#E2E8F0] space-y-4">
           <div className="flex items-center space-x-2 text-[#265B33]">
             <ShieldCheck className="w-5 h-5 text-[#265B33]" />
             <h3 className="font-serif font-bold text-base sm:text-lg text-[#5B2A1B]">
@@ -266,7 +266,7 @@ export const SevaDetailPage: React.FC = () => {
 
           {/* Interactive Copy Rows */}
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
-            <div className="p-3 bg-[#FFFDF9] rounded-lg border border-[#E7D7C4] flex items-center justify-between">
+            <div className="p-3 bg-white rounded-lg border border-[#E2E8F0] flex items-center justify-between">
               <div>
                 <span className="text-[11px] text-[#793A27]/80 block">खाता संख्या:</span>
                 <span className="font-mono text-sm font-bold text-[#5B2A1B]">
@@ -276,13 +276,13 @@ export const SevaDetailPage: React.FC = () => {
               <button
                 type="button"
                 onClick={() => handleCopy(siteConfig.payment.accountNumber, 'acc')}
-                className="px-2 py-1 bg-[#FAF7F2] hover:bg-[#F3EADA] border border-[#E7D7C4] rounded text-[11px] font-semibold text-[#5B2A1B] cursor-pointer"
+                className="px-2 py-1 bg-[#F8FAFC] hover:bg-[#F1F5F9] border border-[#E2E8F0] rounded text-[11px] font-semibold text-[#5B2A1B] cursor-pointer"
               >
                 {copiedField === 'acc' ? 'कॉपी हुआ!' : 'कॉपी'}
               </button>
             </div>
 
-            <div className="p-3 bg-[#FFFDF9] rounded-lg border border-[#E7D7C4] flex items-center justify-between">
+            <div className="p-3 bg-white rounded-lg border border-[#E2E8F0] flex items-center justify-between">
               <div>
                 <span className="text-[11px] text-[#793A27]/80 block">IFSC Code:</span>
                 <span className="font-mono text-sm font-bold text-[#5B2A1B]">
@@ -292,7 +292,7 @@ export const SevaDetailPage: React.FC = () => {
               <button
                 type="button"
                 onClick={() => handleCopy(siteConfig.payment.ifsc, 'ifsc')}
-                className="px-2 py-1 bg-[#FAF7F2] hover:bg-[#F3EADA] border border-[#E7D7C4] rounded text-[11px] font-semibold text-[#5B2A1B] cursor-pointer"
+                className="px-2 py-1 bg-[#F8FAFC] hover:bg-[#F1F5F9] border border-[#E2E8F0] rounded text-[11px] font-semibold text-[#5B2A1B] cursor-pointer"
               >
                 {copiedField === 'ifsc' ? 'कॉपी हुआ!' : 'कॉपी'}
               </button>
@@ -308,14 +308,14 @@ export const SevaDetailPage: React.FC = () => {
               <button
                 type="button"
                 onClick={() => handleCopy(siteConfig.payment.upiId, 'upi')}
-                className="px-2 py-1 bg-[#FFFDF9] border border-[#265B33]/35 rounded text-[11px] font-semibold text-[#265B33] hover:bg-[#EAF5EC] cursor-pointer"
+                className="px-2 py-1 bg-white border border-[#265B33]/35 rounded text-[11px] font-semibold text-[#265B33] hover:bg-[#EAF5EC] cursor-pointer"
               >
                 {copiedField === 'upi' ? 'कॉपी हुआ!' : 'कॉपी UPI'}
               </button>
             </div>
 
             {/* Satya Sanatan Dham Dynamic Amount UPI QR Card */}
-            <div className="p-4 bg-[#FFFDF9] rounded-xl border border-[#E7D7C4] text-center space-y-3 sm:col-span-3">
+            <div className="p-4 bg-white rounded-xl border border-[#E2E8F0] text-center space-y-3 sm:col-span-3">
               <div className="flex items-center justify-center space-x-1.5 text-xs font-bold text-[#5B2A1B]">
                 <QrCode className="w-3.5 h-3.5 text-[#793A27]" />
                 <span>स्कैन करके भुगतान करें (सेवा राशि के अनुसार ऑटो-सेट UPI QR)</span>
@@ -331,12 +331,12 @@ export const SevaDetailPage: React.FC = () => {
                     type="number"
                     value={customAmount}
                     onChange={(e) => setCustomAmount(e.target.value)}
-                    className="w-full pl-6 pr-2 py-1 bg-[#FAF7F2] border border-[#E7D7C4] rounded text-xs font-bold text-[#5B2A1B] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
+                    className="w-full pl-6 pr-2 py-1 bg-[#F8FAFC] border border-[#E2E8F0] rounded text-xs font-bold text-[#5B2A1B] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
                   />
                 </div>
               </div>
 
-              <div className="inline-block p-3 bg-[#FAF7F2] rounded-lg border border-[#E7D7C4] shadow-2xs">
+              <div className="inline-block p-3 bg-[#F8FAFC] rounded-lg border border-[#E2E8F0] shadow-2xs">
                 <DynamicUpiQr
                   amount={customAmount}
                   sevaName={seva.englishName || seva.id}
@@ -377,7 +377,7 @@ export const SevaDetailPage: React.FC = () => {
               <p className="text-xs sm:text-sm text-[#194023] max-w-lg mx-auto">
                 हमारी टीम आपके द्वारा प्रेषित यूटीआर विवरण की पुष्टि करेगी।
               </p>
-              <div className="p-4 bg-[#FFFDF9] rounded max-w-md mx-auto text-left text-xs space-y-1 border border-[#E7D7C4]">
+              <div className="p-4 bg-white rounded max-w-md mx-auto text-left text-xs space-y-1 border border-[#E2E8F0]">
                 <p><strong>सेवा:</strong> {seva.hindiName}</p>
                 <p><strong>राशि:</strong> ₹{customAmount}</p>
                 <p><strong>UTR संख्या:</strong> <code className="font-mono text-[#5B2A1B]">{utrNumber}</code></p>
@@ -393,7 +393,7 @@ export const SevaDetailPage: React.FC = () => {
               </button>
             </div>
           ) : (
-            <form onSubmit={handleFormSubmit} className="space-y-4 bg-[#FAF7F2] p-6 rounded-xl border border-[#E7D7C4]">
+            <form onSubmit={handleFormSubmit} className="space-y-4 bg-[#F8FAFC] p-6 rounded-xl border border-[#E2E8F0]">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
                   <label className="block text-xs font-bold text-[#5B2A1B] mb-1">
@@ -405,7 +405,7 @@ export const SevaDetailPage: React.FC = () => {
                     value={fullName}
                     onChange={(e) => setFullName(e.target.value)}
                     placeholder="उदा. रमेश चंद्र"
-                    className="w-full p-2.5 bg-[#FFFDF9] border border-[#E7D7C4] rounded-md text-sm text-[#2D2421] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
+                    className="w-full p-2.5 bg-white border border-[#E2E8F0] rounded-md text-sm text-[#2D2421] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
                   />
                 </div>
 
@@ -419,7 +419,7 @@ export const SevaDetailPage: React.FC = () => {
                     value={mobile}
                     onChange={(e) => setMobile(e.target.value)}
                     placeholder="+91 98765 43210"
-                    className="w-full p-2.5 bg-[#FFFDF9] border border-[#E7D7C4] rounded-md text-sm text-[#2D2421] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
+                    className="w-full p-2.5 bg-white border border-[#E2E8F0] rounded-md text-sm text-[#2D2421] focus:ring-2 focus:ring-[#5B2A1B] focus:outline-none"
                   />
                 </div>
               </div>
@@ -434,7 +434,7 @@ export const SevaDetailPage: React.FC = () => {
                     required
                     value={customAmount}
                     onChange={(e) => setCustomAmount(e.target.value)}
-                    className="w-full p-2 bg-[#FFFDF9] border border-[#E7D7C4] rounded text-xs font-bold text-[#5B2A1B]"
+                    className="w-full p-2 bg-white border border-[#E2E8F0] rounded text-xs font-bold text-[#5B2A1B]"
                   />
                 </div>
 
@@ -445,7 +445,7 @@ export const SevaDetailPage: React.FC = () => {
                   <select
                     value={paymentMethod}
                     onChange={(e) => setPaymentMethod(e.target.value)}
-                    className="w-full p-2 bg-[#FFFDF9] border border-[#E7D7C4] rounded text-xs text-[#2D2421]"
+                    className="w-full p-2 bg-white border border-[#E2E8F0] rounded text-xs text-[#2D2421]"
                   >
                     <option value="UPI">UPI (GPay, PhonePe, Paytm)</option>
                     <option value="NEFT/IMPS">NEFT / Net Banking / IMPS</option>
@@ -463,7 +463,7 @@ export const SevaDetailPage: React.FC = () => {
                     value={utrNumber}
                     onChange={(e) => setUtrNumber(e.target.value)}
                     placeholder="उदा. 429384729104"
-                    className="w-full p-2 bg-[#FFFDF9] border border-[#E7D7C4] rounded text-xs font-mono text-[#2D2421]"
+                    className="w-full p-2 bg-white border border-[#E2E8F0] rounded text-xs font-mono text-[#2D2421]"
                   />
                 </div>
               </div>
@@ -478,7 +478,7 @@ export const SevaDetailPage: React.FC = () => {
                     value={dedicatedTo}
                     onChange={(e) => setDedicatedTo(e.target.value)}
                     placeholder="उदा. पूज्य माता-पिता"
-                    className="w-full p-2 bg-[#FFFDF9] border border-[#E7D7C4] rounded text-xs text-[#2D2421]"
+                    className="w-full p-2 bg-white border border-[#E2E8F0] rounded text-xs text-[#2D2421]"
                   />
                 </div>
 
@@ -491,7 +491,7 @@ export const SevaDetailPage: React.FC = () => {
                     value={occasion}
                     onChange={(e) => setOccasion(e.target.value)}
                     placeholder="उदा. जन्मदिन / पुण्यतिथि"
-                    className="w-full p-2 bg-[#FFFDF9] border border-[#E7D7C4] rounded text-xs text-[#2D2421]"
+                    className="w-full p-2 bg-white border border-[#E2E8F0] rounded text-xs text-[#2D2421]"
                   />
                 </div>
 
@@ -504,7 +504,7 @@ export const SevaDetailPage: React.FC = () => {
                     value={city}
                     onChange={(e) => setCity(e.target.value)}
                     placeholder="उदा. लखनऊ"
-                    className="w-full p-2 bg-[#FFFDF9] border border-[#E7D7C4] rounded text-xs text-[#2D2421]"
+                    className="w-full p-2 bg-white border border-[#E2E8F0] rounded text-xs text-[#2D2421]"
                   />
                 </div>
               </div>

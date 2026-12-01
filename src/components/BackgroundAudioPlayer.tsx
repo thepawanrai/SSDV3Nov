@@ -39,7 +39,7 @@ export const BackgroundAudioPlayer: React.FC = () => {
             className={`hidden sm:flex items-center space-x-1.5 mr-2.5 px-3 py-1.5 rounded-full text-xs font-serif font-medium shadow-md transition-all duration-300 pointer-events-none whitespace-nowrap ${
               isPlaying
                 ? 'bg-[#481E13] text-[#FAF7F2] border border-[#DFB25A]/60'
-                : 'bg-[#FFFDF9]/95 text-[#5B2A1B] border border-[#DFB25A]/60'
+                : 'bg-white/95 text-[#5B2A1B] border border-[#DFB25A]/60'
             } ${showTooltip ? 'opacity-100 translate-x-0' : 'opacity-0 translate-x-2'}`}
           >
             <Music className={`w-3.5 h-3.5 ${isPlaying ? 'text-[#DFB25A]' : 'text-[#5B2A1B]'}`} />

@@ -33,7 +33,7 @@ export const GaushalaView: React.FC<GaushalaViewProps> = ({ onOpenDonate }) => {
       </div>
 
       {/* Main Philosophy & Work Card */}
-      <div className="bg-[#FFFDF9] rounded-2xl p-6 sm:p-10 border border-[#E7D7C4] shadow-xs grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+      <div className="bg-white rounded-2xl p-6 sm:p-10 border border-[#E2E8F0] shadow-xs grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
         <div className="lg:col-span-7 space-y-4 text-sm sm:text-base text-[#3E2B23] leading-relaxed">
           <h2 className="font-serif text-2xl font-bold text-[#5B2A1B]">
             सत्य सनातन धाम गौ सेवा दृष्टि
@@ -56,7 +56,7 @@ export const GaushalaView: React.FC<GaushalaViewProps> = ({ onOpenDonate }) => {
           </div>
         </div>
 
-        <div className="lg:col-span-5 bg-[#FAF7F2] p-6 rounded-xl border border-[#E7D7C4] space-y-3">
+        <div className="lg:col-span-5 bg-[#F8FAFC] p-6 rounded-xl border border-[#E2E8F0] space-y-3">
           <h3 className="font-serif font-bold text-lg text-[#5B2A1B]">
             गौ सेवा से प्राप्त पुण्य लाभ
           </h3>
@@ -79,7 +79,7 @@ export const GaushalaView: React.FC<GaushalaViewProps> = ({ onOpenDonate }) => {
 
       {/* Verified Gau Seva Options */}
       <div className="space-y-6">
-        <div className="border-b border-[#E7D7C4] pb-3">
+        <div className="border-b border-[#E2E8F0] pb-3">
           <span className="inline-block text-xs font-bold uppercase text-[#793A27] tracking-wider mb-2">
             सहयोग के पावन अवसर
           </span>
@@ -95,11 +95,11 @@ export const GaushalaView: React.FC<GaushalaViewProps> = ({ onOpenDonate }) => {
           {gauSevas.map((seva) => (
             <div
               key={seva.id}
-              className="bg-[#FFFDF9] rounded-xl border border-[#E7D7C4] p-5 shadow-xs flex flex-col justify-between space-y-4 hover:shadow-md transition-shadow"
+              className="bg-white rounded-xl border border-[#E2E8F0] p-5 shadow-xs flex flex-col justify-between space-y-4 hover:shadow-md transition-shadow"
             >
               <div className="space-y-2">
                 <div className="flex items-center justify-between">
-                  <span className="text-[11px] font-semibold text-[#793A27] bg-[#F4EDE1] border border-[#DFB25A]/50 px-2 py-0.5 rounded">
+                  <span className="text-[11px] font-semibold text-[#793A27] bg-[#F1F5F9] border border-[#DFB25A]/50 px-2 py-0.5 rounded">
                     {seva.categoryHindi}
                   </span>
                   <span className="font-bold text-base text-[#5B2A1B]">
@@ -112,15 +112,15 @@ export const GaushalaView: React.FC<GaushalaViewProps> = ({ onOpenDonate }) => {
                 <p className="text-xs text-[#3E2B23] leading-relaxed">
                   {seva.description}
                 </p>
-                <div className="text-[11px] text-[#793A27]/80 pt-1 border-t border-[#E7D7C4]">
+                <div className="text-[11px] text-[#793A27]/80 pt-1 border-t border-[#E2E8F0]">
                   <strong className="text-[#3E2B23]">उद्देश्य:</strong> {seva.purpose}
                 </div>
               </div>
 
-              <div className="flex items-center space-x-2 pt-2 border-t border-[#E7D7C4]">
+              <div className="flex items-center space-x-2 pt-2 border-t border-[#E2E8F0]">
                 <Link
                   to={`/seva/${seva.id}`}
-                  className="flex-1 py-2 text-center text-xs font-semibold text-[#5B2A1B] bg-[#FAF7F2] border border-[#E7D7C4] rounded hover:bg-[#F3EADA] transition-colors"
+                  className="flex-1 py-2 text-center text-xs font-semibold text-[#5B2A1B] bg-[#F8FAFC] border border-[#E2E8F0] rounded hover:bg-[#F1F5F9] transition-colors"
                 >
                   विवरण
                 </Link>

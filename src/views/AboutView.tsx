@@ -27,7 +27,7 @@ export const AboutView: React.FC<AboutViewProps> = ({ onOpenDonate }) => {
       </div>
 
       {/* Main Story & Institutional Philosophy */}
-      <div className="bg-[#FFFDF9] rounded-2xl p-6 sm:p-10 border border-[#E7D7C4] shadow-xs grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+      <div className="bg-white rounded-2xl p-6 sm:p-10 border border-[#E2E8F0] shadow-xs grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
         <div className="lg:col-span-7 space-y-4 text-sm sm:text-base text-[#3E2B23] leading-relaxed">
           <h2 className="font-serif text-2xl font-bold text-[#5B2A1B]">
             हमारा संकल्प एवं पावन उद्देश्य
@@ -55,8 +55,8 @@ export const AboutView: React.FC<AboutViewProps> = ({ onOpenDonate }) => {
           </div>
         </div>
 
-        <div className="lg:col-span-5 bg-[#FAF7F2] p-6 rounded-xl border border-[#E7D7C4] space-y-4">
-          <div className="w-14 h-14 rounded-full bg-[#FFFDF9] p-2 mx-auto flex items-center justify-center shadow-xs border border-[#E7D7C4]">
+        <div className="lg:col-span-5 bg-[#F8FAFC] p-6 rounded-xl border border-[#E2E8F0] space-y-4">
+          <div className="w-14 h-14 rounded-full bg-white p-2 mx-auto flex items-center justify-center shadow-xs border border-[#E2E8F0]">
             <img
               src="/ssd-logo-transparent.png"
               alt="Logo"
@@ -104,16 +104,16 @@ export const AboutView: React.FC<AboutViewProps> = ({ onOpenDonate }) => {
           {siteConfig.leadership.map((person, idx) => (
             <div
               key={idx}
-              className="bg-[#FFFDF9] rounded-2xl p-6 sm:p-7 border border-[#E7D7C4] shadow-xs hover:shadow-md hover:border-[#DFB25A] transition-all space-y-4 text-center flex flex-col items-center justify-between"
+              className="bg-white rounded-2xl p-6 sm:p-7 border border-[#E2E8F0] shadow-xs hover:shadow-md hover:border-[#DFB25A] transition-all space-y-4 text-center flex flex-col items-center justify-between"
             >
               <div className="space-y-3.5 flex flex-col items-center w-full">
                 {/* Profile Picture */}
-                <div className="w-28 h-28 sm:w-32 sm:h-32 rounded-full p-1 bg-gradient-to-tr from-[#E7D7C4] via-[#DFB25A]/50 to-[#793A27]/40 shadow-md relative overflow-hidden bg-[#FFFDF9]">
+                <div className="w-28 h-28 sm:w-32 sm:h-32 rounded-full p-1 bg-gradient-to-tr from-[#E2E8F0] via-[#DFB25A]/50 to-[#793A27]/40 shadow-md relative overflow-hidden bg-white">
                   {person.image ? (
                     <img
                       src={person.image}
                       alt={person.name}
-                      className="w-full h-full object-cover object-top rounded-full bg-[#FFFDF9]"
+                      className="w-full h-full object-cover object-top rounded-full bg-white"
                       loading="eager"
                       onError={(e) => {
                         const target = e.target as HTMLImageElement;
@@ -123,7 +123,7 @@ export const AboutView: React.FC<AboutViewProps> = ({ onOpenDonate }) => {
                       }}
                     />
                   ) : (
-                    <div className="w-full h-full rounded-full bg-[#F3EADA] text-[#5B2A1B] flex items-center justify-center font-serif font-bold text-2xl">
+                    <div className="w-full h-full rounded-full bg-[#F1F5F9] text-[#5B2A1B] flex items-center justify-center font-serif font-bold text-2xl">
                       {person.name[0]}
                     </div>
                   )}
@@ -133,13 +133,13 @@ export const AboutView: React.FC<AboutViewProps> = ({ onOpenDonate }) => {
                   <h3 className="font-serif font-bold text-xl sm:text-2xl text-[#5B2A1B] leading-normal">
                     {person.name}
                   </h3>
-                  <div className="inline-block text-[11px] sm:text-xs text-[#793A27] bg-[#F4EDE1] border border-[#DFB25A]/50 font-bold px-3 py-1 rounded-lg leading-snug">
+                  <div className="inline-block text-[11px] sm:text-xs text-[#793A27] bg-[#F1F5F9] border border-[#DFB25A]/50 font-bold px-3 py-1 rounded-lg leading-snug">
                     {person.role}
                   </div>
                 </div>
               </div>
 
-              <p className="text-xs sm:text-sm text-[#6E5046] leading-relaxed font-sans pt-2 border-t border-[#E7D7C4] w-full">
+              <p className="text-xs sm:text-sm text-[#6E5046] leading-relaxed font-sans pt-2 border-t border-[#E2E8F0] w-full">
                 {person.description}
               </p>
             </div>
@@ -148,7 +148,7 @@ export const AboutView: React.FC<AboutViewProps> = ({ onOpenDonate }) => {
       </div>
 
       {/* Temple Architecture & Masterplan Showcase */}
-      <div className="bg-[#FFFDF9] rounded-2xl p-6 sm:p-10 border border-[#E7D7C4] shadow-xs space-y-8">
+      <div className="bg-white rounded-2xl p-6 sm:p-10 border border-[#E2E8F0] shadow-xs space-y-8">
         <div className="text-center max-w-2xl mx-auto space-y-2">
           <span className="inline-block text-xs uppercase font-bold text-[#793A27] tracking-wider mb-2 sm:mb-3">
             पावन संकुल संरचना
@@ -162,24 +162,24 @@ export const AboutView: React.FC<AboutViewProps> = ({ onOpenDonate }) => {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6 items-center">
-          <div className="rounded-xl overflow-hidden border border-[#E7D7C4] shadow-sm bg-[#FAF7F2] group">
+          <div className="rounded-xl overflow-hidden border border-[#E2E8F0] shadow-sm bg-[#F8FAFC] group">
             <img
               src="/images/temple/temple-main-hero.jpg"
               alt="श्री श्री राधा कृष्ण बिहारी जी मंदिर स्थापत्य"
               className="w-full aspect-[16/9] object-cover object-top group-hover:scale-102 transition-transform duration-300"
             />
-            <div className="p-3 bg-[#FAF7F2] text-xs font-semibold text-[#5B2A1B] text-center border-t border-[#E7D7C4]">
+            <div className="p-3 bg-[#F8FAFC] text-xs font-semibold text-[#5B2A1B] text-center border-t border-[#E2E8F0]">
               मुख्य मंदिर अग्र भाग, शिखर एवं नक्षत्र फव्वारा (नागर शैली)
             </div>
           </div>
 
-          <div className="rounded-xl overflow-hidden border border-[#E7D7C4] shadow-sm bg-[#FAF7F2] group">
+          <div className="rounded-xl overflow-hidden border border-[#E2E8F0] shadow-sm bg-[#F8FAFC] group">
             <img
               src="/Temple Masterplan.png"
               alt="आधिकारिक वास्तु मास्टरप्लान"
-              className="w-full aspect-[16/9] object-contain bg-[#FFFDF9] p-2 group-hover:scale-102 transition-transform duration-300"
+              className="w-full aspect-[16/9] object-contain bg-white p-2 group-hover:scale-102 transition-transform duration-300"
             />
-            <div className="p-3 bg-[#FAF7F2] text-xs font-semibold text-[#5B2A1B] text-center border-t border-[#E7D7C4]">
+            <div className="p-3 bg-[#F8FAFC] text-xs font-semibold text-[#5B2A1B] text-center border-t border-[#E2E8F0]">
               25,000 वर्ग फीट का आधिकारिक वास्तु मास्टरप्लान (100' x 250')
             </div>
           </div>
@@ -197,7 +197,7 @@ export const AboutView: React.FC<AboutViewProps> = ({ onOpenDonate }) => {
       </div>
 
       {/* Location & Contact CTA Card */}
-      <div className="bg-[#FFFDF9] border border-[#E7D7C4] text-[#5B2A1B] rounded-2xl p-8 sm:p-10 shadow-sm flex flex-col md:flex-row items-center justify-between gap-6">
+      <div className="bg-white border border-[#E2E8F0] text-[#5B2A1B] rounded-2xl p-8 sm:p-10 shadow-sm flex flex-col md:flex-row items-center justify-between gap-6">
         <div className="space-y-2 text-center md:text-left">
           <h3 className="font-serif text-2xl font-bold text-[#5B2A1B]">
             धाम पधारने एवं सेवा से जुड़ने हेतु संपर्क करें
