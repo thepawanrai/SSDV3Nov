@@ -47,11 +47,11 @@ export const GaushalaView: React.FC<GaushalaViewProps> = ({ onOpenDonate }) => {
 
           <div className="pt-2 flex items-center space-x-3">
             <Link
-              to="/donate?seva=gau-mata-seva&amount=2100"
+              to="/donate?seva=gau-mata-seva&amount=4200"
               className="px-6 py-2.5 bg-[#5B2A1B] text-[#FAF7F2] font-bold text-xs sm:text-sm rounded-md hover:bg-[#3E1B10] transition-colors cursor-pointer inline-flex items-center space-x-1.5"
             >
               <Heart className="w-4 h-4 text-[#DFB25A] fill-current" />
-              <span>गौ सेवा में सहयोग करें (₹2,100)</span>
+              <span>गौ सेवा में सहयोग करें (₹4,200)</span>
             </Link>
           </div>
         </div>

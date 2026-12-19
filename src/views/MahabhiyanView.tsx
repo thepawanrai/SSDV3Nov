@@ -118,7 +118,7 @@ export const MahabhiyanView: React.FC<MahabhiyanViewProps> = ({
               </p>
 
               <div className="p-4 bg-[#F8FAFC] rounded-xl border border-[#E2E8F0] text-xs sm:text-sm text-[#3E2B23] space-y-1.5">
-                <p><strong>लागत विभाजन:</strong> ₹501 प्रति पौधा + ₹500 5 वर्षों का पूर्ण संरक्षण, ट्री-गार्ड एवं जल प्रबंधन = <strong className="text-[#265B33]">₹1,001 प्रति वृक्ष</strong></p>
+                <p><strong>लागत विभाजन:</strong> ₹1,002 प्रति पौधा + ₹1,000 5 वर्षों का पूर्ण संरक्षण, ट्री-गार्ड एवं जल प्रबंधन = <strong className="text-[#265B33]">₹2,002 प्रति वृक्ष</strong></p>
                 <p><strong>स्थान:</strong> सत्य सनातन धाम, ग्राम – पासुन, मौदहा, हमीरपुर (उ.प्र.)</p>
                 <p><strong>प्रजाति:</strong> नीम, पीपल, बरगद, आम, जामुन, बेलपत्र, आंवला एवं औषधीय पादप</p>
               </div>
@@ -139,10 +139,10 @@ export const MahabhiyanView: React.FC<MahabhiyanViewProps> = ({
                 <ArrowRight className="w-4 h-4 text-[#DFB25A]" />
               </Link>
               <button
-                onClick={() => onOpenDonate('vriksharopan-seva', 1001)}
+                onClick={() => onOpenDonate('vriksharopan-seva', 2002)}
                 className="px-6 py-3 bg-[#F8FAFC] text-[#5B2A1B] hover:bg-[#F1F5F9] border border-[#E2E8F0] font-bold text-xs sm:text-sm rounded-md transition-colors cursor-pointer"
               >
-                1 वृक्ष समर्पित करें (₹1,001)
+                1 वृक्ष समर्पित करें (₹2,002)
               </button>
             </div>
           </div>
@@ -207,15 +207,15 @@ export const MahabhiyanView: React.FC<MahabhiyanViewProps> = ({
 
               <div className="grid grid-cols-3 gap-3 pt-2">
                 <div className="p-3 bg-[#F8FAFC] rounded-lg border border-[#E2E8F0] text-center">
-                  <span className="block font-serif font-bold text-sm text-[#5B2A1B]">₹100</span>
+                  <span className="block font-serif font-bold text-sm text-[#5B2A1B]">₹200</span>
                   <span className="text-[10px] text-[#793A27]/80">1 दिन का चारा</span>
                 </div>
                 <div className="p-3 bg-[#F8FAFC] rounded-lg border border-[#E2E8F0] text-center">
-                  <span className="block font-serif font-bold text-sm text-[#5B2A1B]">₹2,100</span>
+                  <span className="block font-serif font-bold text-sm text-[#5B2A1B]">₹4,200</span>
                   <span className="text-[10px] text-[#793A27]/80">मासिक पोषण</span>
                 </div>
                 <div className="p-3 bg-[#F8FAFC] rounded-lg border border-[#E2E8F0] text-center">
-                  <span className="block font-serif font-bold text-sm text-[#5B2A1B]">₹11,000</span>
+                  <span className="block font-serif font-bold text-sm text-[#5B2A1B]">₹22,000</span>
                   <span className="text-[10px] text-[#793A27]/80">शेड निर्माण</span>
                 </div>
               </div>
@@ -230,10 +230,10 @@ export const MahabhiyanView: React.FC<MahabhiyanViewProps> = ({
                 <ArrowRight className="w-4 h-4 text-[#DFB25A]" />
               </Link>
               <button
-                onClick={() => onOpenDonate('gau-mata-seva', 2100)}
+                onClick={() => onOpenDonate('gau-mata-seva', 4200)}
                 className="px-5 py-3 bg-[#F8FAFC] hover:bg-[#F1F5F9] text-[#5B2A1B] font-bold text-xs sm:text-sm rounded-md transition-colors border border-[#E2E8F0] cursor-pointer"
               >
-                गौ सेवा समर्पित करें (₹2,100)
+                गौ सेवा समर्पित करें (₹4,200)
               </button>
             </div>
           </div>
@@ -267,15 +267,15 @@ export const MahabhiyanView: React.FC<MahabhiyanViewProps> = ({
 
               <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-2">
                 <div className="p-3 bg-[#F8FAFC] rounded-lg border border-[#E2E8F0] text-center">
-                  <span className="block font-serif font-bold text-sm text-[#5B2A1B]">₹2,100</span>
+                  <span className="block font-serif font-bold text-sm text-[#5B2A1B]">₹4,200</span>
                   <span className="text-[10px] text-[#793A27]/80">1 पावन शिला</span>
                 </div>
                 <div className="p-3 bg-[#F8FAFC] rounded-lg border border-[#E2E8F0] text-center">
-                  <span className="block font-serif font-bold text-sm text-[#5B2A1B]">₹5,100</span>
+                  <span className="block font-serif font-bold text-sm text-[#5B2A1B]">₹10,200</span>
                   <span className="text-[10px] text-[#793A27]/80">1 वर्ग फीट निर्माण</span>
                 </div>
                 <div className="p-3 bg-[#F8FAFC] rounded-lg border border-[#E2E8F0] text-center">
-                  <span className="block font-serif font-bold text-sm text-[#5B2A1B]">₹51,000</span>
+                  <span className="block font-serif font-bold text-sm text-[#5B2A1B]">₹1,02,000</span>
                   <span className="text-[10px] text-[#793A27]/80">नक्काशीदार स्तंभ</span>
                 </div>
               </div>
@@ -290,10 +290,10 @@ export const MahabhiyanView: React.FC<MahabhiyanViewProps> = ({
                 <ArrowRight className="w-4 h-4 text-[#DFB25A]" />
               </Link>
               <button
-                onClick={() => onOpenDonate('mandir-nirman-seva', 5100)}
+                onClick={() => onOpenDonate('mandir-nirman-seva', 10200)}
                 className="px-5 py-3 bg-[#793A27] hover:bg-[#5B2A1B] text-[#FAF7F2] font-bold text-xs sm:text-sm rounded-md transition-colors cursor-pointer shadow-xs"
               >
-                शिला सेवा समर्पित करें (₹5,100)
+                शिला सेवा समर्पित करें (₹10,200)
               </button>
             </div>
           </div>
@@ -360,15 +360,15 @@ export const MahabhiyanView: React.FC<MahabhiyanViewProps> = ({
 
               <div className="grid grid-cols-3 gap-3 pt-2">
                 <div className="p-3 bg-[#F8FAFC] rounded-lg border border-[#E2E8F0] text-center">
-                  <span className="block font-serif font-bold text-sm text-[#5B2A1B]">₹501</span>
+                  <span className="block font-serif font-bold text-sm text-[#5B2A1B]">₹1,002</span>
                   <span className="text-[10px] text-[#793A27]/80">11 भक्त प्रसादम</span>
                 </div>
                 <div className="p-3 bg-[#F8FAFC] rounded-lg border border-[#E2E8F0] text-center">
-                  <span className="block font-serif font-bold text-sm text-[#5B2A1B]">₹2,500</span>
+                  <span className="block font-serif font-bold text-sm text-[#5B2A1B]">₹5,000</span>
                   <span className="text-[10px] text-[#793A27]/80">51 भक्त प्रसादम</span>
                 </div>
                 <div className="p-3 bg-[#F8FAFC] rounded-lg border border-[#E2E8F0] text-center">
-                  <span className="block font-serif font-bold text-sm text-[#5B2A1B]">₹11,000</span>
+                  <span className="block font-serif font-bold text-sm text-[#5B2A1B]">₹22,000</span>
                   <span className="text-[10px] text-[#793A27]/80">पूर्ण दिवस भंडारा</span>
                 </div>
               </div>
@@ -383,10 +383,10 @@ export const MahabhiyanView: React.FC<MahabhiyanViewProps> = ({
                 <ArrowRight className="w-4 h-4 text-[#DFB25A]" />
               </Link>
               <button
-                onClick={() => onOpenDonate('anna-daan-seva', 2500)}
+                onClick={() => onOpenDonate('anna-daan-seva', 5000)}
                 className="px-5 py-3 bg-[#F8FAFC] hover:bg-[#F1F5F9] text-[#5B2A1B] font-bold text-xs sm:text-sm rounded-md transition-colors border border-[#E2E8F0] cursor-pointer"
               >
-                अन्नदान समर्पित करें (₹2,500)
+                अन्नदान समर्पित करें (₹5,000)
               </button>
             </div>
           </div>
@@ -422,15 +422,15 @@ export const MahabhiyanView: React.FC<MahabhiyanViewProps> = ({
 
               <div className="grid grid-cols-3 gap-3 pt-2">
                 <div className="p-3 bg-[#F8FAFC] rounded-lg border border-[#E2E8F0] text-center">
-                  <span className="block font-serif font-bold text-sm text-[#5B2A1B]">₹1,100</span>
+                  <span className="block font-serif font-bold text-sm text-[#5B2A1B]">₹2,200</span>
                   <span className="text-[10px] text-[#793A27]/80">पुस्तकें व वस्त्र</span>
                 </div>
                 <div className="p-3 bg-[#F8FAFC] rounded-lg border border-[#E2E8F0] text-center">
-                  <span className="block font-serif font-bold text-sm text-[#5B2A1B]">₹2,500</span>
+                  <span className="block font-serif font-bold text-sm text-[#5B2A1B]">₹5,000</span>
                   <span className="text-[10px] text-[#793A27]/80">1 माह का शिक्षण</span>
                 </div>
                 <div className="p-3 bg-[#F8FAFC] rounded-lg border border-[#E2E8F0] text-center">
-                  <span className="block font-serif font-bold text-sm text-[#5B2A1B]">₹31,000</span>
+                  <span className="block font-serif font-bold text-sm text-[#5B2A1B]">₹62,000</span>
                   <span className="text-[10px] text-[#793A27]/80">वार्षिक विद्यादान</span>
                 </div>
               </div>
@@ -445,10 +445,10 @@ export const MahabhiyanView: React.FC<MahabhiyanViewProps> = ({
                 <ArrowRight className="w-4 h-4 text-[#DFB25A]" />
               </Link>
               <button
-                onClick={() => onOpenDonate('gurukul-expansion-seva', 2500)}
+                onClick={() => onOpenDonate('gurukul-expansion-seva', 5000)}
                 className="px-5 py-3 bg-[#F8FAFC] hover:bg-[#F1F5F9] text-[#5B2A1B] font-bold text-xs sm:text-sm rounded-md transition-colors border border-[#E2E8F0] cursor-pointer"
               >
-                विद्यादान सेवा समर्पित करें (₹2,500)
+                विद्यादान सेवा समर्पित करें (₹5,000)
               </button>
             </div>
           </div>
@@ -516,15 +516,15 @@ export const MahabhiyanView: React.FC<MahabhiyanViewProps> = ({
 
               <div className="grid grid-cols-3 gap-3 pt-2">
                 <div className="p-3 bg-[#F8FAFC] rounded-lg border border-[#E2E8F0] text-center">
-                  <span className="block font-serif font-bold text-sm text-[#5B2A1B]">₹501</span>
+                  <span className="block font-serif font-bold text-sm text-[#5B2A1B]">₹1,002</span>
                   <span className="text-[10px] text-[#793A27]/80">जागरूकता पत्रक</span>
                 </div>
                 <div className="p-3 bg-[#F8FAFC] rounded-lg border border-[#E2E8F0] text-center">
-                  <span className="block font-serif font-bold text-sm text-[#5B2A1B]">₹2,100</span>
+                  <span className="block font-serif font-bold text-sm text-[#5B2A1B]">₹4,200</span>
                   <span className="text-[10px] text-[#793A27]/80">1 गाँव शिविर</span>
                 </div>
                 <div className="p-3 bg-[#F8FAFC] rounded-lg border border-[#E2E8F0] text-center">
-                  <span className="block font-serif font-bold text-sm text-[#5B2A1B]">₹11,000</span>
+                  <span className="block font-serif font-bold text-sm text-[#5B2A1B]">₹22,000</span>
                   <span className="text-[10px] text-[#793A27]/80">परिवार पुनर्वास</span>
                 </div>
               </div>
@@ -539,10 +539,10 @@ export const MahabhiyanView: React.FC<MahabhiyanViewProps> = ({
                 <ArrowRight className="w-4 h-4 text-[#DFB25A]" />
               </Link>
               <button
-                onClick={() => onOpenDonate('nasha-mukti-counseling-camp', 2100)}
+                onClick={() => onOpenDonate('nasha-mukti-counseling-camp', 4200)}
                 className="px-5 py-3 bg-[#F8FAFC] hover:bg-[#F1F5F9] text-[#5B2A1B] font-bold text-xs sm:text-sm rounded-md transition-colors border border-[#E2E8F0] cursor-pointer"
               >
-                शिविर सहयोग समर्पित करें (₹2,100)
+                शिविर सहयोग समर्पित करें (₹4,200)
               </button>
             </div>
           </div>

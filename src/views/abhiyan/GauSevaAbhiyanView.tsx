@@ -9,47 +9,47 @@ interface GauSevaAbhiyanViewProps {
 }
 
 export const GauSevaAbhiyanView: React.FC<GauSevaAbhiyanViewProps> = ({ onOpenDonate }) => {
-  const [selectedQrAmount, setSelectedQrAmount] = useState<number>(2100);
+  const [selectedQrAmount, setSelectedQrAmount] = useState<number>(4200);
   const gauTiers = [
     {
       id: 'gau-aahar-one-day',
       title: 'एक गाय का एक दिन का आहार',
-      amount: 100,
+      amount: 200,
       description: 'हरा चारा, भूसा, चोकर एवं शुद्ध जल की व्यवस्था।',
       popular: false,
     },
     {
       id: 'gau-seva-week',
       title: 'साप्ताहिक गौ ग्रास सेवा',
-      amount: 700,
+      amount: 1400,
       description: 'सप्ताह भर के लिए गोवंश के पौष्टिक आहार एवं खनिज मिश्रण।',
       popular: false,
     },
     {
       id: 'gau-mata-monthly',
       title: 'एक गाय का मासिक संपूर्ण पोषण',
-      amount: 2100,
+      amount: 4200,
       description: 'महीने भर का चारा, दलिया, गुड़, खल एवं नियमित पशु-चिकित्सा।',
       popular: true,
     },
     {
       id: 'gau-chikitsa-aushadh',
       title: 'वृद्ध व निराश्रित गौ चिकित्सा कोष',
-      amount: 5100,
+      amount: 10200,
       description: 'चोटिल, वृद्ध एवं बीमार गोवंश के लिए आवश्यक दवाएँ व चिकित्सक परामर्श।',
       popular: false,
     },
     {
       id: 'gau-shala-shed-nirman',
       title: 'गौशाला शेड व आवास निर्माण सेवा',
-      amount: 11000,
+      amount: 22000,
       description: 'गोवंश के लिए पक्के हवादार शेड, फर्श, जल कुंड व सुरक्षा जाली का निर्माण।',
       popular: false,
     },
     {
       id: 'aajeevan-gau-sanrakshan',
       title: 'आजीवन गौ संरक्षण संकल्प',
-      amount: 51000,
+      amount: 102000,
       description: 'गोवंश के आजीवन संरक्षण, पोषण एवं संवर्धन हेतु स्थायी सेवा सहयोग।',
       popular: false,
     },
@@ -89,7 +89,7 @@ export const GauSevaAbhiyanView: React.FC<GauSevaAbhiyanViewProps> = ({ onOpenDo
 
           <div className="pt-3 flex flex-wrap items-center justify-center gap-3">
             <button
-              onClick={() => onOpenDonate('gau-mata-seva', 2100)}
+              onClick={() => onOpenDonate('gau-mata-seva', 4200)}
               className="px-7 py-3 bg-[#5B2A1B] hover:bg-[#3E1B10] text-[#FAF7F2] font-bold text-sm sm:text-base rounded-md transition-all shadow-sm hover:shadow-md cursor-pointer"
             >
               गौ सेवा समर्पित करें

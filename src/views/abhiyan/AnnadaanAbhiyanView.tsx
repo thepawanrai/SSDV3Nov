@@ -9,47 +9,47 @@ interface AnnadaanAbhiyanViewProps {
 }
 
 export const AnnadaanAbhiyanView: React.FC<AnnadaanAbhiyanViewProps> = ({ onOpenDonate }) => {
-  const [selectedQrAmount, setSelectedQrAmount] = useState<number>(2500);
+  const [selectedQrAmount, setSelectedQrAmount] = useState<number>(5000);
   const annaTiers = [
     {
       id: 'anna-daan-11-devotees',
       title: '11 भक्तों का सात्विक प्रसादम',
-      amount: 501,
+      amount: 1002,
       description: 'धाम में आने वाले 11 दर्शनार्थियों हेतु पूर्ण महाप्रसाद की सेवा।',
       popular: false,
     },
     {
       id: 'anna-daan-25-devotees',
       title: '25 भक्तों का सात्विक प्रसादम',
-      amount: 1100,
+      amount: 2200,
       description: 'दाल, चावल, रोटी, मौसमी सब्जी, खीर/हलवा प्रसाद वितरण।',
       popular: false,
     },
     {
       id: 'anna-daan-51-devotees',
       title: '51 भक्तों का सात्विक प्रसादम',
-      amount: 2500,
+      amount: 5000,
       description: 'संत-साधु, तीर्थयात्री एवं निर्धन बंधुओं को पौष्टिक आहार।',
       popular: true,
     },
     {
       id: 'anna-daan-101-devotees',
       title: '101 भक्तों का एक समय का संपूर्ण भंडारा',
-      amount: 5100,
+      amount: 10200,
       description: 'पावन एकादशी, पूर्णिमा या पर्वों पर 100+ भक्तों का विशेष भंडारा।',
       popular: false,
     },
     {
       id: 'anna-daan-full-day',
       title: 'एक संपूर्ण दिवस का अक्षय भंडारा सेवा',
-      amount: 11000,
+      amount: 22000,
       description: 'प्रातः से सायंकाल तक अखंड अन्नक्षेत्र संचालन में पावन सहयोग।',
       popular: false,
     },
     {
       id: 'sadhu-bhandara-full',
       title: 'साधु सेवा एवं संत भंडारा (पूर्ण दिवस)',
-      amount: 21000,
+      amount: 42000,
       description: 'धाम पधारने वाले 51+ तपस्वी साधु-महात्माओं का विशिष्ट सत्कार व प्रसादम।',
       popular: false,
     },
@@ -80,7 +80,7 @@ export const AnnadaanAbhiyanView: React.FC<AnnadaanAbhiyanViewProps> = ({ onOpen
 
           <div className="pt-3 flex flex-wrap items-center justify-center gap-3">
             <button
-              onClick={() => onOpenDonate('anna-daan-seva', 2500)}
+              onClick={() => onOpenDonate('anna-daan-seva', 5000)}
               className="px-7 py-3 bg-[#5B2A1B] hover:bg-[#3E1B10] text-[#FAF7F2] font-bold text-sm sm:text-base rounded-md transition-all shadow-sm hover:shadow-md cursor-pointer"
             >
               अन्नदान समर्पित करें

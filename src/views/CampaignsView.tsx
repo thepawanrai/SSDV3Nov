@@ -47,7 +47,7 @@ export const CampaignsView: React.FC<CampaignsViewProps> = ({ onNavigate, onOpen
             </div>
 
             <p className="text-xs sm:text-sm text-[#6E5046] leading-relaxed font-sans">
-              प्रकृति एवं आने वाली पीढ़ियों के कल्याण हेतु इस वृक्षारोपण महाअभियान का शुभारंभ हो चुका है और यह अभूतपूर्व जनसहयोग (₹2.36 लाख+ प्राप्त) के साथ भव्य स्तर पर निरंतर प्रगति पर है। आप मात्र ₹1,001 में एक वृक्ष (5 वर्षों के पोषण एवं संरक्षण सहित) समर्पित कर इस पावन कार्य में सहभागी बन सकते हैं।
+              प्रकृति एवं आने वाली पीढ़ियों के कल्याण हेतु इस वृक्षारोपण महाअभियान का शुभारंभ हो चुका है और यह अभूतपूर्व जनसहयोग (₹2.36 लाख+ प्राप्त) के साथ भव्य स्तर पर निरंतर प्रगति पर है। आप मात्र ₹2,002 में एक वृक्ष (5 वर्षों के पोषण एवं संरक्षण सहित) समर्पित कर इस पावन कार्य में सहभागी बन सकते हैं।
             </p>
           </div>
 
@@ -60,10 +60,10 @@ export const CampaignsView: React.FC<CampaignsViewProps> = ({ onNavigate, onOpen
               <ArrowRight className="w-4 h-4 text-[#DFB25A]" />
             </button>
             <button
-              onClick={() => onOpenDonate('vriksharopan-seva', 1001)}
+              onClick={() => onOpenDonate('vriksharopan-seva', 2002)}
               className="px-5 py-2.5 bg-[#F8FAFC] text-[#5B2A1B] hover:bg-[#F1F5F9] font-bold text-xs sm:text-sm rounded border border-[#E2E8F0] transition-colors cursor-pointer"
             >
-              वृक्ष सेवा करें (₹1,001)
+              वृक्ष सेवा करें (₹2,002)
             </button>
             <a
               href={siteConfig.treeCampaign.externalUrl}
@@ -107,10 +107,10 @@ export const CampaignsView: React.FC<CampaignsViewProps> = ({ onNavigate, onOpen
               भव्य मंदिर के गर्भगृह, मंडप एवं स्तंभों के निर्माण हेतु भक्त शिला एवं पाषाण सेवा समर्पित कर सकते हैं।
             </p>
             <button
-              onClick={() => onOpenDonate('mandir-nirman-1sqft', 5100)}
+              onClick={() => onOpenDonate('mandir-nirman-1sqft', 10200)}
               className="text-xs font-bold text-[#793A27] hover:underline inline-flex items-center cursor-pointer"
             >
-              <span>शिला सहयोग करें (₹5,100)</span>
+              <span>शिला सहयोग करें (₹10,200)</span>
               <ArrowRight className="w-3.5 h-3.5 ml-1" />
             </button>
           </div>

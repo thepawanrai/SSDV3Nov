@@ -25,7 +25,7 @@ export const SevaDetailPage: React.FC = () => {
   const seva = sevasData.find((s) => s.id === sevaId);
 
   // Contribution State
-  const defaultAmount = seva?.amount ? seva.amount.toString() : '1100';
+  const defaultAmount = seva?.amount ? seva.amount.toString() : '2200';
   const [customAmount, setCustomAmount] = useState(defaultAmount);
   const [dedicatedTo, setDedicatedTo] = useState('');
   const [occasion, setOccasion] = useState('');

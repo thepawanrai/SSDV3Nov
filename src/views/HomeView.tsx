@@ -279,7 +279,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
               </div>
 
               <p className="text-sm text-[#3E2B23] leading-relaxed font-sans">
-                प्रकृति की रक्षा, गोवंश एवं भावी पीढ़ियों के कल्याण हेतु सत्य सनातन धाम द्वारा वृक्षारोपण महाअभियान का शुभारंभ हो चुका है और यह विशाल स्तर पर अत्यंत उत्साहपूर्वक निरंतर प्रगति पर है। आप मात्र <strong className="text-[#265B33] text-base">₹1,001</strong> में एक वृक्ष (5 वर्षों के संपूर्ण पोषण, खाद-पानी एवं संरक्षण सहित) समर्पित कर इस पावन महाअभियान के गौरवशाली सहभागी बन सकते हैं।
+                प्रकृति की रक्षा, गोवंश एवं भावी पीढ़ियों के कल्याण हेतु सत्य सनातन धाम द्वारा वृक्षारोपण महाअभियान का शुभारंभ हो चुका है और यह विशाल स्तर पर अत्यंत उत्साहपूर्वक निरंतर प्रगति पर है। आप मात्र <strong className="text-[#265B33] text-base">₹2,002</strong> में एक वृक्ष (5 वर्षों के संपूर्ण पोषण, खाद-पानी एवं संरक्षण सहित) समर्पित कर इस पावन महाअभियान के गौरवशाली सहभागी बन सकते हैं।
               </p>
 
               {/* Tree Contribution Tiers */}
@@ -295,7 +295,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                       className="p-2 bg-[#F8FAFC] hover:bg-[#F1F5F9] rounded text-center transition-colors cursor-pointer border border-[#E2E8F0] hover:border-[#793A27]"
                     >
                       <div className="text-xs font-medium text-[#5B2A1B]">{t.label}</div>
-                      <div className="text-sm font-bold text-[#265B33]">₹{t.amount}</div>
+                      <div className="text-sm font-bold text-[#265B33]">₹{t.amount.toLocaleString('en-IN')}</div>
                     </button>
                   ))}
                 </div>
@@ -389,7 +389,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 वृक्षारोपण महाअभियान
               </h3>
               <p className="text-xs text-[#6E5046] leading-relaxed font-sans">
-                11,000 वृक्षों का पावन महासंकल्प। प्रति वृक्ष ₹1,001 में 5 वर्षों का संपूर्ण पोषण एवं संरक्षण।
+                11,000 वृक्षों का पावन महासंकल्प। प्रति वृक्ष ₹2,002 में 5 वर्षों का संपूर्ण पोषण एवं संरक्षण।
               </p>
             </div>
             <div className="pt-2 flex items-center justify-between border-t border-[#E2E8F0]">
@@ -398,7 +398,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 <ArrowRight className="w-3.5 h-3.5 ml-1" />
               </Link>
               <button
-                onClick={() => onOpenDonate('vriksharopan-seva', 1001)}
+                onClick={() => onOpenDonate('vriksharopan-seva', 2002)}
                 className="px-3 py-1.5 bg-[#5B2A1B] hover:bg-[#3E1B10] text-[#FAF7F2] text-xs font-semibold rounded cursor-pointer"
               >
                 सहयोग करें
@@ -425,7 +425,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 <ArrowRight className="w-3.5 h-3.5 ml-1" />
               </Link>
               <button
-                onClick={() => onOpenDonate('gau-mata-seva', 2100)}
+                onClick={() => onOpenDonate('gau-mata-seva', 4200)}
                 className="px-3 py-1.5 bg-[#5B2A1B] hover:bg-[#3E1B10] text-[#FAF7F2] text-xs font-semibold rounded cursor-pointer"
               >
                 सहयोग करें
@@ -452,7 +452,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 <ArrowRight className="w-3.5 h-3.5 ml-1" />
               </Link>
               <button
-                onClick={() => onOpenDonate('mandir-nirman-seva', 5100)}
+                onClick={() => onOpenDonate('mandir-nirman-seva', 10200)}
                 className="px-3 py-1.5 bg-[#5B2A1B] hover:bg-[#3E1B10] text-[#FAF7F2] text-xs font-bold rounded cursor-pointer"
               >
                 शिला सेवा
@@ -479,7 +479,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 <ArrowRight className="w-3.5 h-3.5 ml-1" />
               </Link>
               <button
-                onClick={() => onOpenDonate('anna-daan-seva', 2500)}
+                onClick={() => onOpenDonate('anna-daan-seva', 5000)}
                 className="px-3 py-1.5 bg-[#5B2A1B] hover:bg-[#3E1B10] text-[#FAF7F2] text-xs font-semibold rounded cursor-pointer"
               >
                 सहयोग करें
@@ -506,7 +506,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 <ArrowRight className="w-3.5 h-3.5 ml-1" />
               </Link>
               <button
-                onClick={() => onOpenDonate('gurukul-expansion-seva', 2500)}
+                onClick={() => onOpenDonate('gurukul-expansion-seva', 5000)}
                 className="px-3 py-1.5 bg-[#5B2A1B] hover:bg-[#3E1B10] text-[#FAF7F2] text-xs font-semibold rounded cursor-pointer"
               >
                 सहयोग करें
@@ -533,7 +533,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
                 <ArrowRight className="w-3.5 h-3.5 ml-1" />
               </Link>
               <button
-                onClick={() => onOpenDonate('nasha-mukti-counseling-camp', 2100)}
+                onClick={() => onOpenDonate('nasha-mukti-counseling-camp', 4200)}
                 className="px-3 py-1.5 bg-[#5B2A1B] hover:bg-[#3E1B10] text-[#FAF7F2] text-xs font-semibold rounded cursor-pointer"
               >
                 सहयोग करें
@@ -817,21 +817,21 @@ export const HomeView: React.FC<HomeViewProps> = ({
               <div className="space-y-2 pt-2 text-xs font-sans">
                 <div className="flex items-center justify-between p-2.5 bg-[#F8FAFC] rounded border border-[#E2E8F0]">
                   <span>गोमाता का हरा चारा (1 दिन):</span>
-                  <span className="font-bold text-[#5B2A1B]">₹3,100</span>
+                  <span className="font-bold text-[#5B2A1B]">₹6,200</span>
                 </div>
                 <div className="flex items-center justify-between p-2.5 bg-[#F8FAFC] rounded border border-[#E2E8F0]">
                   <span>गोमाता का एक दिन का संपूर्ण भोजन:</span>
-                  <span className="font-bold text-[#5B2A1B]">₹5,100</span>
+                  <span className="font-bold text-[#5B2A1B]">₹10,200</span>
                 </div>
                 <div className="flex items-center justify-between p-2.5 bg-[#F8FAFC] rounded border border-[#E2E8F0]">
                   <span>गोमाता का औषधि उपचार (1 माह):</span>
-                  <span className="font-bold text-[#5B2A1B]">₹11,000</span>
+                  <span className="font-bold text-[#5B2A1B]">₹22,000</span>
                 </div>
               </div>
             </div>
             <div className="pt-2 flex items-center space-x-3">
               <Link
-                to="/donate?seva=gau-mata-seva&amount=2100"
+                to="/donate?seva=gau-mata-seva&amount=4200"
                 className="px-5 py-2.5 bg-[#5B2A1B] text-[#FAF7F2] text-xs font-bold rounded-md hover:bg-[#3E1B10] transition-colors"
               >
                 गौ सेवा में सहयोग करें

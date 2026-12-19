@@ -9,47 +9,47 @@ interface GurukulAbhiyanViewProps {
 }
 
 export const GurukulAbhiyanView: React.FC<GurukulAbhiyanViewProps> = ({ onOpenDonate }) => {
-  const [selectedQrAmount, setSelectedQrAmount] = useState<number>(2500);
+  const [selectedQrAmount, setSelectedQrAmount] = useState<number>(5000);
   const gurukulTiers = [
     {
       id: 'gurukul-vidyarthi-books',
       title: '1 ब्रह्मचारी विद्यार्थी पाठ्यसामग्री व वस्त्र',
-      amount: 1100,
+      amount: 2200,
       description: 'धोती, कुर्ता, वैदिक पुस्तकें, लेखन सामग्री एवं आसन व्यवस्था।',
       popular: false,
     },
     {
       id: 'gurukul-vidyarthi-month',
       title: '1 विद्यार्थी का मासिक संपूर्ण शिक्षण व आवास',
-      amount: 2500,
+      amount: 5000,
       description: 'वेद-वेदांग, संस्कृत, आधुनिक गणित एवं निःशुल्क आवास-भोजन।',
       popular: true,
     },
     {
       id: 'gurukul-pustakalaya-seva',
       title: 'गुरुकुल पुस्तकालय एवं ग्रंथ संरक्षण सेवा',
-      amount: 5100,
+      amount: 10200,
       description: 'वेद, उपनिषद, दर्शन, रामायण व विज्ञान ग्रंथों का संकलन।',
       popular: false,
     },
     {
       id: 'gurukul-acharyashri-seva',
       title: 'आचार्य एवं अध्यापक मानदेय सेवा',
-      amount: 11000,
+      amount: 22000,
       description: 'विद्वान आचार्यों का ससम्मान मानदेय एवं शैक्षिक प्रबंधन कोष।',
       popular: false,
     },
     {
       id: 'gurukul-vidyarthi-annual',
       title: '1 विद्यार्थी का संपूर्ण वार्षिक विद्यादान संकल्प',
-      amount: 31000,
+      amount: 62000,
       description: 'वर्ष भर का संपूर्ण शिक्षण, भोजन, आवास, स्वास्थ्य व संस्कार।',
       popular: false,
     },
     {
       id: 'gurukul-kaksha-nirman',
       title: 'अध्ययन कक्ष (स्मार्ट गुरुकुल क्लासरूम) निर्माण',
-      amount: 101000,
+      amount: 202000,
       description: 'वैदिक वातावरण युक्त पक्के शिक्षण कक्ष, पंखे, लाइट व कंप्यूटर डेस्क।',
       popular: false,
     },
@@ -81,7 +81,7 @@ export const GurukulAbhiyanView: React.FC<GurukulAbhiyanViewProps> = ({ onOpenDo
 
           <div className="pt-3 flex flex-wrap items-center justify-center gap-3">
             <button
-              onClick={() => onOpenDonate('gurukul-expansion-seva', 2500)}
+              onClick={() => onOpenDonate('gurukul-expansion-seva', 5000)}
               className="px-7 py-3 bg-[#5B2A1B] hover:bg-[#3E1B10] text-[#FAF7F2] font-bold text-sm sm:text-base rounded-md transition-all shadow-sm hover:shadow-md cursor-pointer"
             >
               विद्यादान सेवा समर्पित करें

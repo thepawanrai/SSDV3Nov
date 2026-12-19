@@ -55,10 +55,10 @@ export const CAMPAIGN_GOALS: CampaignGoal[] = [
     subtitle: '11,000 वृक्षों के पावन महासंकल्प का प्रथम चरण - 5 वर्षों के पोषण व संरक्षण सहित',
     impactMessage: 'प्रथम चरण में अब तक ₹2.36 लाख से अधिक (236+ वृक्ष) का पावन सहयोग प्राप्त हो चुका है! अभियान तीव्र गति से निरंतर प्रगति पर है। शेष वृक्षों के संकल्प हेतु आप भी सहभागी बनें।',
     suggestedTiers: [
-      { amount: 1001, label: '1 वृक्ष (₹1,001)' },
-      { amount: 2001, label: '2 वृक्ष (₹2,001)' },
-      { amount: 5001, label: '5 वृक्ष (₹5,001)', highlight: true },
-      { amount: 11000, label: '11 वृक्ष (₹11,000)' }
+      { amount: 2002, label: '1 वृक्ष (₹2,002)' },
+      { amount: 4002, label: '2 वृक्ष (₹4,002)' },
+      { amount: 10002, label: '5 वृक्ष (₹10,002)', highlight: true },
+      { amount: 22000, label: '11 वृक्ष (₹22,000)' }
     ],
     accentGradient: 'from-emerald-700 via-emerald-800 to-emerald-900',
     barGradient: 'from-emerald-500 via-emerald-600 to-emerald-800',
@@ -82,10 +82,10 @@ export const CAMPAIGN_GOALS: CampaignGoal[] = [
     subtitle: 'पारंपरिक नागर शैली का दिव्य शिखर मंदिर - गर्भगृह व आधार स्तंभों का पावन निर्माण',
     impactMessage: 'प्रथम चरण में केवल 280 वर्ग फीट शिला सेवा शेष है। ठाकुर जी के गर्भगृह में अपने नाम की पावन शिला समर्पित करें।',
     suggestedTiers: [
-      { amount: 2600, label: 'आधा वर्ग फीट (₹2,600)' },
-      { amount: 5100, label: '1 वर्ग फीट शिला (₹5,100)', highlight: true },
-      { amount: 11000, label: '2 वर्ग फीट (₹11,000)' },
-      { amount: 51000, label: '10 वर्ग फीट (₹51,000)' }
+      { amount: 5200, label: 'आधा वर्ग फीट (₹5,200)' },
+      { amount: 10200, label: '1 वर्ग फीट शिला (₹10,200)', highlight: true },
+      { amount: 22000, label: '2 वर्ग फीट (₹22,000)' },
+      { amount: 102000, label: '10 वर्ग फीट (₹1,02,000)' }
     ],
     accentGradient: 'from-[#5B2A1B] via-[#481E13] to-[#3E1B10]',
     barGradient: 'from-[#DFB25A] via-[#B34909] to-[#5B2A1B]',
@@ -109,10 +109,10 @@ export const CAMPAIGN_GOALS: CampaignGoal[] = [
     subtitle: 'निराश्रित देशी गोवंश का नित्य दलिया, हरा चारा, उपचार एवं साधु-संत महाप्रसादम',
     impactMessage: 'इस माह के लक्ष्य का 84% पूर्ण हो चुका है! गोमाता के हरे चारे और नित्य अन्नक्षेत्र हेतु मात्र ₹81,500 का सहयोग शेष है।',
     suggestedTiers: [
-      { amount: 2100, label: 'गो-ग्रास सेवा (₹2,100)' },
-      { amount: 3100, label: '1 दिन हरा चारा (₹3,100)', highlight: true },
-      { amount: 5100, label: '1 दिन सम्पूर्ण गो-भोजन (₹5,100)' },
-      { amount: 11000, label: 'अन्न दान / प्रसादम् (₹11,000)' }
+      { amount: 4200, label: 'गो-ग्रास सेवा (₹4,200)' },
+      { amount: 6200, label: '1 दिन हरा चारा (₹6,200)', highlight: true },
+      { amount: 10200, label: '1 दिन सम्पूर्ण गो-भोजन (₹10,200)' },
+      { amount: 22000, label: 'अन्न दान / प्रसादम् (₹22,000)' }
     ],
     accentGradient: 'from-[#793A27] via-[#5B2A1B] to-[#3E1B10]',
     barGradient: 'from-[#DFB25A] via-[#793A27] to-[#3E1B10]',

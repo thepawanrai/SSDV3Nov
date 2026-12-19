@@ -58,12 +58,12 @@ export const HeroSlider: React.FC<HeroSliderProps> = ({ onOpenDonate, onOpenLigh
       tag: 'महाअभियान 1 • पर्यावरण एवं धरा संरक्षण',
       title: '1. वृक्षारोपण महाअभियान',
       subtitle: '11,000 वृक्षों का पावन संकल्प • प्रथम चरण: 1,100 वृक्ष (सक्रिय व प्रगतिशील)',
-      desc: 'प्रकृति एवं भावी पीढ़ियों के कल्याण हेतु महाअभियान प्रारंभ। प्रथम चरण में ₹2.36 लाख+ जनसहयोग प्राप्त। मात्र ₹1,001 में 5 वर्ष संरक्षण सहित वृक्ष समर्पित करें।',
+      desc: 'प्रकृति एवं भावी पीढ़ियों के कल्याण हेतु महाअभियान प्रारंभ। प्रथम चरण में ₹2.36 लाख+ जनसहयोग प्राप्त। मात्र ₹2,002 में 5 वर्ष संरक्षण सहित वृक्ष समर्पित करें।',
       image: '/Satelight Image of Satya Sanatan Dham.png',
       fallbackImage: '/assets/satellite-site.jpg',
       primaryCta: {
-        label: 'वृक्ष सेवा करें (₹1,001)',
-        onClick: () => onOpenDonate('vriksharopan-seva', 1001)
+        label: 'वृक्ष सेवा करें (₹2,002)',
+        onClick: () => onOpenDonate('vriksharopan-seva', 2002)
       },
       secondaryCta: {
         label: 'वृक्षारोपण अभियान विवरण',
@@ -80,8 +80,8 @@ export const HeroSlider: React.FC<HeroSliderProps> = ({ onOpenDonate, onOpenLigh
       image: '/2.png',
       fallbackImage: '/assets/temple-hero.jpg',
       primaryCta: {
-        label: 'गौ सेवा करें (₹2,100)',
-        onClick: () => onOpenDonate('gau-mata-seva', 2100)
+        label: 'गौ सेवा करें (₹4,200)',
+        onClick: () => onOpenDonate('gau-mata-seva', 4200)
       },
       secondaryCta: {
         label: 'गौ सेवा अभियान',
@@ -98,8 +98,8 @@ export const HeroSlider: React.FC<HeroSliderProps> = ({ onOpenDonate, onOpenLigh
       image: '/3.png',
       fallbackImage: '/1.png',
       primaryCta: {
-        label: 'पावन शिला सेवा (₹5,100)',
-        onClick: () => onOpenDonate('mandir-nirman-seva', 5100)
+        label: 'पावन शिला सेवा (₹10,200)',
+        onClick: () => onOpenDonate('mandir-nirman-seva', 10200)
       },
       secondaryCta: {
         label: 'मंदिर निर्माण अभियान',
@@ -116,8 +116,8 @@ export const HeroSlider: React.FC<HeroSliderProps> = ({ onOpenDonate, onOpenLigh
       image: '/4.png',
       fallbackImage: '/1.png',
       primaryCta: {
-        label: 'अन्नदान सेवा (₹2,500)',
-        onClick: () => onOpenDonate('anna-daan-seva', 2500)
+        label: 'अन्नदान सेवा (₹5,000)',
+        onClick: () => onOpenDonate('anna-daan-seva', 5000)
       },
       secondaryCta: {
         label: 'अन्नदान अभियान',
@@ -134,8 +134,8 @@ export const HeroSlider: React.FC<HeroSliderProps> = ({ onOpenDonate, onOpenLigh
       image: '/5.png',
       fallbackImage: '/1.png',
       primaryCta: {
-        label: 'विद्यादान सेवा (₹2,500)',
-        onClick: () => onOpenDonate('gurukul-expansion-seva', 2500)
+        label: 'विद्यादान सेवा (₹5,000)',
+        onClick: () => onOpenDonate('gurukul-expansion-seva', 5000)
       },
       secondaryCta: {
         label: 'गुरुकुल अभियान',

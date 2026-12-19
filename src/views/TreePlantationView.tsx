@@ -49,8 +49,8 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [openFaq, setOpenFaq] = useState<number | null>(0);
 
-  // Exact rate from primary Google Antigravity landing page: ₹1,001 per tree
-  const baseRate = siteConfig.treeCampaign.baseRatePerTree || 1001;
+  // Doubled rate: ₹2,002 per tree
+  const baseRate = siteConfig.treeCampaign.baseRatePerTree || 2002;
 
   const currentAmount =
     siteConfig.treeCampaign.tiers.find((t) => t.count === selectedTrees)?.amount ||
@@ -100,7 +100,7 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
     }
   };
 
-  const shareText = `सत्य सनातन धाम का वृक्षारोपण महाअभियान (11,000 वृक्ष संकल्प)। 11 अक्टूबर 2026 (शारदीय नवरात्रि)। आप भी ₹1,001 में 1 वृक्ष (5 वर्ष संरक्षण सहित) समर्पित करें: https://abhiyan.satyasanatandham.org/`;
+  const shareText = `सत्य सनातन धाम का वृक्षारोपण महाअभियान (11,000 वृक्ष संकल्प)। 11 अक्टूबर 2026 (शारदीय नवरात्रि)। आप भी ₹2,002 में 1 वृक्ष (5 वर्ष संरक्षण सहित) समर्पित करें: https://abhiyan.satyasanatandham.org/`;
 
   const faqs = [
     {
@@ -112,8 +112,8 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
       a: "इस संपूर्ण महाअभियान का समग्र संकल्प 11,000 वृक्षों के रोपण एवं संवर्धन का है। प्रथम चरण का लक्ष्य 1,100 वृक्षों का है।"
     },
     {
-      q: "₹1,001 प्रति वृक्ष की सहयोग राशि में क्या सम्मिलित है?",
-      a: "प्रत्येक वृक्ष सेवा में ₹501 पौधा क्रय मूल्य तथा ₹500 अगले 5 वर्षों तक नियमित जल सिंचन, जैविक खाद, सुरक्षा घेरा (Tree Guard) एवं सर्वांगीण पोषण संरक्षण सम्मिलित है।"
+      q: "₹2,002 प्रति वृक्ष की सहयोग राशि में क्या सम्मिलित है?",
+      a: "प्रत्येक वृक्ष सेवा में ₹1,002 पौधा क्रय मूल्य तथा ₹1,000 अगले 5 वर्षों तक नियमित जल सिंचन, जैविक खाद, सुरक्षा घेरा (Tree Guard) एवं सर्वांगीण पोषण संरक्षण सम्मिलित है।"
     },
     {
       q: "क्या मैं वृक्ष किसी के नाम समर्पित कर सकता/सकती हूँ?",
@@ -185,7 +185,7 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
               className="px-7 py-3.5 bg-[#5B2A1B] hover:bg-[#3E1B10] text-[#FAF7F2] font-bold text-sm sm:text-base rounded-xl transition-all shadow-md hover:shadow-lg cursor-pointer inline-flex items-center space-x-2 transform hover:-translate-y-0.5"
             >
               <Heart className="w-4 h-4 fill-current text-[#DFB25A]" />
-              <span>वृक्ष सेवा संकल्प लें (₹{currentAmount})</span>
+              <span>वृक्ष सेवा संकल्प लें (₹{currentAmount.toLocaleString('en-IN')})</span>
             </a>
 
             <a
@@ -327,10 +327,10 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
         {/* Cost Breakdown Callout Banner */}
         <div className="bg-[#EAF5EC] border border-[#265B33]/30 rounded-2xl p-5 sm:p-6 text-center max-w-2xl mx-auto shadow-xs space-y-1.5">
           <span className="text-xs font-bold uppercase tracking-wider text-[#265B33]">
-            पारदर्शी लागत संरचना (1 वृक्ष = ₹1,001)
+            पारदर्शी लागत संरचना (1 वृक्ष = ₹2,002)
           </span>
           <div className="font-serif text-2xl sm:text-3xl font-bold text-[#265B33]">
-            ₹501 पौधा मूल्य + ₹500 5 वर्ष संरक्षण = ₹1,001
+            ₹1,002 पौधा मूल्य + ₹1,000 5 वर्ष संरक्षण = ₹2,002
           </div>
           <p className="text-xs text-[#194023] leading-relaxed">
             * इसमें पौधे का क्रय, सुरक्षा ट्री-गार्ड (Tree Guard), 5 वर्षों तक नियमित जल सिंचन, जैविक खाद एवं सर्वांगीण पोषण सम्मिलित है।
@@ -396,7 +396,7 @@ export const TreePlantationView: React.FC<TreePlantationViewProps> = ({
             अधिक संख्या में वृक्ष सेवा करना चाहते हैं?
           </span>
           <p className="text-xs text-[#6E5046]">
-            स्वेच्छा से जितनी चाहें उतनी वृक्ष संख्या चुनें (₹1,001 प्रति वृक्ष):
+            स्वेच्छा से जितनी चाहें उतनी वृक्ष संख्या चुनें (₹2,002 प्रति वृक्ष):
           </p>
 
           <div className="flex items-center justify-center space-x-4">

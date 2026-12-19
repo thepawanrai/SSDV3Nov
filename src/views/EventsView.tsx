@@ -57,10 +57,10 @@ export const EventsView: React.FC<EventsViewProps> = ({ onNavigate, onOpenDonate
                 अभियान विवरण देखें
               </button>
               <button
-                onClick={() => onOpenDonate('vriksharopan-seva', 100)}
+                onClick={() => onOpenDonate('vriksharopan-seva', 200)}
                 className="px-5 py-2 bg-[#5B2A1B] text-[#FAF7F2] font-bold text-xs rounded hover:bg-[#3E1B10] transition-colors cursor-pointer"
               >
-                वृक्ष सेवा करें (₹100)
+                वृक्ष सेवा करें (₹200)
               </button>
             </div>
           </div>

@@ -107,11 +107,11 @@ export const TempleView: React.FC<TempleViewProps> = ({ onOpenLightbox }) => {
             </p>
           </div>
           <Link
-            to="/donate?seva=mandir-nirman-1sqft&amount=5100"
+            to="/donate?seva=mandir-nirman-1sqft&amount=10200"
             className="px-5 py-2.5 bg-white hover:bg-[#F1F5F9] text-[#5B2A1B] text-xs sm:text-sm font-bold rounded-md transition-colors shadow-md self-start sm:self-auto cursor-pointer inline-flex items-center space-x-1.5"
           >
             <Heart className="w-4 h-4 fill-current text-[#793A27]" />
-            <span>मंदिर निर्माण सेवा (₹5,100/sq.ft)</span>
+            <span>मंदिर निर्माण सेवा (₹10,200/sq.ft)</span>
           </Link>
         </div>
       </div>

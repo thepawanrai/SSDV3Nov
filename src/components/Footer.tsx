@@ -25,7 +25,7 @@ export const Footer: React.FC = () => {
               to="/tree-plantation"
               className="px-5 py-2.5 bg-white hover:bg-[#F8FAFC] text-[#194023] text-sm font-bold rounded-md transition-colors cursor-pointer border border-[#265B33]/40 shadow-2xs"
             >
-              वृक्ष सेवा (₹1,001 से)
+              वृक्ष सेवा (₹2,002 से)
             </Link>
             <Link
               to="/donate"

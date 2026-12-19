@@ -9,47 +9,47 @@ interface NashaMuktiAbhiyanViewProps {
 }
 
 export const NashaMuktiAbhiyanView: React.FC<NashaMuktiAbhiyanViewProps> = ({ onOpenDonate }) => {
-  const [selectedQrAmount, setSelectedQrAmount] = useState<number>(2100);
+  const [selectedQrAmount, setSelectedQrAmount] = useState<number>(4200);
   const nashaTiers = [
     {
       id: 'nasha-mukti-patrak-prachar',
       title: 'जन-जागरण साहित्य व संकल्प पत्रक',
-      amount: 501,
+      amount: 1002,
       description: 'ग्रामीण क्षेत्रों में नशा मुक्ति पत्रक, शपथ पत्र एवं जागरूकता सामग्री का वितरण।',
       popular: false,
     },
     {
       id: 'nasha-mukti-counseling-camp',
       title: '1 ग्रामीण नशा मुक्ति परामर्श शिविर',
-      amount: 2100,
+      amount: 4200,
       description: 'गाँव में निःशुल्क स्वास्थ्य परीक्षण, मनोवैज्ञानिक काउंसलिंग एवं योग मार्गदर्शन शिविर।',
       popular: true,
     },
     {
       id: 'nasha-mukti-youth-sports',
       title: 'युवा ऊर्जा दिशा-परिवर्तन एवं खेल सामग्री',
-      amount: 5100,
+      amount: 10200,
       description: 'ग्रामीण युवाओं को नशे से हटाकर वॉलीबॉल, योग, अखाड़ा एवं खेलकूद से जोड़ना।',
       popular: false,
     },
     {
       id: 'nasha-mukti-parivar-punarvas',
       title: 'पीड़ित परिवार पुनर्वास एवं औषधीय सहयोग',
-      amount: 11000,
+      amount: 22000,
       description: 'गंभीर रूप से प्रभावित युवाओं का आयुर्वेदिक नशामुक्ति उपचार व पारिवारिक संबल।',
       popular: false,
     },
     {
       id: 'nasha-mukti-model-village',
       title: 'एक संपूर्ण ग्राम नशा-मुक्त संकल्प अभियान',
-      amount: 25000,
+      amount: 50000,
       description: 'एक चयनित गाँव में सघन 3-मासिक अभियान चलाकर गाँव को व्यसनमुक्त बनाने का लक्ष्य।',
       popular: false,
     },
     {
       id: 'nasha-mukti-kendra-nirman',
       title: 'धाम नशा मुक्ति व संस्कार परामर्श केंद्र सेवा',
-      amount: 51000,
+      amount: 102000,
       description: 'सत्य सनातन धाम में स्थायी परामर्श केंद्र, योगशाला एवं हेल्पडेस्क की स्थापना।',
       popular: false,
     },
@@ -80,7 +80,7 @@ export const NashaMuktiAbhiyanView: React.FC<NashaMuktiAbhiyanViewProps> = ({ on
 
           <div className="pt-3 flex flex-wrap items-center justify-center gap-3">
             <button
-              onClick={() => onOpenDonate('nasha-mukti-counseling-camp', 2100)}
+              onClick={() => onOpenDonate('nasha-mukti-counseling-camp', 4200)}
               className="px-7 py-3 bg-[#5B2A1B] hover:bg-[#3E1B10] text-[#FAF7F2] font-bold text-sm sm:text-base rounded-md transition-all shadow-sm hover:shadow-md cursor-pointer"
             >
               नशा मुक्ति अभियान में सहयोग करें

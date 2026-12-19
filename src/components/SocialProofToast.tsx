@@ -27,7 +27,7 @@ const SOCIAL_PROOF_ITEMS: SocialProofItem[] = [
     avatarSrc: '/images/social-proof/rajesh.png',
     city: 'अयोध्या',
     actionPrefix: 'ने अभी',
-    highlightText: 'गौ सेवा हेतु ₹2,100 समर्पित किए',
+    highlightText: 'गौ सेवा हेतु ₹4,200 समर्पित किए',
     timeAgo: '5 मिनट पहले',
   },
   {
@@ -53,7 +53,7 @@ const SOCIAL_PROOF_ITEMS: SocialProofItem[] = [
     avatarSrc: '/images/social-proof/anita.png',
     city: 'वाराणसी',
     actionPrefix: 'ने अभी',
-    highlightText: 'मंदिर निर्माण शिला सेवा हेतु ₹5,100 समर्पित किए',
+    highlightText: 'मंदिर निर्माण शिला सेवा हेतु ₹10,200 समर्पित किए',
     timeAgo: '8 मिनट पहले',
   },
   {
@@ -70,7 +70,7 @@ const SOCIAL_PROOF_ITEMS: SocialProofItem[] = [
     avatarSrc: '/images/social-proof/mahesh.png',
     city: 'दिल्ली',
     actionPrefix: 'ने अभी',
-    highlightText: 'अन्नदान महाअभियान हेतु ₹2,500 समर्पित किए',
+    highlightText: 'अन्नदान महाअभियान हेतु ₹5,000 समर्पित किए',
     timeAgo: '11 मिनट पहले',
   },
   {
@@ -80,7 +80,7 @@ const SOCIAL_PROOF_ITEMS: SocialProofItem[] = [
     avatarSrc: '/images/social-proof/sunita.png',
     city: 'प्रयागराज',
     actionPrefix: 'ने अभी',
-    highlightText: 'वृक्षारोपण सेवा हेतु ₹1,001 समर्पित किए',
+    highlightText: 'वृक्षारोपण सेवा हेतु ₹2,002 समर्पित किए',
     timeAgo: '14 मिनट पहले',
   },
   {
@@ -159,12 +159,12 @@ export const SocialProofToast: React.FC<SocialProofToastProps> = ({ suspended = 
   return (
     <div
       aria-live="polite"
-      className="fixed bottom-[114px] md:bottom-5 left-3 right-3 sm:right-auto sm:left-5 z-30 pointer-events-none overflow-hidden py-1 flex justify-center sm:justify-start"
+      className="fixed bottom-[110px] md:bottom-4 left-3 right-3 sm:right-auto sm:left-4 z-30 pointer-events-none overflow-hidden py-1 flex justify-center sm:justify-start"
     >
       <div
         onMouseEnter={() => setIsHovered(true)}
         onMouseLeave={() => setIsHovered(false)}
-        className={`pointer-events-auto relative inline-flex items-center gap-3 max-w-[calc(100vw-24px)] sm:max-w-[390px] rounded-lg bg-white/95 backdrop-blur-md border border-[#DFB25A]/55 pl-3 pr-8 py-2.5 shadow-[0_10px_28px_-6px_rgba(62,27,16,0.22)] transition-all duration-300 ${
+        className={`pointer-events-auto relative inline-flex items-center gap-2.5 max-w-[300px] sm:max-w-[315px] rounded-lg bg-white/95 backdrop-blur-md border border-[#DFB25A]/55 pl-2.5 pr-6 py-1.5 shadow-[0_8px_20px_-6px_rgba(62,27,16,0.2)] transition-all duration-300 ${
           isVisible
             ? 'translate-y-0 opacity-100 ease-out'
             : 'translate-y-[140%] opacity-0 ease-in pointer-events-none'
@@ -172,12 +172,12 @@ export const SocialProofToast: React.FC<SocialProofToastProps> = ({ suspended = 
       >
         {/* Left Visual Indicator */}
         {item.kind === 'live' ? (
-          <div className="relative shrink-0 w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-[#EAF5EC] border border-[#265B33]/30 flex items-center justify-center">
-            <span className="absolute w-4 h-4 rounded-full bg-emerald-400/50 animate-ping" />
-            <span className="relative w-3 h-3 rounded-full bg-[#265B33] shadow-sm shadow-[#265B33]/40" />
+          <div className="relative shrink-0 w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-[#EAF5EC] border border-[#265B33]/30 flex items-center justify-center">
+            <span className="absolute w-3.5 h-3.5 rounded-full bg-emerald-400/50 animate-ping" />
+            <span className="relative w-2.5 h-2.5 rounded-full bg-[#265B33] shadow-sm shadow-[#265B33]/40" />
           </div>
         ) : (
-          <div className="relative shrink-0 w-10 h-10 sm:w-11 sm:h-11 rounded-full overflow-hidden border border-[#DFB25A]/70 shadow-xs bg-[#F8FAFC]">
+          <div className="relative shrink-0 w-8 h-8 sm:w-9 sm:h-9 rounded-full overflow-hidden border border-[#DFB25A]/70 shadow-xs bg-[#F8FAFC]">
             <img
               src={item.avatarSrc}
               alt={item.name || ''}
@@ -188,7 +188,7 @@ export const SocialProofToast: React.FC<SocialProofToastProps> = ({ suspended = 
 
         {/* Notification Content (100% Hindi) */}
         <div className="min-w-0 flex flex-col">
-          <p className="text-[12.5px] sm:text-[13px] leading-snug text-[#2D2421]">
+          <p className="text-[11px] sm:text-[11.5px] leading-snug text-[#2D2421]">
             {item.kind === 'live' ? (
               <>
                 <span className="font-bold text-[#5B2A1B]">{item.liveCount}</span>{' '}
@@ -199,7 +199,7 @@ export const SocialProofToast: React.FC<SocialProofToastProps> = ({ suspended = 
               <>
                 <span className="font-bold text-[#5B2A1B]">{item.name}</span>
                 {item.city ? (
-                  <span className="text-[#793A27]/80 text-[11.5px]"> ({item.city})</span>
+                  <span className="text-[#793A27]/80 text-[10px]"> ({item.city})</span>
                 ) : null}{' '}
                 <span className="text-[#3E2B23]">{item.actionPrefix} </span>
                 <span className="font-semibold text-[#793A27]">{item.highlightText}</span>
@@ -208,7 +208,7 @@ export const SocialProofToast: React.FC<SocialProofToastProps> = ({ suspended = 
           </p>
 
           {/* Timestamp + Verified by Satya Sanatan Dham */}
-          <div className="flex items-center gap-1.5 mt-0.5 text-[11px] text-[#793A27]/80">
+          <div className="flex items-center gap-1 mt-0.5 text-[10px] text-[#793A27]/80">
             {item.timeAgo && (
               <>
                 <span>{item.timeAgo}</span>
@@ -216,8 +216,8 @@ export const SocialProofToast: React.FC<SocialProofToastProps> = ({ suspended = 
               </>
             )}
             <span className="inline-flex items-center gap-1 font-medium text-[#194023]">
-              <span className="inline-flex items-center justify-center w-3.5 h-3.5 rounded-full bg-[#265B33] text-white shrink-0">
-                <Check className="w-2.5 h-2.5 stroke-[3]" />
+              <span className="inline-flex items-center justify-center w-3 h-3 rounded-full bg-[#265B33] text-white shrink-0">
+                <Check className="w-2 h-2 stroke-[3]" />
               </span>
               <span>सत्य सनातन धाम द्वारा सत्यापित</span>
             </span>
@@ -229,9 +229,9 @@ export const SocialProofToast: React.FC<SocialProofToastProps> = ({ suspended = 
           type="button"
           onClick={() => setIsDismissed(true)}
           aria-label="सूचना बंद करें"
-          className="absolute top-1.5 right-1.5 p-0.5 rounded text-[#793A27]/60 hover:text-[#5B2A1B] hover:bg-[#F1F5F9] transition-colors cursor-pointer"
+          className="absolute top-1 right-1 p-0.5 rounded text-[#793A27]/60 hover:text-[#5B2A1B] hover:bg-[#F1F5F9] transition-colors cursor-pointer"
         >
-          <X className="w-3 h-3" />
+          <X className="w-2.5 h-2.5" />
         </button>
       </div>
     </div>

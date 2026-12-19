@@ -136,18 +136,18 @@ export const siteConfig = {
     currentPlanted: 0,
     location: "सत्य सनातन धाम, ग्राम – पासुन, मौदहा, जनपद – हमीरपुर, उत्तर प्रदेश – 210507",
     costBreakdownPerTree: {
-      treeCost: 501,
+      treeCost: 1002,
       maintenanceYears: 5,
-      maintenanceCost: 500,
-      totalPerTree: 1001
+      maintenanceCost: 1000,
+      totalPerTree: 2002
     },
-    baseRatePerTree: 1001,
+    baseRatePerTree: 2002,
     tiers: [
-      { count: 1, amount: 1001, label: "1 वृक्ष", badge: "प्रारंभिक सेवा", treeCost: 501, maintenanceCost: 500, description: "1 पावन वृक्ष का रोपण एवं 5 वर्षों तक संपूर्ण संरक्षण" },
-      { count: 2, amount: 2001, label: "2 वृक्ष", badge: "शुभ संकल्प", treeCost: 1002, maintenanceCost: 999, description: "2 वृक्षों का रोपण एवं 5 वर्षों तक नियमित देखभाल" },
-      { count: 3, amount: 3001, label: "3 वृक्ष", badge: "सद्भावना सेवा", treeCost: 1503, maintenanceCost: 1498, description: "3 वृक्षों का रोपण व 5 वर्ष का संपूर्ण पोषण" },
-      { count: 4, amount: 4001, label: "4 वृक्ष", badge: "समृद्धि सेवा", treeCost: 2004, maintenanceCost: 1997, description: "4 वृक्षों का पावन योगदान व 5 वर्ष संरक्षण" },
-      { count: 5, amount: 5001, label: "5 वृक्ष", badge: "सर्वाधिक लोकप्रिय", treeCost: 2505, maintenanceCost: 2496, description: "5 फलदार/छायादार वृक्ष एवं 5 वर्ष तक पूर्ण संरक्षण", popular: true }
+      { count: 1, amount: 2002, label: "1 वृक्ष", badge: "प्रारंभिक सेवा", treeCost: 1002, maintenanceCost: 1000, description: "1 पावन वृक्ष का रोपण एवं 5 वर्षों तक संपूर्ण संरक्षण" },
+      { count: 2, amount: 4002, label: "2 वृक्ष", badge: "शुभ संकल्प", treeCost: 2004, maintenanceCost: 1998, description: "2 वृक्षों का रोपण एवं 5 वर्षों तक नियमित देखभाल" },
+      { count: 3, amount: 6002, label: "3 वृक्ष", badge: "सद्भावना सेवा", treeCost: 3006, maintenanceCost: 2996, description: "3 वृक्षों का रोपण व 5 वर्ष का संपूर्ण पोषण" },
+      { count: 4, amount: 8002, label: "4 वृक्ष", badge: "समृद्धि सेवा", treeCost: 4008, maintenanceCost: 3994, description: "4 वृक्षों का पावन योगदान व 5 वर्ष संरक्षण" },
+      { count: 5, amount: 10002, label: "5 वृक्ष", badge: "सर्वाधिक लोकप्रिय", treeCost: 5010, maintenanceCost: 4992, description: "5 फलदार/छायादार वृक्ष एवं 5 वर्ष तक पूर्ण संरक्षण", popular: true }
     ],
     dedicationOccasions: [
       { id: "parents", icon: "❤️", label: "माता-पिता के नाम" },
@@ -163,7 +163,7 @@ export const siteConfig = {
         name: "पीयूष सिंह (Piyush Singh)",
         city: "लखनऊ (Lucknow)",
         trees: 1,
-        amount: 1001,
+        amount: 2002,
         dedication: "बच्चों के उज्ज्वल भविष्य हेतु",
         avatarText: "PS",
         avatarBg: "#5B2A1B"
@@ -172,7 +172,7 @@ export const siteConfig = {
         name: "सुनीता वर्मा (Sunita Verma)",
         city: "कानपुर (Kanpur)",
         trees: 2,
-        amount: 2001,
+        amount: 4002,
         dedication: "पूज्य माता-पिता के नाम",
         avatarText: "SV",
         avatarBg: "#793A27"
@@ -181,7 +181,7 @@ export const siteConfig = {
         name: "राजेश कुमार शर्मा (Rajesh Sharma)",
         city: "हमीरपुर (Hamirpur)",
         trees: 5,
-        amount: 5001,
+        amount: 10002,
         dedication: "परिवार के सुख-समृद्धि एवं शांति हेतु",
         avatarText: "RS",
         avatarBg: "#265B33"
@@ -190,7 +190,7 @@ export const siteConfig = {
         name: "डॉ. अरविन्द पटेल (Dr. Arvind Patel)",
         city: "प्रयागराज (Prayagraj)",
         trees: 3,
-        amount: 3001,
+        amount: 6002,
         dedication: "पूर्वजों की पावन पुण्यस्मृति में",
         avatarText: "AP",
         avatarBg: "#B34909"
@@ -199,7 +199,7 @@ export const siteConfig = {
         name: "मीनाक्षी एवं आलोक गुप्ता (M. & A. Gupta)",
         city: "नोएडा (Noida)",
         trees: 2,
-        amount: 2001,
+        amount: 4002,
         dedication: "विवाह की 10वीं वर्षगांठ के पावन अवसर पर",
         avatarText: "AG",
         avatarBg: "#3E1B10"
@@ -237,9 +237,9 @@ export const sevasData: SevaItem[] = [
     categoryHindi: "मुख्य सेवा",
     hindiName: "वृक्षारोपण अभियान",
     englishName: "Tree Plantation Campaign",
-    description: "11,000 वृक्षों का पावन महासंकल्प (प्रथम चरण: 1,100 वृक्ष - 11 अक्टूबर 2026, शारदीय नवरात्रि)। प्रति वृक्ष ₹501 पौधा मूल्य + ₹500 5-वर्षीय पोषण, संरक्षण एवं जल प्रबंधन।",
-    amount: 1001,
-    amountDisplay: "₹1,001 (प्रति वृक्ष, 5 वर्ष संरक्षण सहित)",
+    description: "11,000 वृक्षों का पावन महासंकल्प (प्रथम चरण: 1,100 वृक्ष - 11 अक्टूबर 2026, शारदीय नवरात्रि)। प्रति वृक्ष ₹1,002 पौधा मूल्य + ₹1,000 5-वर्षीय पोषण, संरक्षण एवं जल प्रबंधन।",
+    amount: 2002,
+    amountDisplay: "₹2,002 (प्रति वृक्ष, 5 वर्ष संरक्षण सहित)",
     purpose: "पौधा खरीद, सुरक्षा घेरा (Tree Guard), 5 वर्षों तक नियमित जल सिंचन, जैविक खाद एवं सर्वांगीण पोषण।",
     featured: true
   },
@@ -250,8 +250,8 @@ export const sevasData: SevaItem[] = [
     hindiName: "गौ माता सेवा",
     englishName: "Cow Seva (Gau Seva)",
     description: "धाम में निराश्रित एवं सुरभित देशी गोवंश का पालन-पोषण, हरा चारा, दलिया एवं औषधीय देखरेख।",
-    amount: 2100,
-    amountDisplay: "₹2,100",
+    amount: 4200,
+    amountDisplay: "₹4,200",
     purpose: "गोवंश का नित्य आहार, स्वच्छता और सुव्यवस्थित गोशाला संचालन।",
     featured: true
   },
@@ -262,8 +262,8 @@ export const sevasData: SevaItem[] = [
     hindiName: "मंदिर निर्माण सेवा",
     englishName: "Temple Construction Seva",
     description: "श्री श्री राधा कृष्ण बिहारी जी के भव्य मंदिर के निर्माण में पावन शिला एवं स्तंभों हेतु सहयोग।",
-    amount: 5100,
-    amountDisplay: "₹5,100 (प्रति वर्ग फिट)",
+    amount: 10200,
+    amountDisplay: "₹10,200 (प्रति वर्ग फिट)",
     purpose: "सैंडस्टोन नक्काशी, आधार सुदृढ़ीकरण एवं गर्भगृह निर्माण सामग्री।",
     featured: true
   },
@@ -284,8 +284,8 @@ export const sevasData: SevaItem[] = [
     hindiName: "अन्न दान सेवा (प्रसादम)",
     englishName: "Food for Life / Anna Daan",
     description: "मंदिर एवं धाम में आने वाले साधु-संतों, भक्तों और जरूरतमंदों के लिए नित्य एवं साप्ताहिक भंडारा प्रसाद।",
-    amount: 11000,
-    amountDisplay: "₹11,000",
+    amount: 22000,
+    amountDisplay: "₹22,000",
     purpose: "महाप्रसादम वितरण एवं अन्नक्षेत्र की निर्बाध सेवा।",
     featured: true
   },
@@ -296,8 +296,8 @@ export const sevasData: SevaItem[] = [
     hindiName: "साधु सेवा (एक दिन का साधु भोजन)",
     englishName: "Sadhu Seva (Full Day Meal)",
     description: "धाम में पधारने वाले तपस्वी साधु-संतों एवं सन्यासियों के लिए आदरपूर्वक सात्विक भोजन व सत्कार।",
-    amount: 21000,
-    amountDisplay: "₹21,000",
+    amount: 42000,
+    amountDisplay: "₹42,000",
     purpose: "साधु-संतों की सेवा, आतिथ्य एवं आहार व्यवस्था।",
     featured: true
   },
@@ -308,8 +308,8 @@ export const sevasData: SevaItem[] = [
     hindiName: "भगवान वस्त्र सेवा",
     englishName: "Deity Clothing Seva",
     description: "श्री श्री राधा कृष्ण बिहारी जी के दैनिक एवं विशेष उत्सवों के सुंदर वस्त्रों व पीतांबरी का अर्पण।",
-    amount: 11000,
-    amountDisplay: "₹11,000",
+    amount: 22000,
+    amountDisplay: "₹22,000",
     purpose: "ठाकुर जी के शयन एवं दिवस पोशाक का निर्माण व श्रृंगार।",
     featured: true
   },
@@ -320,8 +320,8 @@ export const sevasData: SevaItem[] = [
     hindiName: "गीता दान (108 पुस्तकें)",
     englishName: "Geeta Donation (108 Books)",
     description: "श्रीमद्भगवद्गीता के ज्ञान को जन-जन तक पहुँचाने हेतु 108 पावन प्रतियों का निःशुल्क वितरण।",
-    amount: 5100,
-    amountDisplay: "₹5,100",
+    amount: 10200,
+    amountDisplay: "₹10,200",
     purpose: "सनातन धर्म के मूलभूत ज्ञान का प्रचार एवं विद्यार्थियों में वितरण।",
     featured: true
   },
@@ -413,8 +413,8 @@ export const sevasData: SevaItem[] = [
     hindiName: "फल एवं फूल की सेवा",
     englishName: "Fruits & Flowers Seva",
     description: "दैनिक आरती, पुष्प माला और ताजे फलों के नैवेद्य का ठाकुर जी को अर्पण।",
-    amount: 5100,
-    amountDisplay: "₹5,100 (पुष्प सज्जा)",
+    amount: 10200,
+    amountDisplay: "₹10,200 (पुष्प सज्जा)",
     purpose: "पुष्प माला, श्रृंगार एवं मौसम के ताजे फल भोग।"
   },
   {
@@ -433,8 +433,8 @@ export const sevasData: SevaItem[] = [
     hindiName: "56 भोग मंदिर सेवा",
     englishName: "56 Bhog Temple Seva",
     description: "भगवान श्री श्री राधा कृष्ण बिहारी जी को 56 प्रकार के दिव्य व्यंजनों का विशेष भोग अर्पण।",
-    amount: 25000,
-    amountDisplay: "₹25,000",
+    amount: 50000,
+    amountDisplay: "₹50,000",
     purpose: "उत्सवों पर 56 भोग की शुद्ध तैयारी व प्रसाद वितरण।"
   },
   {
@@ -455,8 +455,8 @@ export const sevasData: SevaItem[] = [
     hindiName: "आजीवन सदस्यता (मंदिर सेवा)",
     englishName: "Life Membership (Temple Services)",
     description: "सत्य सनातन धाम के मंदिर सेवा परिवार से जीवनपर्यंत संबद्धता एवं विशेष आध्यात्मिक सान्निध्य।",
-    amount: 51000,
-    amountDisplay: "₹51,000",
+    amount: 102000,
+    amountDisplay: "₹1,02,000",
     purpose: "मंदिर के स्थायी सेवा कोष एवं निरंतर धार्मिक अनुष्ठान।"
   },
   {
@@ -466,8 +466,8 @@ export const sevasData: SevaItem[] = [
     hindiName: "पूरे दिन आरती सेवा",
     englishName: "Whole-Day Aarti Seva",
     description: "मंगला, राजभोग, संध्या और शयन - पूरे दिन की सभी आरतियों का पुण्य यजमानत्व।",
-    amount: 5100,
-    amountDisplay: "₹5,100",
+    amount: 10200,
+    amountDisplay: "₹10,200",
     purpose: "सभी आरतियों की धूप, दीप, कपूर, पुष्प एवं दक्षिणा।"
   },
   {
@@ -477,8 +477,8 @@ export const sevasData: SevaItem[] = [
     hindiName: "राजभोग सेवा",
     englishName: "Rajbhog Seva",
     description: "दोपहर में श्री ठाकुर जी को अर्पित किए जाने वाले मुख्य दिव्य राजभोग की पूर्ण सेवा।",
-    amount: 11000,
-    amountDisplay: "₹11,000",
+    amount: 22000,
+    amountDisplay: "₹22,000",
     purpose: "शुद्ध घी, मेवे, अनाज व सात्विक व्यंजनों से तैयार राजभोग।"
   },
   {
@@ -488,8 +488,8 @@ export const sevasData: SevaItem[] = [
     hindiName: "विशेष प्रसाद सेवा",
     englishName: "Special Prasadam Seva",
     description: "पर्व-त्योहारों पर भक्तों में वितरण हेतु विशेष भोग एवं पंचामृत प्रसाद सेवा।",
-    amount: 21000,
-    amountDisplay: "₹21,000",
+    amount: 42000,
+    amountDisplay: "₹42,000",
     purpose: "व्यापक भक्त समाज हेतु विशेष प्रसाद वितरण।"
   },
   {
@@ -499,8 +499,8 @@ export const sevasData: SevaItem[] = [
     hindiName: "विग्रह भोग सेवा (पूरे दिन)",
     englishName: "Whole Day Deity Bhoga",
     description: "प्रातः बालभोग से लेकर रात्रि शयनभोग तक सभी प्रहरों के भोग का संकल्प।",
-    amount: 21000,
-    amountDisplay: "₹21,000",
+    amount: 42000,
+    amountDisplay: "₹42,000",
     purpose: "दिनभर के सभी 5 प्रहर भोग की पूर्ण व्यवस्था।"
   },
   {
@@ -510,8 +510,8 @@ export const sevasData: SevaItem[] = [
     hindiName: "पूरे दिन मंदिर सेवा",
     englishName: "Whole Day Temple Seva",
     description: "एक पूरे दिन का संपूर्ण मंदिर संचालन, पूजन, भोग, दीप, स्वच्छता व सेवा यजमानत्व।",
-    amount: 51000,
-    amountDisplay: "₹51,000",
+    amount: 102000,
+    amountDisplay: "₹1,02,000",
     purpose: "एक दिन की संपूर्ण मंदिर व्यवस्था का निर्वहन।"
   },
   {
@@ -521,8 +521,8 @@ export const sevasData: SevaItem[] = [
     hindiName: "रात्रि वस्त्र सेवा",
     englishName: "Night Dress for the Lord",
     description: "शयन आरती के समय ठाकुर जी को अर्पित होने वाली कोमल रात्रि पोशाक की सेवा।",
-    amount: 11000,
-    amountDisplay: "₹11,000",
+    amount: 22000,
+    amountDisplay: "₹22,000",
     purpose: "रात्रि शयन वस्त्र एवं शैया सेवा।"
   },
   {
@@ -532,8 +532,8 @@ export const sevasData: SevaItem[] = [
     hindiName: "शृंगार / आभूषण सेवा",
     englishName: "Jewellery & Shringar Donation",
     description: "ठाकुर जी के मुकुट, कुंडल, हार, बाजूबंद व चरण पादुका के निर्माण व अर्पण का सौभाग्य।",
-    amount: 51000,
-    amountDisplay: "₹51,000",
+    amount: 102000,
+    amountDisplay: "₹1,02,000",
     purpose: "दिव्य आभूषण एवं शृंगार सामग्री का संवर्धन।"
   },
   {
@@ -543,8 +543,8 @@ export const sevasData: SevaItem[] = [
     hindiName: "दिवस वस्त्र सेवा",
     englishName: "Day Dress for the Lord",
     description: "प्रातः शृंगार के समय ठाकुर जी की मुख्य दिवस पोशाक का पावन अर्पण।",
-    amount: 11000,
-    amountDisplay: "₹11,000",
+    amount: 22000,
+    amountDisplay: "₹22,000",
     purpose: "राजसी दिवस पोशाक निर्माण एवं अर्पण।"
   },
   {
@@ -554,8 +554,8 @@ export const sevasData: SevaItem[] = [
     hindiName: "कक्ष दान सेवा",
     englishName: "Room Donation (Dham Kaksh)",
     description: "धाम परिसर में साधु-संतों एवं भक्तों के विश्राम हेतु एक संपूर्ण सेवा कक्ष का निर्माण सहयोग।",
-    amount: 100000,
-    amountDisplay: "₹1,00,000",
+    amount: 200000,
+    amountDisplay: "₹2,00,000",
     purpose: "एक संपूर्ण सेवा कक्ष का स्थायी निर्माण।"
   },
 
@@ -567,8 +567,8 @@ export const sevasData: SevaItem[] = [
     hindiName: "पूर्ण एक दिवसीय भागवत सेवा",
     englishName: "Full One-Day Bhagwat Seva",
     description: "श्रीमद्भागवत कथा के दौरान एक संपूर्ण दिन का मुख्य यजमानत्व एवं कथा व्यवस्थापन।",
-    amount: 51000,
-    amountDisplay: "₹51,000",
+    amount: 102000,
+    amountDisplay: "₹1,02,000",
     purpose: "कथा व्यासपीठ पूजन, दिवस भर का भोग व प्रसाद।"
   },
   {
@@ -578,8 +578,8 @@ export const sevasData: SevaItem[] = [
     hindiName: "रविवार उत्सव भण्डारा",
     englishName: "Sunday Festival Bhandara",
     description: "साप्ताहिक रविवार को होने वाले वृहद भंडारे में हजारों भक्तों के महाप्रसाद की सेवा।",
-    amount: 41000,
-    amountDisplay: "₹41,000",
+    amount: 82000,
+    amountDisplay: "₹82,000",
     purpose: "रविवार महाभंडारा अन्न क्षेत्र।"
   },
   {
@@ -589,8 +589,8 @@ export const sevasData: SevaItem[] = [
     hindiName: "मंगल भोग एवं आरती",
     englishName: "Mangal Bhog & Aarti",
     description: "ब्राह्ममुहूर्त में होने वाली मंगला आरती एवं बाल रूप भोग का यजमानत्व।",
-    amount: 31000,
-    amountDisplay: "₹31,000",
+    amount: 62000,
+    amountDisplay: "₹62,000",
     purpose: "मंगला भोग, दुग्ध, माखन एवं प्रातः आरती।"
   },
   {
@@ -600,8 +600,8 @@ export const sevasData: SevaItem[] = [
     hindiName: "राज भोग एवं आरती (भागवत सेवा)",
     englishName: "Raj Bhog & Aarti",
     description: "कथा प्रसंग के मध्य ठाकुर जी के राजभोग एवं आरती का पावन समर्पण।",
-    amount: 5100,
-    amountDisplay: "₹5,100",
+    amount: 10200,
+    amountDisplay: "₹10,200",
     purpose: "राजभोग एवं मध्यान आरती सेवा।"
   },
   {
@@ -611,8 +611,8 @@ export const sevasData: SevaItem[] = [
     hindiName: "बाल भोग एवं आरती",
     englishName: "Bal Bhog & Aarti",
     description: "प्रातःकालीन बाल भोग, फल, मिश्री व माखन अर्पण।",
-    amount: 3100,
-    amountDisplay: "₹3,100",
+    amount: 6200,
+    amountDisplay: "₹6,200",
     purpose: "बाल भोग एवं आरती सामग्री।"
   },
   {
@@ -622,8 +622,8 @@ export const sevasData: SevaItem[] = [
     hindiName: "उत्थापन भोग एवं आरती",
     englishName: "Utthapan Bhog & Aarti",
     description: "अपराह्न विश्रामोपरांत जागरण आरती एवं उत्थापन भोग सेवा।",
-    amount: 3100,
-    amountDisplay: "₹3,100",
+    amount: 6200,
+    amountDisplay: "₹6,200",
     purpose: "अपराह्न जागरण भोग व आरती।"
   },
   {
@@ -633,8 +633,8 @@ export const sevasData: SevaItem[] = [
     hindiName: "संध्या भोग एवं आरती",
     englishName: "Sandhya Bhog & Aarti",
     description: "सायंकालीन गोधूलि वेला की दिव्य महाआरती एवं नैवेद्य।",
-    amount: 3100,
-    amountDisplay: "₹3,100",
+    amount: 6200,
+    amountDisplay: "₹6,200",
     purpose: "संध्या दीपदान एवं भोग।"
   },
   {
@@ -644,8 +644,8 @@ export const sevasData: SevaItem[] = [
     hindiName: "शयन भोग एवं आरती",
     englishName: "Shayan Bhog & Aarti",
     description: "रात्रि में ठाकुर जी के शयन पूर्व भोग, सुगंधित जल एवं शयन आरती।",
-    amount: 3100,
-    amountDisplay: "₹3,100",
+    amount: 6200,
+    amountDisplay: "₹6,200",
     purpose: "शयन नैवेद्य व आरती।"
   },
   {
@@ -655,8 +655,8 @@ export const sevasData: SevaItem[] = [
     hindiName: "सम्पूर्ण दिन का पंचामृत, पुष्पादि",
     englishName: "Full Day Panchamrit & Flowers",
     description: "दिनभर के सभी पंचामृत अभिषेक, पुष्प शृंगार, अष्टगंध एवं तुलसी दल।",
-    amount: 15000,
-    amountDisplay: "₹15,000",
+    amount: 30000,
+    amountDisplay: "₹30,000",
     purpose: "अभिषेक सामग्री, पुष्प व सुगंधित द्रव्य।"
   },
   {
@@ -666,8 +666,8 @@ export const sevasData: SevaItem[] = [
     hindiName: "श्री भगवान का शयन पोषाक",
     englishName: "Lord's Shayan Poshak",
     description: "भागवत कथा महोत्सव में विशेष रूप से निर्मित शयन पोशाक।",
-    amount: 51000,
-    amountDisplay: "₹51,000",
+    amount: 102000,
+    amountDisplay: "₹1,02,000",
     purpose: "उत्सव शयन पोशाक निर्माण।"
   },
   {
@@ -677,8 +677,8 @@ export const sevasData: SevaItem[] = [
     hindiName: "श्री भगवान का श्रृंगार पोषाक",
     englishName: "Lord's Grand Shringar Poshak",
     description: "जरी, रेशम एवं हस्तकला से सुसज्जित राजसी भव्य श्रृंगार पोशाक।",
-    amount: 100000,
-    amountDisplay: "₹1,00,000",
+    amount: 200000,
+    amountDisplay: "₹2,00,000",
     purpose: "परम पावन राजसी श्रृंगार पोशाक समर्पण।"
   },
 
@@ -690,8 +690,8 @@ export const sevasData: SevaItem[] = [
     hindiName: "गोमाता का हरा चारा (1 दिन)",
     englishName: "Green Fodder for Cows (1 Day)",
     description: "गोशाला के सभी गोवंश के लिए एक पूरे दिन के ताजे पौष्टिक हरे चारे की व्यवस्था।",
-    amount: 3100,
-    amountDisplay: "₹3,100",
+    amount: 6200,
+    amountDisplay: "₹6,200",
     purpose: "गोशाला में ताजे हरे चारे की आपूर्ति।"
   },
   {
@@ -701,8 +701,8 @@ export const sevasData: SevaItem[] = [
     hindiName: "गोमाता का एक दिन का भोजन",
     englishName: "Complete Meal for Cows (1 Day)",
     description: "गोमाता के लिए दलिया, चोकर, गुड़, खली एवं संपूर्ण पौष्टिक आहार की एक दिवसीय सेवा।",
-    amount: 5100,
-    amountDisplay: "₹5,100",
+    amount: 10200,
+    amountDisplay: "₹10,200",
     purpose: "दलिया, खली, गुड़ और संपूर्ण गो-आहार।"
   },
   {
@@ -712,8 +712,8 @@ export const sevasData: SevaItem[] = [
     hindiName: "गोमाता का औषधि उपचार (1 माह)",
     englishName: "Cows Medical Care & Treatment (1 Month)",
     description: "बीमार, वृद्ध एवं चोटिल गोवंश के एक महीने का चिकित्सीय उपचार, दवाएं व डॉक्टर परामर्श।",
-    amount: 11000,
-    amountDisplay: "₹11,000",
+    amount: 22000,
+    amountDisplay: "₹22,000",
     purpose: "गो-चिकित्सा, प्राथमिक उपचार व आवश्यक औषधियां।"
   },
   {
@@ -723,8 +723,8 @@ export const sevasData: SevaItem[] = [
     hindiName: "मंगलवार प्रसादम् वितरण",
     englishName: "Tuesday Prasadam Distribution",
     description: "प्रत्येक मंगलवार को धाम में आने वाले श्रद्धालुओं में विशेष सात्विक हलवा-चना प्रसाद वितरण।",
-    amount: 11000,
-    amountDisplay: "₹11,000",
+    amount: 22000,
+    amountDisplay: "₹22,000",
     purpose: "मंगलवार विशेष प्रसाद वितरण।"
   },
   {
@@ -734,8 +734,8 @@ export const sevasData: SevaItem[] = [
     hindiName: "रविवार प्रसादम् वितरण",
     englishName: "Sunday Prasadam Distribution",
     description: "रविवार को सत्संग व दर्शनार्थियों के लिए विशाल पैमाने पर भंडारा प्रसादम वितरण।",
-    amount: 31000,
-    amountDisplay: "₹31,000",
+    amount: 62000,
+    amountDisplay: "₹62,000",
     purpose: "रविवार भंडारा अन्नक्षेत्र।"
   },
   {
@@ -745,8 +745,8 @@ export const sevasData: SevaItem[] = [
     hindiName: "प्रति वर्ग फिट मंदिर निर्माण खर्च",
     englishName: "Temple Construction Cost (1 sq.ft)",
     description: "मंदिर के 1 वर्ग फीट क्षेत्रफल के निर्माण, नक्काशी एवं सैंडस्टोन चिनाई का यजमानत्व।",
-    amount: 5100,
-    amountDisplay: "₹5,100",
+    amount: 10200,
+    amountDisplay: "₹10,200",
     purpose: "1 वर्ग फीट सैंडस्टोन मंदिर निर्माण।"
   },
   {
@@ -756,19 +756,19 @@ export const sevasData: SevaItem[] = [
     hindiName: "आधा वर्ग फिट मंदिर निर्माण खर्च",
     englishName: "Temple Construction Cost (0.5 sq.ft)",
     description: "आधा वर्ग फीट मंदिर निर्माण में पावन योगदान देकर पुण्य के भागीदार बनें।",
-    amount: 2600,
-    amountDisplay: "₹2,600",
+    amount: 5200,
+    amountDisplay: "₹5,200",
     purpose: "0.5 वर्ग फीट सैंडस्टोन मंदिर निर्माण।"
   },
   {
     id: "ajeevan-sadasyata-55555",
     category: "membership",
     categoryHindi: "आजीवन सदस्यता (अन्न दान / न्यास)",
-    hindiName: "आजीवन सदस्यता - ₹55,555",
+    hindiName: "आजीवन सदस्यता - ₹1,11,110",
     englishName: "Life Membership (Trust / Anna Daan Context)",
     description: "सत्य सनातन धाम के अन्नक्षेत्र एवं सेवा प्रकल्पों से जीवनपर्यंत संरक्षक के रूप में जुड़ने का पावन संकल्प।",
-    amount: 55555,
-    amountDisplay: "₹55,555",
+    amount: 111110,
+    amountDisplay: "₹1,11,110",
     purpose: "अन्नक्षेत्र एवं दीर्घकालिक सेवा योजनाओं का स्थायी संबल।"
   },
 
@@ -1308,7 +1308,7 @@ export const faqList = [
   },
   {
     q: "वृक्षारोपण महाअभियान क्या है और इसमें कैसे जुड़ें?",
-    a: "11 अक्टूबर 2026 (शरद नवरात्रि) को 11,000 वृक्षों के रोपण का महासंकल्प लिया गया है, जिसका प्रथम चरण 1,100 वृक्षों का है। आप 1 वृक्ष (₹1,001), 2 वृक्ष (₹2,001), 5 वृक्ष (₹5,001) या अपनी इच्छानुसार वृक्ष सेवा समर्पित कर सकते हैं। आप अपने माता-पिता, जन्मदिन या पूर्वजों की स्मृति में भी वृक्ष समर्पित कर सकते हैं।"
+    a: "11 अक्टूबर 2026 (शरद नवरात्रि) को 11,000 वृक्षों के रोपण का महासंकल्प लिया गया है, जिसका प्रथम चरण 1,100 वृक्षों का है। आप 1 वृक्ष (₹2,002), 2 वृक्ष (₹4,002), 5 वृक्ष (₹10,002) या अपनी इच्छानुसार वृक्ष सेवा समर्पित कर सकते हैं। आप अपने माता-पिता, जन्मदिन या पूर्वजों की स्मृति में भी वृक्ष समर्पित कर सकते हैं।"
   },
   {
     q: "क्या मैं सीधे बैंक खाते या अधिकृत माध्यम से सेवा राशि भेज सकता/सकती हूँ?",
@@ -1316,7 +1316,7 @@ export const faqList = [
   },
   {
     q: "क्या मंदिर निर्माण में वर्ग फीट के अनुसार सहयोग किया जा सकता है?",
-    a: "हाँ, मंदिर निर्माण सेवा में प्रति वर्ग फीट निर्माण खर्च ₹5,100 एवं आधा वर्ग फीट निर्माण खर्च ₹2,600 निर्धारित है। इसके अतिरिक्त आप पाषाण शिला, स्तंभ या अन्य निर्माण सामग्री में भी सहयोग कर सकते हैं।"
+    a: "हाँ, मंदिर निर्माण सेवा में प्रति वर्ग फीट निर्माण खर्च ₹10,200 एवं आधा वर्ग फीट निर्माण खर्च ₹5,200 निर्धारित है। इसके अतिरिक्त आप पाषाण शिला, स्तंभ या अन्य निर्माण सामग्री में भी सहयोग कर सकते हैं।"
   },
   {
     q: "धाम कहाँ स्थित है और दर्शन हेतु कैसे पहुंचा जा सकता है?",
@@ -1336,9 +1336,9 @@ export const testimonialsData: Testimonial[] = [
     date: "अगस्त 2026",
     category: "donor",
     categoryHindi: "दानदाता",
-    highlight: "मंदिर निर्माण शिला सेवा में ₹5,100 का योगदान देकर अलौकिक आत्मसंतोष प्राप्त हुआ।",
+    highlight: "मंदिर निर्माण शिला सेवा में ₹10,200 का योगदान देकर अलौकिक आत्मसंतोष प्राप्त हुआ।",
     quote: "जब हमने ग्राम पासुन आकर श्री श्री राधा कृष्ण बिहारी जी मंदिर के 25,000 वर्ग फीट परिसर और लाल बलुआ पत्थर के शिल्प का दर्शन किया, तो मन श्रद्धा से भर गया। यहाँ दान की एक-एक पाई का पूरा हिसाब और पारदर्शिता है। बिहारी जी की कृपा से बुंदेलखंड में यह पावन धाम आने वाली पीढ़ियों के लिए आध्यात्मिक प्रकाश स्तंभ बनेगा।",
-    sevaContributed: "मंदिर निर्माण शिला सेवा - ₹5,100",
+    sevaContributed: "मंदिर निर्माण शिला सेवा - ₹10,200",
     verifiedDonor: true
   },
   {
@@ -1354,7 +1354,7 @@ export const testimonialsData: Testimonial[] = [
     categoryHindi: "दानदाता",
     highlight: "गौ सेवा और 11,000 वृक्षों का यह महासंकल्प केवल सेवा नहीं, जीवंत तपस्या है।",
     quote: "सत्य सनातन धाम में आकर शांत व सात्त्विक वातावरण ने अंतःकरण को छू लिया। गोशाला में देशी गोमाताओं की नित्य परिचर्या, सुपाच्य पौष्टिक आहार और हरा चारा व्यवस्था देखकर मन गद्गद हो गया। हर श्रद्धालु को एक बार यहाँ आकर इस दिव्य सेवा से अवश्य जुड़ना चाहिए।",
-    sevaContributed: "गौ सेवा महाअभियान - ₹2,100",
+    sevaContributed: "गौ सेवा महाअभियान - ₹4,200",
     verifiedDonor: true
   },
   {
@@ -1386,7 +1386,7 @@ export const testimonialsData: Testimonial[] = [
     categoryHindi: "दर्शनार्थी",
     highlight: "वृक्षारोपण सेवा के अंतर्गत पौधा समर्पित किया, धाम की पारदर्शिता व संरक्षण योजना अत्यंत उत्तम है।",
     quote: "हम विशेष अवसरों पर फिजूलखर्ची के स्थान पर प्रकृति सेवा करना चाहते थे। सत्य सनातन धाम के 'वृक्षारोपण महाअभियान' ने हमें सही मंच दिया। प्रत्येक पौधे के 5 वर्षों तक संरक्षण की व्यवस्था, पारदर्शी UPI एवं बैंक खाता और निरंतर प्रगति विवरण से संस्था के प्रति हमारा विश्वास दृढ़ हो गया।",
-    sevaContributed: "वृक्षारोपण सेवा - ₹1,001",
+    sevaContributed: "वृक्षारोपण सेवा - ₹2,002",
     verifiedDonor: true
   },
   {
@@ -1401,8 +1401,8 @@ export const testimonialsData: Testimonial[] = [
     category: "donor",
     categoryHindi: "दानदाता",
     highlight: "अन्नक्षेत्र और भंडारे में जो आत्मीयता व प्रेम भाव है, वही सनातन संस्कृति का मूल सार है।",
-    quote: "धाम में आने वाले प्रत्येक तीर्थयात्री, साधु-संत व ग्रामीण बंधु का जो सात्विक सत्कार यहाँ होता है, वह हृदय को गद्गद कर देता है। कोई भी व्यक्ति धाम से भूखा न लौटे, इस पावन संकल्प के साथ अन्नदान महाअभियान में ₹2,500 का सहयोग समर्पित कर असीम शांति प्राप्त हुई।",
-    sevaContributed: "अन्नदान महाअभियान - ₹2,500",
+    quote: "धाम में आने वाले प्रत्येक तीर्थयात्री, साधु-संत व ग्रामीण बंधु का जो सात्विक सत्कार यहाँ होता है, वह हृदय को गद्गद कर देता है। कोई भी व्यक्ति धाम से भूखा न लौटे, इस पावन संकल्प के साथ अन्नदान महाअभियान में ₹5,000 का सहयोग समर्पित कर असीम शांति प्राप्त हुई।",
+    sevaContributed: "अन्नदान महाअभियान - ₹5,000",
     verifiedDonor: true
   }
 ];

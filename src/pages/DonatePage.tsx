@@ -12,7 +12,7 @@ export const DonatePage: React.FC = () => {
   const preAmount = searchParams.get('amount');
 
   const [selectedSeva, setSelectedSeva] = useState(preSeva || 'vriksharopan-seva');
-  const [amount, setAmount] = useState(preAmount || '1001');
+  const [amount, setAmount] = useState(preAmount || '2002');
   const [copiedField, setCopiedField] = useState<string | null>(null);
 
   // Form State
@@ -157,7 +157,7 @@ export const DonatePage: React.FC = () => {
 
               {/* Quick Preset Amount Chips */}
               <div className="flex flex-wrap gap-1.5 mt-2">
-                {['501', '1001', '2100', '5100', '11000', '21000'].map((preset) => (
+                {['1002', '2002', '4200', '10200', '22000', '42000'].map((preset) => (
                   <button
                     key={preset}
                     type="button"

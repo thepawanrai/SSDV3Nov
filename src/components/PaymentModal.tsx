@@ -22,7 +22,7 @@ export const PaymentModal: React.FC<PaymentModalProps> = ({
     preselectedSevaId || 'vriksharopan-seva'
   );
   const [customAmount, setCustomAmount] = useState<string>(
-    preselectedAmount ? preselectedAmount.toString() : '500'
+    preselectedAmount ? preselectedAmount.toString() : '1000'
   );
 
   useEffect(() => {
@@ -241,7 +241,7 @@ export const PaymentModal: React.FC<PaymentModalProps> = ({
                       </div>
 
                       <div className="flex flex-wrap gap-1.5">
-                        {['501', '1001', '2100', '5100', '11000', '21000'].map((preset) => (
+                        {['1002', '2002', '4200', '10200', '22000', '42000'].map((preset) => (
                           <button
                             key={preset}
                             type="button"

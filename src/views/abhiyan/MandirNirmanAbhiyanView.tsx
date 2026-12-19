@@ -13,47 +13,47 @@ export const MandirNirmanAbhiyanView: React.FC<MandirNirmanAbhiyanViewProps> = (
   onOpenDonate,
   onOpenLightbox,
 }) => {
-  const [selectedQrAmount, setSelectedQrAmount] = useState<number>(5100);
+  const [selectedQrAmount, setSelectedQrAmount] = useState<number>(10200);
   const mandirTiers = [
     {
       id: 'mandir-shila-1',
       title: 'एक पावन शिला समर्पण (Shila Seva)',
-      amount: 2100,
+      amount: 4200,
       description: 'गर्भगृह एवं मंडप के आधार हेतु बंसी पहाड़पुर सैंडस्टोन शिला अर्पण।',
       popular: false,
     },
     {
       id: 'mandir-sqft-1',
       title: '1 वर्ग फीट मंदिर निर्माण सेवा',
-      amount: 5100,
+      amount: 10200,
       description: 'स्तंभ, परिक्रमा पथ व मंडप के 1 वर्ग फीट का पूर्ण पाषाण निर्माण।',
       popular: true,
     },
     {
       id: 'mandir-sqft-2',
       title: '2 वर्ग फीट मंदिर निर्माण सेवा',
-      amount: 11000,
+      amount: 22000,
       description: 'कलात्मक नक्काशीदार शिखर व स्तंभ निर्माण में पावन सहभागिता।',
       popular: false,
     },
     {
       id: 'mandir-stambh-seva',
       title: 'दिव्य नक्काशीदार स्तंभ सेवा (Carved Pillar)',
-      amount: 51000,
+      amount: 102000,
       description: '108 भव्य नक्काशीदार स्तंभों में से एक स्तंभ के निर्माण में नाम समर्पण।',
       popular: false,
     },
     {
       id: 'mandir-mandap-seva',
       title: 'सभामंडप एवं नक्षत्र फव्वारा सेवा',
-      amount: 101000,
+      amount: 202000,
       description: 'अष्टकोणीय नक्षत्र फव्वारा एवं विशाल परिक्रमा प्रांगण निर्माण में सहयोग।',
       popular: false,
     },
     {
       id: 'garbhagriha-sanrakshak',
       title: 'गर्भगृह मुख्य संरक्षक सेवा',
-      amount: 251000,
+      amount: 502000,
       description: 'श्री श्री राधा कृष्ण बिहारी जी के मुख्य गर्भगृह निर्माण के स्थायी संरक्षक।',
       popular: false,
     },
@@ -93,7 +93,7 @@ export const MandirNirmanAbhiyanView: React.FC<MandirNirmanAbhiyanViewProps> = (
 
           <div className="pt-3 flex flex-wrap items-center justify-center gap-3">
             <button
-              onClick={() => onOpenDonate('mandir-nirman-seva', 5100)}
+              onClick={() => onOpenDonate('mandir-nirman-seva', 10200)}
               className="px-7 py-3 bg-[#5B2A1B] hover:bg-[#3E1B10] text-[#FAF7F2] font-bold text-sm sm:text-base rounded-md transition-all shadow-sm hover:shadow-md cursor-pointer"
             >
               मंदिर निर्माण सेवा समर्पित करें
